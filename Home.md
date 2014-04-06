@@ -1,1 +1,3 @@
-Welcome to the task-force-arma-3-radio wiki!
+Task Force Arrowhead Radio Documentation.
+
+User manual:
