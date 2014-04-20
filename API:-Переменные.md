@@ -28,8 +28,6 @@
 | `player setVariable ["tf_globalVolume", 0.4]` | `1.0` | Глобальный уровень громкости для раций и голоса. Работает аналогично [fadeSound](https://community.bistudio.com/wiki/fadeSound). |
 | `player setVariable ["tf_receivingDistanceMultiplicator", 2]` | `1.0` | Множитель, увеличивающий или уменьшающий дистанцию от передатчика до приемника (игрока). |
 |  `player setVariable ["tf_sendingDistanceMultiplicator", 0.5]` | `1.0` | Множитель, увеличивающий или уменьшающий дальность передачи. |
-|  _класс_ _фракции_`_backpack_tf_faction_radio` |  |Переопределяет рацию дальней связи для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). |
-| | | |
-| | | |
-| | | |
-| | | |
+|  _класс_ _фракции_`_backpack_tf_faction_radio` |  | Переопределяет рацию дальней связи для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). |
+|  _класс_ _фракции_`_personal_tf_faction_radio` |  | Переопределяет персональную рацию командира для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). |
+|  _класс_ _фракции_`_rifleman_tf_faction_radio` |  | Переопределяет личную рацию бойца для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). |
