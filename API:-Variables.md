@@ -31,3 +31,18 @@
 |  _faction_ _class_`_backpack_tf_faction_radio` |  | Overwrites long range radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
 |  _faction_ _class_`_personal_tf_faction_radio` |  | Overwrites personal radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
 |  _faction_ _class_`_rifleman_tf_faction_radio` |  | Overwrites rifleman radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
+| `tf_same_sw_frequencies_for_side`  | `false`  | Generate equal settings of short range radios for whole side. |
+| `tf_same_lr_frequencies_for_side` | `true` | Generate equal settings of long range radios for whole side. |
+| `tf_freq_west` | случайное значение | In case of set `tf_same_sw_frequencies_for_side` used as settings for BLUEFOR short range radios (use together with `TFAR_fnc_generateSwSettings`). |
+| `tf_freq_east` | случайное значение | In case of set `tf_same_sw_frequencies_for_side` used as settings for OPFOR short range radios (use together with `TFAR_fnc_generateSwSettings`). |
+| `tf_freq_guer` | случайное значение | In case of set `tf_same_sw_frequencies_for_side` used as settings for INDEPENDENT short range radios (use together with `TFAR_fnc_generateSwSettings`). |
+| `tf_freq_west_lr` | случайное значение | In case of set `tf_same_lr_frequencies_for_side` used as settings for BLUEFOR long range radios (use together with `TFAR_fnc_generateLrSettings`). |
+| `tf_freq_east_lr` | случайное значение | In case of set `tf_same_lr_frequencies_for_side` used as settings for OPFOR long range radios (use together with `TFAR_fnc_generateLrSettings`). |
+| `tf_freq_guer_lr` | случайное значение | In case of set `tf_same_lr_frequencies_for_side` used as settings for INDEPENDENT long range radios (use together with `TFAR_fnc_generateLrSettings`). |
+| `(group player) getVariable ["tf_sw_frequency"]` | случайное значение | Хранит настройки рации ближней связи для группы. |
+| `(group player) getVariable ["tf_lr_frequency"]` | случайное значение | Хранит настройки рации дальней связи для группы. |
+| `_vehicle setVariable ["tf_side", _value, true]` | `west`,`east` или `guer`  | Явно устанавливает сторону техники и, как следствие, тип рации в ней. |
+| `_vehicle setVariable ["tf_hasRadio", true, true]` | | Устанавливает наличие рации в технике. |
+| `_vehicle setVariable ["tf_isolatedAmount", 0.5, true]` | 0.0 | Устанавливает уровень изолированности техники. При значении выше `0.5` в технике не слышно, что говорят снаружи (и наоборот).  |
+| `_vehicle setVariable ["tf_range", 50000, true]`  | `30000` | Устанавливает максимальную дальность передачи для рации в технике. |
+| `_vehicle setVariable ["TF_RadioType", "tf_mr6000l", true]` | дальняя рация стороны | Устанавливает класс рации в технике. Следует использовать название класса дальней рации. |
