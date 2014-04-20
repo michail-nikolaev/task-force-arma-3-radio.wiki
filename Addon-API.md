@@ -30,8 +30,18 @@ To set if vehicle have inbuilt radio use:
         tf_hasLRradio_api = true;
     };
 
-Also, you may set isolation level of vehicle. If values more than '0.5' then it is impossible hear outside speech inside the vehicle: 
+You may set isolation level of vehicle. If values more than '0.5' then it is impossible hear outside speech inside the vehicle: 
 
     class MyTankVehicle: LandVehicle {
         tf_isolatedAmount_api = 0.8;
     };
+
+Also, it is possible to overwrite some radio properties for the vehicle (for more details check custom radio guide):
+
+    class MyVehicle: LandVehicle {
+        tf_encryptionCode_api = "tf_some_side_radio_code"; // name of variable with default encryption code for radio
+        tf_range_api = 50000; // transmitting range of inbuilt radio
+        tf_dialog_api = "my_custom_radio_dialog"; // name of dialog for vehicle radio
+        tf_dialogUpdate_api = "call TFAR_fnc_updateLRDialogToChannel;"; // update function for dialog
+        tf_subtype_apu = "digital_lr"; // subtype of radio - affect DSP effects. Valid values are: digital_lr, digital, airborne
+    }; 
