@@ -41,4 +41,4 @@
 | `tf_freq_guer_lr` | случайное значение | При установленном `tf_same_lr_frequencies_for_side` используется как настройки раций дальней связи для стороны INDEPENDENT (использовать совместно с `TFAR_fnc_generateLrSettings`). |
 | `(group player) getVariable ["tf_sw_frequency"]` | случайное значение | Хранит настройки рации ближней связи для группы. |
 | `(group player) getVariable ["tf_lr_frequency"]` | случайное значение | Хранит настройки рации дальней связи для группы. |
-|  |  |  |
+| `vehicle setVariable ["tf_side", _value, true]` | `west`,`east` или `guer`  | Явно устанавливает сторону техники и, как следствие, тип рации в ней. |
