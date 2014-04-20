@@ -13,6 +13,7 @@
 ### Script API
 
 * [Clasess](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/Classes)
+* [Классы](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/Классы)
 * [Script API](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/Script-API)
 
 ### Addon API
