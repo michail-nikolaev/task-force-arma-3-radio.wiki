@@ -43,5 +43,5 @@ Also, it is possible to overwrite some radio properties for the vehicle (for mor
         tf_range_api = 50000; // transmitting range of inbuilt radio
         tf_dialog_api = "my_custom_radio_dialog"; // name of dialog for vehicle radio
         tf_dialogUpdate_api = "call TFAR_fnc_updateLRDialogToChannel;"; // update function for dialog
-        tf_subtype_apu = "digital_lr"; // subtype of radio - affect DSP effects. Valid values are: digital_lr, digital, airborne
+        tf_subtype_api = "digital_lr"; // subtype of radio - affect DSP effects. Valid values are: digital_lr, digital, airborne
     }; 
