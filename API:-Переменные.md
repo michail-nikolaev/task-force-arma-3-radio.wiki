@@ -5,7 +5,18 @@
 | tf_no_auto_long_range_radio | false | Отключает выдачу ранцевых раций лидерам групп. Может быть переопределена на уровне сервера в userconfig.|
 | tf_west_radio_code | _bluefor | Код шифрования стороны BLUEFOR. |
 | tf_east_radio_code | _opfor | Код шифрования стороны OPFOR. |
-| tf_guer_radio_code | _independent | Код шифрования стороны INDEPENDENT. |
+| tf_guer_radio_code | _independent (в случае, если они дружественны одной из сторон, то используют ее код). | Код шифрования стороны INDEPENDENT. |
+| tf_radio_channel_name | TaskForceRadio | Имя канала TS для "серьезного" режима. |
+| tf_radio_channel_password | 123 | Пароль для канала TS для "серьезного" режима. |
+| TF_defaultWestBackpack | tf_rt1523g | Класс рации дальней связи для стороны BLUEFOR (может быть переопределено для конкретной фракции). |
+| TF_defaultEastBackpack | tf_mr3000 | Класс рации дальней связи для стороны BLUEFOR(может быть переопределено для конкретной фракции). |
+| TF_defaultGuerBackpack | tf_anprc155 | Класс рации дальней связи для стороны INDEPENDENT(может быть переопределено для конкретной фракции). |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
 | | | |
 | | | |
 | | | |
