@@ -6,6 +6,7 @@ Task Force Arrowhead Radio Documentation.
 
 
 * [Clasess](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/Classes)
+* [API: Переменные](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/API:-Переменные)
 * [Script API](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/Script-API)
 * [Addon API](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/Addon-API)
 * [Custom radio guide](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/Custom-radio-guide)
