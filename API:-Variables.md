@@ -28,6 +28,6 @@
 | `player setVariable ["tf_globalVolume", 0.4]` | `1.0` | Global volume for radio and speech. Works like [fadeSound](https://community.bistudio.com/wiki/fadeSound). |
 | `player setVariable ["tf_receivingDistanceMultiplicator", 2]` | `1.0` | Used for multiplication of distance from transmitter to receiver (player). |
 |  `player setVariable ["tf_sendingDistanceMultiplicator", 0.5]` | `1.0` | Used for multiplication of transmitting range for player. |
-|  _класс_ _фракции_`_backpack_tf_faction_radio` |  | Переопределяет рацию дальней связи для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). |
-|  _класс_ _фракции_`_personal_tf_faction_radio` |  | Переопределяет персональную рацию командира для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). |
-|  _класс_ _фракции_`_rifleman_tf_faction_radio` |  | Переопределяет личную рацию бойца для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). |
+|  _faction_ _class_`_backpack_tf_faction_radio` |  | Overwrites long range radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
+|  _faction_ _class_`_personal_tf_faction_radio` |  | Overwrites personal radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
+|  _faction_ _class_`_rifleman_tf_faction_radio` |  | Overwrites rifleman radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
