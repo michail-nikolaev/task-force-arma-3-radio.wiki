@@ -1,8 +1,8 @@
-# API for addon creators
+# API для разработчиков аддонов
 
-## Faction
-It is possible to set default radio classes for the soldiers of some faction.
-Example of config entries:
+## Фракции
+Существует возможность указать, какие классы раций должны использовать бойца фракции.
+Пример конфига:
 
     class CfgFactionClasses
     {
@@ -15,33 +15,33 @@ Example of config entries:
         };
     } ;
 
-## Vehicles
-**Warning: do not set any config properties in base classes which are defined in not your addon - it may lead to conflicts with other addons.**
+## Техника
+**Внимание: не указывайте никаких атрибутов в классах, которые объеявлены в других аддонах - это может привести к различным конфликтам.**
 
-To set radio type in vehicle use following config entry (by default backpack side radio used for land vehicles and airborne side air vehicles):
+Для того, что указать класс рации в технике используйте следующие атрибуты (по умолчанию использует рация дальней связи стороны для наземной техники и авиационная рация стороны для воздушной):
 
     class MyVehicleWithRadio: LandVehicle {
         tf_RadioType_api = "some_backpack_radio_class";
     };
 
-To set if vehicle have inbuilt radio use:
+Таким образом можно указать, имеется ли в технике встроенная радиостанция:
 
     class MyVehicleWithRadio: LandVehicle {
         tf_hasLRradio_api = true;
     };
 
-You may set isolation level of vehicle. If values more than '0.5' then it is impossible hear outside speech inside the vehicle: 
+Рекомендуется указать уровень изоляции для техники. Если значение больше '0.5', то вы не сможете слышать разговоры вне техники, находясь внутри (если не высунетесь): 
 
     class MyTankVehicle: LandVehicle {
         tf_isolatedAmount_api = 0.8;
     };
 
-Also, it is possible to overwrite some radio properties for the vehicle (for more details check custom radio guide):
+Также возможно переопределить некоторые параметры рации (для деталей смотрите руководство по созданию раций):
 
     class MyVehicle: LandVehicle {
-        tf_encryptionCode_api = "tf_some_side_radio_code"; // name of variable with default encryption code for radio
-        tf_range_api = 50000; // transmitting range of inbuilt radio
-        tf_dialog_api = "my_custom_radio_dialog"; // name of dialog for vehicle radio
-        tf_dialogUpdate_api = "call TFAR_fnc_updateLRDialogToChannel;"; // update function for dialog
-        tf_subtype_api = "digital_lr"; // subtype of radio - affect DSP effects. Valid values are: digital_lr, digital, airborne
+        tf_encryptionCode_api = "tf_some_side_radio_code"; // название переменной, в которой указан код шифрования
+        tf_range_api = 50000; // дальность передачи радиостанции
+        tf_dialog_api = "my_custom_radio_dialog"; // название диалога для настроек рации
+        tf_dialogUpdate_api = "call TFAR_fnc_updateLRDialogToChannel;"; // функция обновления диалога
+        tf_subtype_api = "digital_lr"; // подтип рации - влияет на аудио-эффекты. Допустимые значения: digital_lr, digital, airborne
     }; 
