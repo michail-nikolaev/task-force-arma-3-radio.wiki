@@ -39,5 +39,6 @@
 | `tf_freq_west_lr` | случайное значение | При установленном `tf_same_lr_frequencies_for_side` используется как настройки раций дальней связи для стороны BLUEFOR (использовать совместно с `TFAR_fnc_generateLrSettings`). |
 | `tf_freq_east_lr` | случайное значение | При установленном `tf_same_lr_frequencies_for_side` используется как настройки раций дальней связи для стороны OPFOR (использовать совместно с `TFAR_fnc_generateLrSettings`). |
 | `tf_freq_guer_lr` | случайное значение | При установленном `tf_same_lr_frequencies_for_side` используется как настройки раций дальней связи для стороны INDEPENDENT (использовать совместно с `TFAR_fnc_generateLrSettings`). |
-|  |  |  |
+| `(group player) getVariable ["tf_sw_frequency"]` | случайное значение | Хранит настройки рации ближней связи для группы. |
+| `(group player) getVariable ["tf_lr_frequency"]` | случайное значение | Хранит настройки рации дальней связи для группы. |
 |  |  |  |
