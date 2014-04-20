@@ -39,10 +39,10 @@
 | `tf_freq_west_lr` | случайное значение | In case of set `tf_same_lr_frequencies_for_side` used as settings for BLUEFOR long range radios (use together with `TFAR_fnc_generateLrSettings`). |
 | `tf_freq_east_lr` | случайное значение | In case of set `tf_same_lr_frequencies_for_side` used as settings for OPFOR long range radios (use together with `TFAR_fnc_generateLrSettings`). |
 | `tf_freq_guer_lr` | случайное значение | In case of set `tf_same_lr_frequencies_for_side` used as settings for INDEPENDENT long range radios (use together with `TFAR_fnc_generateLrSettings`). |
-| `(group player) getVariable ["tf_sw_frequency"]` | случайное значение | Хранит настройки рации ближней связи для группы. |
-| `(group player) getVariable ["tf_lr_frequency"]` | случайное значение | Хранит настройки рации дальней связи для группы. |
-| `_vehicle setVariable ["tf_side", _value, true]` | `west`,`east` или `guer`  | Явно устанавливает сторону техники и, как следствие, тип рации в ней. |
-| `_vehicle setVariable ["tf_hasRadio", true, true]` | | Устанавливает наличие рации в технике. |
-| `_vehicle setVariable ["tf_isolatedAmount", 0.5, true]` | 0.0 | Устанавливает уровень изолированности техники. При значении выше `0.5` в технике не слышно, что говорят снаружи (и наоборот).  |
-| `_vehicle setVariable ["tf_range", 50000, true]`  | `30000` | Устанавливает максимальную дальность передачи для рации в технике. |
-| `_vehicle setVariable ["TF_RadioType", "tf_mr6000l", true]` | дальняя рация стороны | Устанавливает класс рации в технике. Следует использовать название класса дальней рации. |
+| `(group player) getVariable ["tf_sw_frequency"]` | случайное значение | Stores settings of short range radios for a group. Read value after call (once) to `TFAR_fnc_processGroupFrequencySettings`. |
+| `(group player) getVariable ["tf_lr_frequency"]` | случайное значение | Stores settings of long range radios for a group. Read value after call (once) to `TFAR_fnc_processGroupFrequencySettings`. |
+| `_vehicle setVariable ["tf_side", _value, true]` | `west`,`east` или `guer`  | Forces side of vehicle. |
+| `_vehicle setVariable ["tf_hasRadio", true, true]` | | Forces if vehicle has inbuilt radio. |
+| `_vehicle setVariable ["tf_isolatedAmount", 0.5, true]` | 0.0 | Set level of isolation for vehicle. In case of value more than `0.5` it is impossible to hear outside speech inside the vehicle. |
+| `_vehicle setVariable ["tf_range", 50000, true]`  | `30000` | Set maximum transmitting distance for vehicle. |
+| `_vehicle setVariable ["TF_RadioType", "tf_mr6000l", true]` | long range radio of side | Set radio type in vehicle. It is required to use long range radio class |
