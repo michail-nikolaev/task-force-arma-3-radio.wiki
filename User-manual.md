@@ -2,17 +2,16 @@ Task Force Arma 3 radio
 =======================
 
 Arma 3 Team Speak Radio Plugin
-_v0.8.3 (03-13-2014)_
+_v0.9.0 (xx-xx-2014)_
 
-**<font color="green">TeamSpeak 3.0.14 is supported</font>**
 
 ###Installation
 
-* Download and unzip [0.8.3 radio archive](https://github.com/michail-nikolaev/task-force-arma-3-radio/raw/master/releases/0.8.3.zip).
+* Download and unzip [0.9.0 radio archive](https://github.com/michail-nikolaev/task-force-arma-3-radio/raw/master/releases/0.9.0.zip).
 * Copy `TeamSpeak 3 Client` folder content to the TeamSpeak root folder.
 * Copy `Arma 3` folder content to the `...\SteamApps\common\Arma 3 folder`.
 
-> TF Radio uses the CBA (Community Base Addons) latest version. Therefore, if you’ve already installed this mod, Windows will prompt you to replace the folder.
+> TFAR uses the CBA (Community Base Addons) latest version. Therefore, if you’ve already installed this mod, Windows will prompt you to replace the folder.
 
 
 ###Configuration
@@ -120,21 +119,6 @@ The plugin supports two operation modes - **serious** and **lightweight modes**.
 * To eliminate possible errors with the plugin, developers may need the TeamSpeak log. To copy it, select `Tools -> Client Log`, select all the checkboxes above and, selecting all the text by `CTRL A`, copy it to the clipboard.
 * If TeamSpeak stops working (Heaven forbid!) using the plugin - it shows a window with a description where you can find a dump (the path to the file). I would be very grateful to receive this file.
 
-#####To Mapmakers
-* The long range radio classes: `tf_rt1523g`,`tf_mr3000`,`tf_anprc155`. It’s possible to add it to a player using the editor initialization line roughly the following way: `this addBackpack "tf_rt1523g";`
-* To disable the automatic distribution of long range radios, add the following line to `init.sqf`: `tf_no_auto_long_range_radio = true`
-* To change the encryption codes used by factions (to allow multiple factions talking), add the following code: `tf_west_radio_code = "_bluefor";tf_east_radio_code = "_opfor"; tf_guer_radio_code = "_independent"; `. To allow two factions to contact one another by radio, they must have an identical encryption code (you'll need to change values).
-
-* To set active radio frequency of the local player you may use: `"34.5" call tf_setLongRangeRadioFrequency"`, `"123.5" call tf_setPersonalRadioFrequency`.
-* By default all players in the same group have equals frequencies. If you want to set equal frequencies for the faction: `tf_same_sw_frequencies_for_side = true;`.
-* By default all players of faction have the same frequencies of long range radios. If you want to disable such feature (set the same LR frequencies for group only) use: `tf_same_lr_frequencies_for_side = false`.
-* Using `call generateSwSetting` and `call generateLrSettings` you may generate random settings for personal and LR radios accordingly. Result is array: `[active_channel, volume, frequencies..of..channels, reserved, stereo_setting]`. Such arrays are used in functions below.
-* Set values of `tf_freq_west`, `ft_freq_east` and `tf_freq_guer` together with `tf_same_sw_frequencies_for_side = true` to preset settings of personal radios for some faction. Similarly with  `tf_freq_west_lr`, `ft_freq_east_lr` and `ft_freq_east_lr` together with `tf_same_lr_frequencies_for_side = true`.
-* Set values `(group _player) setVariable["tf_lr_frequency", _value, true]` together with `tf_same_lr_frequencies_for_side = false` to preset LR radio settings for the players of some group. Similarly `tf_sw_frequency` together with `tf_same_sw_frequencies_for_side = false`.
-* `call tf_getTeamSpeakServerName` - get name of TeamSpeak server, `call tf_getTeamSpeakChannelName` - get name of TeamSpeak channel, `call tf_isTeamSpeakPluginEnabled` - is the TeamSpeak plugin active.
-* `tf_radio_channel_name` и `tf_radio_channel_password` - change name and password for serious mode channel.
-* To force vehicle side: `_vehicle setVariable ["tf_side", _value, true]`. Possible values: `"west"`, `"east"`, `"guer".
-
 #####To TeamSpeak servers admins
 To be on the safe side, reduce the level of flood protection: `Right-click on the server> Edit Virtual Server> More> Anti Flood`, set 30, 300, 3000 values (top to bottom).
 
@@ -163,12 +147,12 @@ If this implementation ever becomes popular, it’d be great to avoid piles of i
 * [NorX_Aengell](http://forums.bistudio.com/member.php?99450-NorX_Aengell) for French translation.
 * [lukrop](http://forums.bistudio.com/member.php?78022-lukrop) for code changes.
 * [nikolauska](http://forums.bistudio.com/member.php?75014-nikolauska) ([GitHub](https://github.com/nikolauska)) for sqf code improvements.
-* [Kavinsky] ([GitHub](https://github.com/nikolauska)) for AN/PRC-154 and RF-7800S-TR.
+* [Kavinsky] ([GitHub](https://github.com/nikolauska)) for AN/PRC-154 and RF-7800S-TR and other radios.
 * [JonBons](http://forums.bistudio.com/member.php?81374-JonBons) for code changes.
-* Everyone user (especially who report bugs).
 * [ramius86](https://github.com/ramius86) for Italian translation.
 * KK for [tutorials](http://killzonekid.com/arma-scripting-tutorials-float-to-string-position-to-string/)
 * [Krypto202](http://www.armaholic.com/users.php?m=details&id=45906&u=kripto202) for sounds.
 * [pastor399](http://forums.bistudio.com/member.php?128853-pastor399) for backpacks model and textures.
 * [J0nes](http://forums.bistudio.com/member.php?96513-J0nes) for help with models.
+* Everyone user (especially who report bugs).
 * Sorry guys if I’ve forgot someone by chance.
