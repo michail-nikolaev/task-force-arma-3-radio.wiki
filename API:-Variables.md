@@ -21,13 +21,13 @@
 | `TF_defaultWestAirborneRadio` | `tf_anarc210` | Airborne radio class for BLUEFOR (may be overwritten for concrete faction). |
 | `TF_defaultEastAirborneRadio` | `tf_mr6000l` | Airborne radio class for OPFOR (may be overwritten for concrete faction). |
 | `TF_defaultGuerAirborneRadio` | `tf_anarc164` | Airborne radio class for INDEPENDENT (may be overwritten for concrete faction). |
-| `TF_terrain_interception_coefficient` | `7.0` | Коэффициент, определяющий, с какой силой рельеф мешает передаче по рации. |
-| `TF_max_voice_volume` | `60` | Максимальная дистанция, на которую распространяется звук прямой речи. При выставлении значения выше `60` следует использовать вместе с функцией `TFAR_fnc_setVoiceVolume`. При значениях ниже - ограничивает игрока определенным радиусом слышимости его речи. |
-| `player setVariable ["tf_voiceVolume", 0.6]` | `1.0` | Уровень громкости речи игрока (не влияет на расстояние слышимости). Работает аналогично [fadeSound](https://community.bistudio.com/wiki/fadeSound). |
-| `player setVariable ["tf_unable_to_use_radio", true]` | `false` | При значение `true` игрок не способен воспользоваться рацией. |
-| `player setVariable ["tf_globalVolume", 0.4]` | `1.0` | Глобальный уровень громкости для раций и голоса. Работает аналогично [fadeSound](https://community.bistudio.com/wiki/fadeSound). |
-| `player setVariable ["tf_receivingDistanceMultiplicator", 2]` | `1.0` | Множитель, увеличивающий или уменьшающий дистанцию от передатчика до приемника (игрока). |
-|  `player setVariable ["tf_sendingDistanceMultiplicator", 0.5]` | `1.0` | Множитель, увеличивающий или уменьшающий дальность передачи. |
+| `TF_terrain_interception_coefficient` | `7.0` | Coefficient defines how terrain intercepts radio signal. |
+| `TF_max_voice_volume` | `60` | Maximum distance of direct speak. For values more than `60` should be used together with function `TFAR_fnc_setVoiceVolume`. For values less than `60` - limits speech distance for player to some radios. |
+| `player setVariable ["tf_voiceVolume", 0.6]` | `1.0` | Volume level (gain) of direct speech (not affect the distance). Works like [fadeSound](https://community.bistudio.com/wiki/fadeSound). |
+| `player setVariable ["tf_unable_to_use_radio", true]` | `false` | in case of `true` player is unable to use radio. |
+| `player setVariable ["tf_globalVolume", 0.4]` | `1.0` | Global volume for radio and speech. Works like [fadeSound](https://community.bistudio.com/wiki/fadeSound). |
+| `player setVariable ["tf_receivingDistanceMultiplicator", 2]` | `1.0` | Used for multiplication of distance from transmitter to receiver (player). |
+|  `player setVariable ["tf_sendingDistanceMultiplicator", 0.5]` | `1.0` | Used for multiplication of transmitting range for player. |
 |  _класс_ _фракции_`_backpack_tf_faction_radio` |  | Переопределяет рацию дальней связи для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). |
 |  _класс_ _фракции_`_personal_tf_faction_radio` |  | Переопределяет персональную рацию командира для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). |
 |  _класс_ _фракции_`_rifleman_tf_faction_radio` |  | Переопределяет личную рацию бойца для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). |
