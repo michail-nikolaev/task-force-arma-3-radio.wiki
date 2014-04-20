@@ -16,7 +16,7 @@ Example of config entries:
     } ;
 
 ## Vehicles
-*** Warning: do not set any config properties in base classes which are defined in not your addon - it may lead to conflicts with other addons. ***
+**Warning: do not set any config properties in base classes which are defined in not your addon - it may lead to conflicts with other addons.**
 
 To set radio type in vehicle use following config entry:
 
