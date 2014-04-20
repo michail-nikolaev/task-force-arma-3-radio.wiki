@@ -16,8 +16,22 @@ Example of config entries:
     } ;
 
 ## Vehicles
+*** Warning: do not set any config properties in base classes which are defined in not your addon - it may lead to conflicts with other addons.
+
 To set radio type in vehicle use following config entry:
 
-    class MyVehicle: LandVehicle {
-        tf_RadioType = "some_backpack_radio_class"
+    class MyVehicleWithRadio: LandVehicle {
+        tf_RadioType_api = "some_backpack_radio_class";
+    };
+
+To set if vehicle have inbuilt radio use:
+
+    class MyVehicleWithRadio: LandVehicle {
+        tf_hasLRradio_api = true;
+    };
+
+Also, you may set isolation level of vehicle. If values more than '0.5' then it is impossible hear outside speech inside the vehicle: 
+
+    class MyTankVehicle: LandVehicle {
+        tf_isolatedAmount_api = 0.8;
     };
