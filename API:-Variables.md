@@ -15,12 +15,12 @@
 | `TF_defaultWestPersonalRadio` | `tf_anprc152` | Personal radio class for BLUEFOR (may be overwritten for concrete faction). |
 | `TF_defaultEastPersonalRadio` | `tf_fadak` | Personal radio class for OPFOR (may be overwritten for concrete faction). |
 | `TF_defaultGuerPersonalRadio` | `tf_anprc148jem` | Personal radio class for INDEPENDENT (may be overwritten for concrete faction). |
-| `TF_defaultWestRiflemanRadio` | `tf_rf7800str` | Класс личной рации бойца для стороны BLUEFOR (может быть переопределено для конкретной фракции). |
-| `TF_defaultEastRiflemanRadio` | `tf_pnr1000a` | Класс личной рации бойца для стороны OPFOR (может быть переопределено для конкретной фракции). |
-| `TF_defaultGuerRiflemanRadio` | `tf_anprc154` | Класс личной рации бойца для стороны INDEPENDENT (может быть переопределено для конкретной фракции). |
-| `TF_defaultWestAirborneRadio` | `tf_anarc210` | Класс авиационной рации бойца для стороны BLUEFOR (может быть переопределено для техники). |
-| `TF_defaultEastAirborneRadio` | `tf_mr6000l` | Класс авиационной рации бойца для стороны OPFOR (может быть переопределено для техники). |
-| `TF_defaultGuerAirborneRadio` | `tf_anarc164` | Класс авиационной рации бойца для стороны INDEPENDENT (может быть переопределено для техники). |
+| `TF_defaultWestRiflemanRadio` | `tf_rf7800str` | Rifleman radio class for BLUEFOR (may be overwritten for concrete faction). |
+| `TF_defaultEastRiflemanRadio` | `tf_pnr1000a` | Rifleman radio class for OPFOR (may be overwritten for concrete faction). |
+| `TF_defaultGuerRiflemanRadio` | `tf_anprc154` | Rifleman radio class for INDEPENDENT (may be overwritten for concrete faction). |
+| `TF_defaultWestAirborneRadio` | `tf_anarc210` | Airborne radio class for BLUEFOR (may be overwritten for concrete faction). |
+| `TF_defaultEastAirborneRadio` | `tf_mr6000l` | Airborne radio class for OPFOR (may be overwritten for concrete faction). |
+| `TF_defaultGuerAirborneRadio` | `tf_anarc164` | Airborne radio class for INDEPENDENT (may be overwritten for concrete faction). |
 | `TF_terrain_interception_coefficient` | `7.0` | Коэффициент, определяющий, с какой силой рельеф мешает передаче по рации. |
 | `TF_max_voice_volume` | `60` | Максимальная дистанция, на которую распространяется звук прямой речи. При выставлении значения выше `60` следует использовать вместе с функцией `TFAR_fnc_setVoiceVolume`. При значениях ниже - ограничивает игрока определенным радиусом слышимости его речи. |
 | `player setVariable ["tf_voiceVolume", 0.6]` | `1.0` | Уровень громкости речи игрока (не влияет на расстояние слышимости). Работает аналогично [fadeSound](https://community.bistudio.com/wiki/fadeSound). |
