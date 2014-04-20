@@ -18,7 +18,7 @@ Example of config entries:
 ## Vehicles
 **Warning: do not set any config properties in base classes which are defined in not your addon - it may lead to conflicts with other addons.**
 
-To set radio type in vehicle use following config entry:
+To set radio type in vehicle use following config entry (by default backpack side radio used for land vehicles and airborne side air vehicles):
 
     class MyVehicleWithRadio: LandVehicle {
         tf_RadioType_api = "some_backpack_radio_class";
