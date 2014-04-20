@@ -39,8 +39,8 @@
 | `tf_freq_west_lr` | случайное значение | При установленном `tf_same_lr_frequencies_for_side` используется как настройки раций дальней связи для стороны BLUEFOR (использовать совместно с `TFAR_fnc_generateLrSettings`). |
 | `tf_freq_east_lr` | случайное значение | При установленном `tf_same_lr_frequencies_for_side` используется как настройки раций дальней связи для стороны OPFOR (использовать совместно с `TFAR_fnc_generateLrSettings`). |
 | `tf_freq_guer_lr` | случайное значение | При установленном `tf_same_lr_frequencies_for_side` используется как настройки раций дальней связи для стороны INDEPENDENT (использовать совместно с `TFAR_fnc_generateLrSettings`). |
-| `(group player) getVariable ["tf_sw_frequency"]` | случайное значение | Хранит настройки рации ближней связи для группы. |
-| `(group player) getVariable ["tf_lr_frequency"]` | случайное значение | Хранит настройки рации дальней связи для группы. |
+| `(group player) getVariable ["tf_sw_frequency"]` | случайное значение | Хранит настройки рации ближней связи для группы. Читайте только после вызова (один раз) `TFAR_fnc_processGroupFrequencySettings`. |
+| `(group player) getVariable ["tf_lr_frequency"]` | случайное значение | Хранит настройки рации дальней связи для группы. Читайте только после вызова (один раз) `TFAR_fnc_processGroupFrequencySettings`. |
 | `_vehicle setVariable ["tf_side", _value, true]` | `west`,`east` или `guer`  | Явно устанавливает сторону техники и, как следствие, тип рации в ней. |
 | `_vehicle setVariable ["tf_hasRadio", true, true]` | | Устанавливает наличие рации в технике. |
 | `_vehicle setVariable ["tf_isolatedAmount", 0.5, true]` | 0.0 | Устанавливает уровень изолированности техники. При значении выше `0.5` в технике не слышно, что говорят снаружи (и наоборот).  |
