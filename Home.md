@@ -22,4 +22,5 @@
 ### Addon API
 
 * [Addon API](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/Addon-API)
+* [API для аддонов](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/API-для-аддонов)
 * [Custom radio guide](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/Custom-radio-guide)
