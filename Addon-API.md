@@ -14,3 +14,10 @@ Example of config entries:
             rifleman_tf_faction_radio_api = "some_rifleman_radio_class";
         };
     } ;
+
+## Vehicles
+To set radio type in vehicle use following config entry:
+
+    class MyVehicle: LandVehicle {
+        tf_RadioType = "some_backpack_radio_class"
+    };
