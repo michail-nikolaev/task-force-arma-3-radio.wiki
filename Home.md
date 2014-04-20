@@ -10,6 +10,9 @@
 * [API: Variables](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/API:-Variables)
 * [API: Переменные](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/API:-Переменные)
 
+###  Modules
+* Modules
+
 ### Script API
 
 * [Clasess](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki/Classes)
