@@ -7,14 +7,14 @@
 | `tf_west_radio_code` | `_bluefor` | Encryption code of BLUEFOR. |
 | `tf_east_radio_code` | `_opfor` | Encryption code of OPFOR. |
 | `tf_guer_radio_code` | `_independent` (in case if they are friendly to some side - they use it's code). |  Encryption code INDEPENDENT. |
-| `tf_radio_channel_name` | `TaskForceRadio` | Имя канала TS для "серьезного" режима. |
-| `tf_radio_channel_password` | `123` | Пароль для канала TS для "серьезного" режима. |
-| `TF_defaultWestBackpack` | `tf_rt1523g` | Класс рации дальней связи для стороны BLUEFOR (может быть переопределено для конкретной фракции). |
-| `TF_defaultEastBackpack` | `tf_mr3000` | Класс рации дальней связи для стороны OPFOR (может быть переопределено для конкретной фракции). |
-| `TF_defaultGuerBackpack` | `tf_anprc155` | Класс рации дальней связи для стороны INDEPENDENT (может быть переопределено для конкретной фракции). |
-| `TF_defaultWestPersonalRadio` | `tf_anprc152` | Класс персональной рации командира для стороны BLUEFOR (может быть переопределено для конкретной фракции). |
-| `TF_defaultEastPersonalRadio` | `tf_fadak` | Класс персональной рации командира для стороны OPFOR (может быть переопределено для конкретной фракции). |
-| `TF_defaultGuerPersonalRadio` | `tf_anprc148jem` | Класс персональной рации командира для стороны INDEPENDENT (может быть переопределено для конкретной фракции). |
+| `tf_radio_channel_name` | `TaskForceRadio` | TS channel name for "serious" mode. |
+| `tf_radio_channel_password` | `123` | TS channel password for "serious" mode. |
+| `TF_defaultWestBackpack` | `tf_rt1523g` | Long range radio class for BLUEFOR (may be overwritten for concrete faction). |
+| `TF_defaultEastBackpack` | `tf_mr3000` | Long range radio class for OPFOR (may be overwritten for concrete faction). |
+| `TF_defaultGuerBackpack` | `tf_anprc155` | Long range radio class for INDEPENDENT (may be overwritten for concrete faction). |
+| `TF_defaultWestPersonalRadio` | `tf_anprc152` | Personal radio class for BLUEFOR (may be overwritten for concrete faction). |
+| `TF_defaultEastPersonalRadio` | `tf_fadak` | Personal radio class for OPFOR (may be overwritten for concrete faction). |
+| `TF_defaultGuerPersonalRadio` | `tf_anprc148jem` | Personal radio class for INDEPENDENT (may be overwritten for concrete faction). |
 | `TF_defaultWestRiflemanRadio` | `tf_rf7800str` | Класс личной рации бойца для стороны BLUEFOR (может быть переопределено для конкретной фракции). |
 | `TF_defaultEastRiflemanRadio` | `tf_pnr1000a` | Класс личной рации бойца для стороны OPFOR (может быть переопределено для конкретной фракции). |
 | `TF_defaultGuerRiflemanRadio` | `tf_anprc154` | Класс личной рации бойца для стороны INDEPENDENT (может быть переопределено для конкретной фракции). |
