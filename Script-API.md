@@ -114,8 +114,8 @@
 
 **Parameters:** 
 
-0:ARRAY/STRING - Source Radio (SW/LR)
-1:ARRAY/STRING - Destination Radio (SW/LR)
+* 0:ARRAY/STRING - Source Radio (SW/LR)
+* 1:ARRAY/STRING - Destination Radio (SW/LR)
 
 **Returns:**
 
@@ -623,7 +623,7 @@ Called internally by CBA UI
 
 **Parameters:** 
 
-ARRAY:
+* ARRAY:
 * 0 - Object - Player
 * 1 - Boolean - Force or not
 
@@ -747,7 +747,7 @@ _settings = call TFAR_fnc_generateSwSettings;
 
 **Parameters:** 
 
-Array: Radio
+* Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -777,7 +777,7 @@ _channel = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getAdditionalLrChannel;
 
 **Parameters:** 
 
-Array: Radio
+* Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -927,7 +927,7 @@ Only works for CfgVehicles.
 
 **Parameters:** 
 
-Array: Radio
+* Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -1013,7 +1013,7 @@ _classes = call TFAR_fnc_getDefaultRadioClasses;
 
 **Parameters:** 
 
-Array: Radio
+* Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -1044,7 +1044,7 @@ _channel = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getLrChannel;
 
 **Parameters:** 
 
-Array: Radio
+* Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -1162,7 +1162,7 @@ Returns the current settings for the passed radio.
 
 **Parameters:** 
 
-Array: Radio
+* Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -1192,7 +1192,7 @@ _stereo = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getLrStereo;
 
 **Parameters:** 
 
-Array: Radio
+* Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -2209,7 +2209,7 @@ call TFAR_fnc_sendVersionInfo;
 
 **Parameters:** 
 
-ARRAY:
+* ARRAY:
 * 0: OBJECT - Radio
 * 1: STRING - Radio ID
 
@@ -2535,7 +2535,7 @@ Allows setting of the encryption code for individual radios.
 
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
-2: ARRAY - Settings, usually acquired via TFAR_fnc_getLrSettings and then changed.
+* 2: ARRAY - Settings, usually acquired via TFAR_fnc_getLrSettings and then changed.
 
 **Returns:**
 
@@ -2742,7 +2742,7 @@ Allows setting of the encryption code for individual radios.
 **Parameters:** 
 
 * 0: STRING - Radio classname
-1: ARRAY - Settings, usually acquired via TFAR_fnc_getSwSettings and then changed.
+* 1: ARRAY - Settings, usually acquired via TFAR_fnc_getSwSettings and then changed.
 
 **Returns:**
 
