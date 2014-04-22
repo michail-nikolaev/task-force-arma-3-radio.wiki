@@ -1481,7 +1481,7 @@ _vehicleSide = (vehicle player) call TFAR_fnc_getVehicleSide;
 
 **Parameters:** 
 
-* OBJECT: Vehicle to checl
+* OBJECT: Vehicle to check
 
 **Returns:**
 
