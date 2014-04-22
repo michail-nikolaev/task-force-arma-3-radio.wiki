@@ -747,7 +747,7 @@ _settings = call TFAR_fnc_generateSwSettings;
 
 **Parameters:** 
 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -777,7 +777,7 @@ _channel = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getAdditionalLrChannel;
 
 **Parameters:** 
 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -927,7 +927,7 @@ Only works for CfgVehicles.
 
 **Parameters:** 
 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -1013,7 +1013,7 @@ _classes = call TFAR_fnc_getDefaultRadioClasses;
 
 **Parameters:** 
 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -1044,7 +1044,7 @@ _channel = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getLrChannel;
 
 **Parameters:** 
 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -1162,7 +1162,7 @@ Returns the current settings for the passed radio.
 
 **Parameters:** 
 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -1192,7 +1192,7 @@ _stereo = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getLrStereo;
 
 **Parameters:** 
 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
