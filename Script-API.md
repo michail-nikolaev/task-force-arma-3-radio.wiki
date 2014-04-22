@@ -113,6 +113,7 @@
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 0:ARRAY/STRING - Source Radio (SW/LR)
 1:ARRAY/STRING - Destination Radio (SW/LR)
 
@@ -144,6 +145,7 @@ Copies the settings from a radio to another.
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -172,6 +174,7 @@ call TFAR_fnc_HideHint;
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: STRING - Hint text
 * 1: STRING - Request string
 * (Optional)2: NUMBER  - Hint display time
@@ -206,6 +209,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -233,6 +237,7 @@ call TFAR_fnc_serverInit;
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: STRING - Text to display
 * 1: Number - Time to display the hint (-1 for infinite)
 
@@ -262,6 +267,7 @@ Displays a hint at the bottom right of the screen.
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: OBJECT/STRING - Radio
 * 1: BOOLEAN - is LR radio
 
@@ -293,6 +299,7 @@ Displays a hint at the bottom right of the screen.
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: OBJECT/STRING - Radio
 * 1: BOOLEAN - DD radio (Optional)
 
@@ -327,6 +334,7 @@ Displays a hint at the bottom right of the screen.
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -354,6 +362,7 @@ Called by ArmA via functions library.
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -381,6 +390,7 @@ _radio = call TFAR_fnc_activeLRRadio;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -408,6 +418,7 @@ _radio = call TFAR_fnc_activeSwRadio;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -435,6 +446,7 @@ _radio = call TFAR_fnc_backpackLR;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * OBJECT - Unit to calculate terrain interception with.
 
 **Returns:**
@@ -462,6 +474,7 @@ _interception = soldier2 call TFAR_fnc_calcTerrainInterception;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: BOOLEAN - Whether the unit is isolated and inside a vehicle.
 * 1: NUMBER - The eye depth.
 
@@ -490,6 +503,7 @@ _canSpeak = [false, -12] call TFAR_fnc_canSpeak;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: NUMBER - Depth
 * 1: BOOLEAN - Isolated and inside
 
@@ -518,6 +532,7 @@ _canUseDD = [-12,true] call TFAR_fnc_canUseDDRadio;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: OBJECT - Unit
 * 1: BOOLEAN - Isolated and inside
 * 2: BOOLEAN - Can Speak
@@ -548,6 +563,7 @@ _canUseSW = [player, false, false, 10] call TFAR_fnc_canUseLrRadio;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: OBJECT - Unit
 * 1: BOOLEAN - Isolated and inside
 * 2: BOOLEAN - Can Speak
@@ -578,6 +594,7 @@ _canUseSW = [player, false, false, 10] call TFAR_fnc_canUseSwRadio;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -605,6 +622,7 @@ Called internally by CBA UI
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 ARRAY:
 * 0 - Object - Player
 * 1 - Boolean - Force or not
@@ -636,6 +654,7 @@ If false - normal behaviour restore.
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: NUMBER - Channels
 * 1: NUMBER - Max frequency
 * 2: NUMBER - Min frequency
@@ -670,6 +689,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * OPTIONAL: BOOLEAN - false to generate settings without generating frequencies.
 
 **Returns:**
@@ -698,6 +718,7 @@ _settings = call TFAR_fnc_generateLrSettings;
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * OPTIONAL: BOOLEAN - false to generate settings without generating frequencies.
 
 **Returns:**
@@ -725,6 +746,7 @@ _settings = call TFAR_fnc_generateSwSettings;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
@@ -754,6 +776,7 @@ _channel = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getAdditionalLrChannel;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
@@ -783,6 +806,7 @@ _stereo = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getAdditionalLrStereo;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * STRING: Radio classname
 
 **Returns:**
@@ -810,6 +834,7 @@ _channel = (call TFAR_fnc_ActiveSwRadio) call TFAR_fnc_getAdditionalSwChannel;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * STRING: Radio classname
 
 **Returns:**
@@ -837,6 +862,7 @@ _stereo = (call TFAR_fnc_ActiveSwRadio) call TFAR_fnc_getAdditionalSwStereo;
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: OBJECT/String - Radio
 * 1: NUMBER - Channel
 
@@ -869,6 +895,7 @@ Returns the frequency for the passed channel and radio.
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: STRING - Item classname
 * 1: STRING - property
 * 2: ANYTHING - Default (Optional)
@@ -899,6 +926,7 @@ Only works for CfgVehicles.
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
@@ -928,6 +956,7 @@ _stereo = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getCurrentLrStereo;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * STRING: Radio classname
 
 **Returns:**
@@ -955,6 +984,7 @@ _stereo = (call TFAR_fnc_ActiveSwRadio) call TFAR_fnc_getCurrentSwStereo;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -982,6 +1012,7 @@ _classes = call TFAR_fnc_getDefaultRadioClasses;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
@@ -1012,6 +1043,7 @@ _channel = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getLrChannel;
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
@@ -1042,6 +1074,7 @@ _frequency = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getLrFrequency;
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: OBJECT - Radio
 
 **Returns:**
@@ -1069,6 +1102,7 @@ Returns the encryption code for the passed radio.
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: OBJECT - Backpack/vehicle
 * 1: STRING - Property name
 
@@ -1098,6 +1132,7 @@ Returns the encryption code for the passed radio.
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: OBJECT - Radio
 * 1: STRING - Radio Qualifier
 
@@ -1126,6 +1161,7 @@ Returns the current settings for the passed radio.
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
@@ -1155,6 +1191,7 @@ _stereo = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getLrStereo;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
@@ -1184,6 +1221,7 @@ _volume = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getLrVolume;
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: SIDE - side
 * 1: NUMBER - radio type : Range [0,2] (0 - LR, 1 - SW, 2 - Rifleman)
 
@@ -1214,6 +1252,7 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * STRING: Radio classname
 
 **Returns:**
@@ -1242,6 +1281,7 @@ _channel = (call TFAR_fnc_ActiveSwRadio) call TFAR_fnc_getSwChannel;
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * STRING: Radio classname
 
 **Returns:**
@@ -1270,6 +1310,7 @@ _frequency = (call TFAR_fnc_ActiveSwRadio) call TFAR_fnc_getSwFrequency;
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: STRING - Radio classname
 
 **Returns:**
@@ -1298,6 +1339,7 @@ Returns the encryption code for the passed radio.
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: String - Radio classname
 
 **Returns:**
@@ -1325,6 +1367,7 @@ Returns the current settings for the passed radio.
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * STRING: Radio classname
 
 **Returns:**
@@ -1352,6 +1395,7 @@ _stereo = (call TFAR_fnc_ActiveSwRadio) call TFAR_fnc_getSwStereo;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * STRING: Radio classname
 
 **Returns:**
@@ -1379,6 +1423,7 @@ _volume = (call TFAR_fnc_ActiveSwRadio) call TFAR_fnc_getSwVolume;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -1406,6 +1451,7 @@ call TFAR_fnc_getTransmittingDistanceMultiplicator;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * OBJECT: vehicle
 
 **Returns:**
@@ -1434,6 +1480,7 @@ _vehicleSide = (vehicle player) call TFAR_fnc_getVehicleSide;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * OBJECT: Vehicle to checl
 
 **Returns:**
@@ -1462,6 +1509,7 @@ _present = (vehicle player) call TFAR_fnc_hasVehicleRadio;;
 
 **Parameters:** 
 
+
 **Returns:**
 
  * Nothing
@@ -1487,6 +1535,7 @@ Initialises variables based on module settings.
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 
 **Returns:**
 
@@ -1514,6 +1563,7 @@ Initialises variables based on module settings.
 
 **Parameters:** 
 
+
 **Returns:**
 
  * Nothing
@@ -1539,6 +1589,7 @@ Initialises variables based on module settings.
 * [Garth de Wet (LH)](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: STRING - Radio classname
 
 **Returns:**
@@ -1569,6 +1620,7 @@ hint "Prototype";
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * STRING - Radio classname
 
 **Returns:**
@@ -1596,6 +1648,7 @@ _isRadio = "NotARadioClass" call TFAR_fnc_isRadio;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * OBJECT - The vehicle
 
 **Returns:**
@@ -1623,6 +1676,7 @@ _isolated = (vehicle player) call TFAR_fnc_isVehicleIsolated;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: OBJECT - unit
 * 1: BOOLEAN - Is near player
 
@@ -1651,6 +1705,7 @@ Prepares the position coordinates of the passed unit.
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -1678,6 +1733,7 @@ call TFAR_fnc_processGroupFrequencySettings;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: NUMBER - Channel : Range (0,8)
 
 **Returns:**
@@ -1704,6 +1760,7 @@ Called by CBA.
 
 
 **Parameters:** 
+
 * 0: STRING - Direction to cycle : VALUES (next, prev)
 
 **Returns:**
@@ -1730,6 +1787,7 @@ Handled via CBA's onKey eventhandler.
 
 
 **Parameters:** 
+
 * 0: NUMBER - Stereo number : Range (0,2) (0 - Both, 1 - Left, 2 - Right)
 
 **Returns:**
@@ -1757,6 +1815,7 @@ Called via CBA onKey EventHandler
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -1785,6 +1844,7 @@ call TFAR_fnc_processPlayerPositions;
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -1812,6 +1872,7 @@ call TFAR_fnc_processRespawn;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: NUMBER - Channel : Range (0,7)
 
 **Returns:**
@@ -1838,6 +1899,7 @@ Called by CBA.
 
 
 **Parameters:** 
+
 * 0: STRING - Direction to cycle : VALUES (next, prev)
 
 **Returns:**
@@ -1864,6 +1926,7 @@ Handled via CBA's onKey eventhandler.
 
 
 **Parameters:** 
+
 * 0: NUMBER - Stereo number : Range (0,2) (0 - Both, 1 - Left, 2 - Right)
 
 **Returns:**
@@ -1891,6 +1954,7 @@ Called via CBA onKey EventHandler
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -1919,6 +1983,7 @@ Replaces a player's radios if there are any prototype radios.
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * BOOLEAN - Regardless of whether the radio is prototype or not, return it as a radio to be replaced.
 
 **Returns:**
@@ -1947,6 +2012,7 @@ _radios = false call TFAR_fnc_radioToRequestCount;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -1973,6 +2039,7 @@ _radios = call TFAR_fnc_radiosList;
 
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -2000,6 +2067,7 @@ _radios = call TFAR_fnc_radiosListSorted;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -2028,6 +2096,7 @@ spawn TFAR_fnc_requestRadios;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -2055,6 +2124,7 @@ call TFAR_fnc_sendFrequencyInfo;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 1: OBJECT - Unit
 
 **Returns:**
@@ -2082,6 +2152,7 @@ Notifies the plugin about a player
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * OBJECT - Unit that was killed
 
 **Returns:**
@@ -2109,6 +2180,7 @@ player call TFAR_fnc_sendPlayerKilled;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -2136,6 +2208,7 @@ call TFAR_fnc_sendVersionInfo;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 ARRAY:
 * 0: OBJECT - Radio
 * 1: STRING - Radio ID
@@ -2165,6 +2238,7 @@ TF_lr_dialog_radio call TFAR_fnc_setActiveLrRadio;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * STRING - Radio ID
 
 **Returns:**
@@ -2192,6 +2266,7 @@ Sets the active SW radio.
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 * 2: NUMBER - Channel : Range (0,8)
@@ -2221,6 +2296,7 @@ Sets the radio to the passed channel or disables it (if current additional passe
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 * 2: NUMBER - Stereo setting : Range (0,2) (0 - Both, 1 - Left, 2 - Right)
@@ -2250,6 +2326,7 @@ Sets the stereo setting for additional channel the passed radio
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: STRING - Radio classname
 * 1: NUMBER - Channel
 
@@ -2278,6 +2355,7 @@ Sets the additional channel for the passed radio or disables it (if additional c
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: STRING - Radio
 * 1: NUMBER - Stereo : Range (0,2) (0 - Both, 1 - Left, 2 - Right)
 
@@ -2306,6 +2384,7 @@ Sets the stereo setting for additional channel the SW radio
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: OBJECT/String - Radio
 * 1: NUMBER - Channel
 * 2: STRING - Frequency
@@ -2338,6 +2417,7 @@ Sets the frequency for the channel on the passed radio.
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * STRING - Frequency
 
 **Returns:**
@@ -2365,6 +2445,7 @@ Sets the frequency for the active channel on the active LR radio.
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 * 2: NUMBER - Channel : Range (0,8)
@@ -2394,6 +2475,7 @@ Sets the radio to the passed channel
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 * 2: STRING - Frequency
@@ -2424,6 +2506,7 @@ Sets the frequency for the active channel
 
 **Parameters:** 
 
+
 **Returns:**
 
  * Nothing
@@ -2449,6 +2532,7 @@ Allows setting of the encryption code for individual radios.
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 2: ARRAY - Settings, usually acquired via TFAR_fnc_getLrSettings and then changed.
@@ -2480,6 +2564,7 @@ _settings set [0, 2]; // sets the active channel to 2
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 * 2: NUMBER - Stereo setting : Range (0,2) (0 - Both, 1 - Left, 2 - Right)
@@ -2509,6 +2594,7 @@ Sets the stereo setting for the passed radio
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 * 2: NUMBER - Volume : Range (0,10)
@@ -2538,6 +2624,7 @@ Sets the volume for the passed radio
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * STRING - Frequency
 
 **Returns:**
@@ -2565,6 +2652,7 @@ Sets the frequency for the active SW radio to passed frequency
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: STRING - Radio classname
 * 1: NUMBER - Channel
 
@@ -2594,6 +2682,7 @@ Sets the channel for the passed radio
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: STRING - Radio classname
 * 1: STRING - Frequency
 
@@ -2622,6 +2711,7 @@ Sets the frequency for the currently active channel
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: STRING - Radio classname
 * 1: STRING - Encryption code.
 
@@ -2650,6 +2740,7 @@ Allows setting of the encryption code for individual radios.
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: STRING - Radio classname
 1: ARRAY - Settings, usually acquired via TFAR_fnc_getSwSettings and then changed.
 
@@ -2680,6 +2771,7 @@ _settings set [0, 2]; // sets the active channel to 2
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: STRING - Radio
 * 1: NUMBER - Stereo : Range (0,2) (0 - Both, 1 - Left, 2 - Right)
 
@@ -2708,6 +2800,7 @@ Sets the stereo setting for the SW radio
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: STRING - Radio
 * 1: NUMBER - Volume : Range (0,10)
 
@@ -2736,6 +2829,7 @@ Sets the volume for the SW radio
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: NUMBER - Volume : Range (0,TF_max_voice_volume)
 
 **Returns:**
@@ -2764,6 +2858,7 @@ Sets the volume for the player's voice in game
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -2792,6 +2887,7 @@ Called internally by CBA UI
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -2819,6 +2915,7 @@ Called internally by CBA UI
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
@@ -2847,6 +2944,7 @@ call TFAR_fnc_updateDDDialog;
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: STRING - Format to display channel with. Requires %1. (Optional)
 
 **Returns:**
@@ -2878,6 +2976,7 @@ call TFAR_fnc_updateLRDialogToChannel;
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
+
 * 0: STRING - Format to display channel with. Requires %1. (Optional)
 
 **Returns:**
@@ -2908,6 +3007,7 @@ call TFAR_fnc_updateSWDialogToChannel;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: OBJECT - The unit to check.
 
 **Returns:**
@@ -2935,6 +3035,7 @@ _vehicleID = player call TFAR_fnc_vehicleID;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * 0: OBJECT - The unit to check.
 
 **Returns:**
@@ -2962,6 +3063,7 @@ _isolated = player call TFAR_fnc_vehicleIsIsolatedAndInside;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
+
 * Nothing
 
 **Returns:**
