@@ -113,8 +113,8 @@
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
-* 0:ARRAY/STRING - Source Radio (SW/LR)
-* 1:ARRAY/STRING - Destination Radio (SW/LR)
+0:ARRAY/STRING - Source Radio (SW/LR)
+1:ARRAY/STRING - Destination Radio (SW/LR)
 
 **Returns:**
 
@@ -582,7 +582,7 @@ _canUseSW = [player, false, false, 10] call TFAR_fnc_canUseSwRadio;
 
 **Returns:**
 
- * ARRAY:
+ * ARRAY: CBA UI menu.
 
 
 **Description:**
@@ -605,7 +605,7 @@ Called internally by CBA UI
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
-* ARRAY:
+ARRAY:
 * 0 - Object - Player
 * 1 - Boolean - Force or not
 
@@ -674,7 +674,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
 
 **Returns:**
 
- * ARRAY: Settings
+ * ARRAY: Settings [0: NUMBER - Active channel, 1: NUMBER - Volume, 2: ARRAY - Frequencies for channels, 3: NUMBER - Stereo setting, 4: STRING - Encryption code, 5: NUMBER - Additional active channel, 6: NUMBER - Additional active channel stereo mode]
 
 
 **Description:**
@@ -702,7 +702,7 @@ _settings = call TFAR_fnc_generateLrSettings;
 
 **Returns:**
 
- * ARRAY: Settings
+ * ARRAY: Settings [0: NUMBER - Active channel, 1: NUMBER - Volume, 2: ARRAY - Frequencies for channels, 3: NUMBER - Stereo setting, 4: STRING - Encryption code, 5: NUMBER - Additional active channel, 6: NUMBER - Additional active channel stereo mode]
 
 
 **Description:**
@@ -725,7 +725,7 @@ _settings = call TFAR_fnc_generateSwSettings;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -754,7 +754,7 @@ _channel = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getAdditionalLrChannel;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -899,7 +899,7 @@ Only works for CfgVehicles.
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -982,7 +982,7 @@ _classes = call TFAR_fnc_getDefaultRadioClasses;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -1012,7 +1012,7 @@ _channel = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getLrChannel;
 * [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -1126,7 +1126,7 @@ Returns the current settings for the passed radio.
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -1155,7 +1155,7 @@ _stereo = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getLrStereo;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
-* Array: Radio
+Array: Radio
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
 
@@ -2136,7 +2136,7 @@ call TFAR_fnc_sendVersionInfo;
 * [NKey](https://github.com/michail-nikolaev)
 
 **Parameters:** 
-* ARRAY:
+ARRAY:
 * 0: OBJECT - Radio
 * 1: STRING - Radio ID
 
@@ -2451,7 +2451,7 @@ Allows setting of the encryption code for individual radios.
 **Parameters:** 
 * 0: OBJECT - Radio object
 * 1: STRING - Radio ID
-* 2: ARRAY - Settings, usually acquired via TFAR_fnc_getLrSettings and then changed.
+2: ARRAY - Settings, usually acquired via TFAR_fnc_getLrSettings and then changed.
 
 **Returns:**
 
@@ -2651,7 +2651,7 @@ Allows setting of the encryption code for individual radios.
 
 **Parameters:** 
 * 0: STRING - Radio classname
-* 1: ARRAY - Settings, usually acquired via TFAR_fnc_getSwSettings and then changed.
+1: ARRAY - Settings, usually acquired via TFAR_fnc_getSwSettings and then changed.
 
 **Returns:**
 
@@ -2796,7 +2796,7 @@ Called internally by CBA UI
 
 **Returns:**
 
- * ARRAY:
+ * ARRAY: CBA UI menu.
 
 
 **Description:**
@@ -2966,7 +2966,7 @@ _isolated = player call TFAR_fnc_vehicleIsIsolatedAndInside;
 
 **Returns:**
 
- * ARRAY:
+ * ARRAY: 0 - Object - Vehicle, 1 - String - Radio Settings ID
 
 
 **Description:**
