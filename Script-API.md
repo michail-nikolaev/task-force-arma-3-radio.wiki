@@ -902,7 +902,7 @@ Returns the frequency for the passed channel and radio.
 
 **Returns:**
 
- * NUMBER - Result
+ * NUMBER or TEXT - Result
 
 
 **Description:**
@@ -914,7 +914,7 @@ Only works for CfgVehicles.
 **Example:**
 
 ```
-
+[_LRradio, "tf_hasLrRadio", 0] call TFAR_fnc_getConfigProperty;
 ```
 
 
@@ -1108,7 +1108,7 @@ Returns the encryption code for the passed radio.
 
 **Returns:**
 
- * NUMBER - Value of property
+ * NUMBER or TEXT- Value of property
 
 
 **Description:**
