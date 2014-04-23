@@ -30,7 +30,7 @@ To set if vehicle have inbuilt radio use:
         tf_hasLRradio_api = true;
     };
 
-You may set isolation level of vehicle. If values more than '0.5' then it is impossible hear outside speech inside the vehicle (in future it will used as sound modifier): 
+You may set isolation level of vehicle. If values more than '0.5' then it is impossible hear outside speech inside the vehicle (in future this value will be used as sound modifier): 
 
     class MyTankVehicle: LandVehicle {
         tf_isolatedAmount_api = 0.8;
