@@ -27,7 +27,7 @@ To set radio type in vehicle use following config entry (by default backpack sid
 To set if vehicle have inbuilt radio use:
 
     class MyVehicleWithRadio: LandVehicle {
-        tf_hasLRradio_api = true;
+        tf_hasLRradio_api = 1; // 1 = true, 0 = false
     };
 
 You may set isolation level of vehicle. If values more than '0.5' then it is impossible hear outside speech inside the vehicle (in future this value will be used as sound modifier): 
