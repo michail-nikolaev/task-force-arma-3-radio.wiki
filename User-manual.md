@@ -53,6 +53,10 @@ _v0.9.0 (xx-xx-2014)_
 | `CTRL`&nbsp;+&nbsp;`TAB` | To change the direct speech volume. You can talk: Whispering, Normal or Yelling. Does not affect the signal volume in the radio transmission. |
 | `SHIFT`&nbsp;+&nbsp;`P` | To open an underwater transceiver interface (you should be wearing a rebreather). | 
 | `ALT`&nbsp;+&nbsp;`Caps Lock` | To talk on underwater transceiver. |
+| `CTRL`&nbsp;+&nbsp;`]`| Select next personal radio. |
+| `CTRL`&nbsp;+&nbsp;`[`| Select previouse personal radio. |
+| `CTRL`&nbsp;+&nbsp;`ALT``&nbsp;+&nbsp;`]`| Select next long range radio. |
+| `CTRL`&nbsp;+&nbsp;`ALT``&nbsp;+&nbsp;`[`| Select previous long range radio. |
 | `ESC` | To exit from the radio interface. |
 
 > You can reconfigure the keys in the configuration file, which can be found in the game folder `...\Arma 3\userconfig\task_force_radio\radio_keys.hpp`. The file is edited in Notepad.
