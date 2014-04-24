@@ -59,6 +59,8 @@ _v0.9.0 (xx-xx-2014)_
 | `CTRL`&nbsp;+&nbsp;`ALT`&nbsp;+&nbsp;`[`| Select previous long range radio. |
 | `CTRL`&nbsp;+&nbsp;`[←,↑,→]`| Change personal radio stereo mode. |
 | `ALT`&nbsp;+&nbsp;`[←,↑,→]`| Change long range radio stereo mode. |
+| `T` | Transmit on additional channel of personal radio. |
+| `Y` | Transmit on additional channel of long range radio. |
 | `ESC` | To exit from the radio interface. |
 
 > You can reconfigure the keys in the configuration file, which can be found in the game folder `...\Arma 3\userconfig\task_force_radio\radio_keys.hpp`. The file is edited in Notepad.
