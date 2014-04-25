@@ -54,7 +54,7 @@ _v0.9.0 (xx-xx-2014)_
 | `SHIFT`&nbsp;+&nbsp;`P` | To open an underwater transceiver interface (you should be wearing a rebreather). | 
 | `ALT`&nbsp;+&nbsp;`Caps Lock` | To talk on underwater transceiver. |
 | `CTRL`&nbsp;+&nbsp;`]`| Select next personal radio. |
-| `CTRL`&nbsp;+&nbsp;`[`| Select previouse personal radio. |
+| `CTRL`&nbsp;+&nbsp;`[`| Select previous personal radio. |
 | `CTRL`&nbsp;+&nbsp;`ALT`&nbsp;+&nbsp;`]`| Select next long range radio. |
 | `CTRL`&nbsp;+&nbsp;`ALT`&nbsp;+&nbsp;`[`| Select previous long range radio. |
 | `CTRL`&nbsp;+&nbsp;`[←,↑,→]`| Change personal radio stereo mode. |
