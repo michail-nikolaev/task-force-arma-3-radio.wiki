@@ -31,7 +31,9 @@
 |  _faction_ _class_`_backpack_tf_faction_radio` |  | Overwrites long range radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
 |  _faction_ _class_`_personal_tf_faction_radio` |  | Overwrites personal radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
 |  _faction_ _class_`_rifleman_tf_faction_radio` |  | Overwrites rifleman radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
-| `tf_same_sw_frequencies_for_side`  | `false`  | Generate equal settings of short range radios for whole side. |
+| `tf_same_sw_frequencies_for_side`  | `false`  | Generate equal settings of short range radios for whole 
+|  _faction_ _class_`_airborne_tf_faction_radio` |  | Overwrites airborne radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
+side. |
 | `tf_same_lr_frequencies_for_side` | `true` | Generate equal settings of long range radios for whole side. |
 | `tf_freq_west` | random value | In case of set `tf_same_sw_frequencies_for_side` used as settings for BLUEFOR short range radios (use together with `TFAR_fnc_generateSwSettings`). |
 | `tf_freq_east` | random value | In case of set `tf_same_sw_frequencies_for_side` used as settings for OPFOR short range radios (use together with `TFAR_fnc_generateSwSettings`). |
