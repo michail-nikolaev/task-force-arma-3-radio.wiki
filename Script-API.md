@@ -989,7 +989,7 @@ _stereo = (call TFAR_fnc_ActiveSwRadio) call TFAR_fnc_getCurrentSwStereo;
 
 **Returns:**
 
- * ARRAY - [defaultLR, defaultPersonal, defaultRifleman]
+ * ARRAY - [defaultLR, defaultPersonal, defaultRifleman, defaultAirborne]
 
 
 **Description:**
