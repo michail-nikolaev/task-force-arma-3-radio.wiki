@@ -31,7 +31,9 @@
 |  _класс_ _фракции_`_backpack_tf_faction_radio` |  | Переопределяет рацию дальней связи для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). |
 |  _класс_ _фракции_`_personal_tf_faction_radio` |  | Переопределяет персональную рацию командира для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). | 
 |  _класс_ _фракции_`_rifleman_tf_faction_radio` |  | Переопределяет личную рацию бойца для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). |
-| `tf_same_sw_frequencies_for_side`  | `false`  | Генерировать одинаковые частоты ближней связи для всей стороны. |
+|  _класс_ _фракции_`_airborne_tf_faction_radio` |  | Переопределяет авиационную рацию для фракции. Для того, чтобы получить класс фракции следует воспользоваться командой [faction](https://community.bistudio.com/wiki/faction). |
+| `tf_same_sw_frequencies_for_side`  | `false`  | Генерировать одинаковые частоты ближней связи для всей 
+стороны. |
 | `tf_same_lr_frequencies_for_side` | `true` | Генерировать одинаковые частоты дальней связи для всей стороны. |
 | `tf_freq_west` | случайное значение | При установленном `tf_same_sw_frequencies_for_side` используется как настройки раций ближней связи для стороны BLUEFOR (использовать совместно с `TFAR_fnc_generateSwSettings`). |
 | `tf_freq_east` | случайное значение | При установленном `tf_same_sw_frequencies_for_side` используется как настройки раций ближней связи для стороны OPFOR (использовать совместно с `TFAR_fnc_generateSwSettings`). |
