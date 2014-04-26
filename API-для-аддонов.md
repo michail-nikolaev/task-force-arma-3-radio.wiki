@@ -12,6 +12,7 @@
             backpack_tf_faction_radio_api = "some_backpack_radio_class";
             personal_tf_faction_radio_api = "some_personal_radio_class";
             rifleman_tf_faction_radio_api = "some_rifleman_radio_class";
+            airborne_tf_faction_radio_api = "some_airborne_radio_class";
         };
     } ;
 
