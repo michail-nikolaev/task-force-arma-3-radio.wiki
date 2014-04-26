@@ -163,7 +163,7 @@ If this implementation ever becomes popular, it’d be great to avoid piles of i
 * [NorX_Aengell](http://forums.bistudio.com/member.php?99450-NorX_Aengell) for French translation.
 * [lukrop](http://forums.bistudio.com/member.php?78022-lukrop) for code changes.
 * [nikolauska](http://forums.bistudio.com/member.php?75014-nikolauska) ([GitHub](https://github.com/nikolauska)) for sqf code improvements.
-* [Kavinsky] ([GitHub](https://github.com/nikolauska)) for AN/PRC-154 and RF-7800S-TR and other radios.
+* [Kavinsky] ( [GitHub](https://github.com/nikolauska) ) for AN/PRC-154 and RF-7800S-TR and other radios.
 * [JonBons](http://forums.bistudio.com/member.php?81374-JonBons) for code changes.
 * [ramius86](https://github.com/ramius86) for Italian translation.
 * KK for [tutorials](http://killzonekid.com/arma-scripting-tutorials-float-to-string-position-to-string/)
