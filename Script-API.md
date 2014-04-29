@@ -44,6 +44,8 @@
 * [TFAR_fnc_getSwSettings](#TFAR_fnc_getSwSettings)
 * [TFAR_fnc_getSwStereo](#TFAR_fnc_getSwStereo)
 * [TFAR_fnc_getSwVolume](#TFAR_fnc_getSwVolume)
+* [TFAR_fnc_getTeamSpeakChannelName](#TFAR_fnc_getTeamSpeakChannelName)
+* [TFAR_fnc_getTeamSpeakServerName](#TFAR_fnc_getTeamSpeakServerName)
 * [TFAR_fnc_getTransmittingDistanceMultiplicator](#TFAR_fnc_getTransmittingDistanceMultiplicator)
 * [TFAR_fnc_getVehicleSide](#TFAR_fnc_getVehicleSide)
 * [TFAR_fnc_hasVehicleRadio](#TFAR_fnc_hasVehicleRadio)
@@ -52,6 +54,7 @@
 * [TFAR_fnc_initialiseFreqModule](#TFAR_fnc_initialiseFreqModule)
 * [TFAR_fnc_isPrototypeRadio](#TFAR_fnc_isPrototypeRadio)
 * [TFAR_fnc_isRadio](#TFAR_fnc_isRadio)
+* [TFAR_fnc_isTeamSpeakPluginEnabled](#TFAR_fnc_isTeamSpeakPluginEnabled)
 * [TFAR_fnc_isVehicleIsolated](#TFAR_fnc_isVehicleIsolated)
 * [TFAR_fnc_preparePositionCoordinates](#TFAR_fnc_preparePositionCoordinates)
 * [TFAR_fnc_processGroupFrequencySettings](#TFAR_fnc_processGroupFrequencySettings)
@@ -1416,6 +1419,62 @@ _volume = (call TFAR_fnc_ActiveSwRadio) call TFAR_fnc_getSwVolume;
 
 
 
+#### <a name="TFAR_fnc_getTeamSpeakChannelName">TFAR_fnc_getTeamSpeakChannelName</a>
+
+**Author(s):**
+
+* [NKey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+* Nothing
+
+**Returns:**
+
+ * STRING: name of channel
+
+
+**Description:**
+
+Returns TeamSpeak channel name.
+
+
+**Example:**
+
+```
+call TFAR_fnc_getTeamSpeakChannelName;
+```
+
+
+
+#### <a name="TFAR_fnc_getTeamSpeakServerName">TFAR_fnc_getTeamSpeakServerName</a>
+
+**Author(s):**
+
+* [NKey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+* Nothing
+
+**Returns:**
+
+ * STRING: name of server
+
+
+**Description:**
+
+Returns TeamSpeak server name.
+
+
+**Example:**
+
+```
+call TFAR_fnc_getTeamSpeakServerName;
+```
+
+
+
 #### <a name="TFAR_fnc_getTransmittingDistanceMultiplicator">TFAR_fnc_getTransmittingDistanceMultiplicator</a>
 
 **Author(s):**
@@ -1637,6 +1696,34 @@ Checks whether the passed radio is a TFAR radio.
 
 ```
 _isRadio = "NotARadioClass" call TFAR_fnc_isRadio;
+```
+
+
+
+#### <a name="TFAR_fnc_isTeamSpeakPluginEnabled">TFAR_fnc_isTeamSpeakPluginEnabled</a>
+
+**Author(s):**
+
+* [NKey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+* Nothing
+
+**Returns:**
+
+ * BOOLEAN: enabled or not
+
+
+**Description:**
+
+Returns is TeamSpeak plugin enabled on client.
+
+
+**Example:**
+
+```
+call TFAR_fnc_isTeamSpeakPluginEnabled;
 ```
 
 
@@ -3082,3 +3169,4 @@ position within the vehicle
 ```
 _radio = call TFAR_fnc_VehicleLR;
 ```
+
