@@ -23,7 +23,7 @@
 | `TF_defaultGuerAirborneRadio` | `tf_anarc164` | Airborne radio class for INDEPENDENT (may be overwritten for concrete faction). |
 | `TF_terrain_interception_coefficient` | `7.0` | Coefficient defines how terrain intercepts radio signal. |
 | `TF_max_voice_volume` | `60` | Maximum distance of direct speak. For values more than `60` should be used together with function `TFAR_fnc_setVoiceVolume`. For values less than `60` - limits speech distance for player to some radios. |
-| `player setVariable ["tf_voiceVolume", 0.6]` | `1.0` | Volume level (gain) of direct speech (not affect the distance). Works like [fadeSound](https://community.bistudio.com/wiki/fadeSound). |
+| `player setVariable ["tf_voiceVolume", 0.6, true]` | `1.0` | Volume level (gain) of direct speech (not affect the distance). Works like [fadeSound](https://community.bistudio.com/wiki/fadeSound). |
 | `player setVariable ["tf_unable_to_use_radio", true]` | `false` | in case of `true` player is unable to use radio. |
 | `player setVariable ["tf_globalVolume", 0.4]` | `1.0` | Global volume for radio and speech. Works like [fadeSound](https://community.bistudio.com/wiki/fadeSound). |
 | `player setVariable ["tf_receivingDistanceMultiplicator", 2]` | `1.0` | Used for multiplication of distance from transmitter to receiver (player). |
