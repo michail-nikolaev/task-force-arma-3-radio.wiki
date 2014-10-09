@@ -1,7 +1,7 @@
 ### API variables with description
 
 | Variable| Default value | Description | 
-| --- | --- | -------- |
+| --- | --- | --- |
 | `tf_no_auto_long_range_radio` | `false` | Disables automatic backpack radio assigning for group leaders. May be overwritten at server level in userconfig.|
 | `TF_give_personal_radio_to_regular_soldier` | `false` | Enables assigning of personal radios to soldiers (instead of rifleman radio). |
 | `tf_west_radio_code` | `_bluefor` | Encryption code of BLUEFOR. |
@@ -48,3 +48,4 @@ side. |
 | `_vehicle setVariable ["tf_isolatedAmount", 0.5, true]` | 0.0 | Set level of isolation for vehicle. In case of value more than `0.5` it is impossible to hear outside speech inside the vehicle. |
 | `_vehicle setVariable ["tf_range", 50000, true]`  | `30000` | Set maximum transmitting distance for vehicle. |
 | `_vehicle setVariable ["TF_RadioType", "tf_mr6000l", true]` | long range radio of side | Set radio type in vehicle. It is required to use long range radio class |
+| `TF_speakerDistance` | 20 | Distance for radios speaker sound |
