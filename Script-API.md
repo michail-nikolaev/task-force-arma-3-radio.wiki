@@ -10,6 +10,7 @@
 * [TFAR_fnc_TaskForceArrowheadRadioInit](#TFAR_fnc_TaskForceArrowheadRadioInit)
 * [TFAR_fnc_activeLrRadio](#TFAR_fnc_activeLrRadio)
 * [TFAR_fnc_activeSwRadio](#TFAR_fnc_activeSwRadio)
+* [TFAR_fnc_addEventHandler](#TFAR_fnc_addEventHandler)
 * [TFAR_fnc_backpackLr](#TFAR_fnc_backpackLr)
 * [TFAR_fnc_calcTerrainInterception](#TFAR_fnc_calcTerrainInterception)
 * [TFAR_fnc_canSpeak](#TFAR_fnc_canSpeak)
@@ -17,7 +18,12 @@
 * [TFAR_fnc_canUseLRRadio](#TFAR_fnc_canUseLRRadio)
 * [TFAR_fnc_canUseSWRadio](#TFAR_fnc_canUseSWRadio)
 * [TFAR_fnc_copyRadioSettingMenu](#TFAR_fnc_copyRadioSettingMenu)
+* [TFAR_fnc_currentDirection](#TFAR_fnc_currentDirection)
+* [TFAR_fnc_currentUnit](#TFAR_fnc_currentUnit)
+* [TFAR_fnc_defaultPositionCoordinates](#TFAR_fnc_defaultPositionCoordinates)
+* [TFAR_fnc_fireEventHandlers](#TFAR_fnc_fireEventHandlers)
 * [TFAR_fnc_forceSpectator](#TFAR_fnc_forceSpectator)
+* [TFAR_fnc_generateDDFreq](#TFAR_fnc_generateDDFreq)
 * [TFAR_fnc_generateFrequencies](#TFAR_fnc_generateFrequencies)
 * [TFAR_fnc_generateLrSettings](#TFAR_fnc_generateLrSettings)
 * [TFAR_fnc_generateSwSettings](#TFAR_fnc_generateSwSettings)
@@ -35,13 +41,16 @@
 * [TFAR_fnc_getLrRadioCode](#TFAR_fnc_getLrRadioCode)
 * [TFAR_fnc_getLrRadioProperty](#TFAR_fnc_getLrRadioProperty)
 * [TFAR_fnc_getLrSettings](#TFAR_fnc_getLrSettings)
+* [TFAR_fnc_getLrSpeakers](#TFAR_fnc_getLrSpeakers)
 * [TFAR_fnc_getLrStereo](#TFAR_fnc_getLrStereo)
 * [TFAR_fnc_getLrVolume](#TFAR_fnc_getLrVolume)
+* [TFAR_fnc_getRadioOwner](#TFAR_fnc_getRadioOwner)
 * [TFAR_fnc_getSideRadio](#TFAR_fnc_getSideRadio)
 * [TFAR_fnc_getSwChannel](#TFAR_fnc_getSwChannel)
 * [TFAR_fnc_getSwFrequency](#TFAR_fnc_getSwFrequency)
 * [TFAR_fnc_getSwRadioCode](#TFAR_fnc_getSwRadioCode)
 * [TFAR_fnc_getSwSettings](#TFAR_fnc_getSwSettings)
+* [TFAR_fnc_getSwSpeakers](#TFAR_fnc_getSwSpeakers)
 * [TFAR_fnc_getSwStereo](#TFAR_fnc_getSwStereo)
 * [TFAR_fnc_getSwVolume](#TFAR_fnc_getSwVolume)
 * [TFAR_fnc_getTeamSpeakChannelName](#TFAR_fnc_getTeamSpeakChannelName)
@@ -49,11 +58,17 @@
 * [TFAR_fnc_getTransmittingDistanceMultiplicator](#TFAR_fnc_getTransmittingDistanceMultiplicator)
 * [TFAR_fnc_getVehicleSide](#TFAR_fnc_getVehicleSide)
 * [TFAR_fnc_hasVehicleRadio](#TFAR_fnc_hasVehicleRadio)
+* [TFAR_fnc_haveDDRadio](#TFAR_fnc_haveDDRadio)
+* [TFAR_fnc_haveLRRadio](#TFAR_fnc_haveLRRadio)
+* [TFAR_fnc_haveSWRadio](#TFAR_fnc_haveSWRadio)
 * [TFAR_fnc_initialiseBaseModule](#TFAR_fnc_initialiseBaseModule)
 * [TFAR_fnc_initialiseEnforceUsageModule](#TFAR_fnc_initialiseEnforceUsageModule)
 * [TFAR_fnc_initialiseFreqModule](#TFAR_fnc_initialiseFreqModule)
+* [TFAR_fnc_isForcedCurator](#TFAR_fnc_isForcedCurator)
 * [TFAR_fnc_isPrototypeRadio](#TFAR_fnc_isPrototypeRadio)
 * [TFAR_fnc_isRadio](#TFAR_fnc_isRadio)
+* [TFAR_fnc_isSameRadio](#TFAR_fnc_isSameRadio)
+* [TFAR_fnc_isSpeaking](#TFAR_fnc_isSpeaking)
 * [TFAR_fnc_isTeamSpeakPluginEnabled](#TFAR_fnc_isTeamSpeakPluginEnabled)
 * [TFAR_fnc_isVehicleIsolated](#TFAR_fnc_isVehicleIsolated)
 * [TFAR_fnc_preparePositionCoordinates](#TFAR_fnc_preparePositionCoordinates)
@@ -70,11 +85,13 @@
 * [TFAR_fnc_radioToRequestCount](#TFAR_fnc_radioToRequestCount)
 * [TFAR_fnc_radiosList](#TFAR_fnc_radiosList)
 * [TFAR_fnc_radiosListSorted](#TFAR_fnc_radiosListSorted)
+* [TFAR_fnc_removeEventHandler](#TFAR_fnc_removeEventHandler)
 * [TFAR_fnc_requestRadios](#TFAR_fnc_requestRadios)
 * [TFAR_fnc_sendFrequencyInfo](#TFAR_fnc_sendFrequencyInfo)
 * [TFAR_fnc_sendPlayerInfo](#TFAR_fnc_sendPlayerInfo)
 * [TFAR_fnc_sendPlayerKilled](#TFAR_fnc_sendPlayerKilled)
 * [TFAR_fnc_sendVersionInfo](#TFAR_fnc_sendVersionInfo)
+* [TFAR_fnc_sessionTracker](#TFAR_fnc_sessionTracker)
 * [TFAR_fnc_setActiveLrRadio](#TFAR_fnc_setActiveLrRadio)
 * [TFAR_fnc_setActiveSwRadio](#TFAR_fnc_setActiveSwRadio)
 * [TFAR_fnc_setAdditionalLrChannel](#TFAR_fnc_setAdditionalLrChannel)
@@ -82,21 +99,27 @@
 * [TFAR_fnc_setAdditionalSwChannel](#TFAR_fnc_setAdditionalSwChannel)
 * [TFAR_fnc_setAdditionalSwStereo](#TFAR_fnc_setAdditionalSwStereo)
 * [TFAR_fnc_setChannelFrequency](#TFAR_fnc_setChannelFrequency)
+* [TFAR_fnc_setChannelViaDialog](#TFAR_fnc_setChannelViaDialog)
 * [TFAR_fnc_setLongRangeRadioFrequency](#TFAR_fnc_setLongRangeRadioFrequency)
 * [TFAR_fnc_setLrChannel](#TFAR_fnc_setLrChannel)
 * [TFAR_fnc_setLrFrequency](#TFAR_fnc_setLrFrequency)
 * [TFAR_fnc_setLrRadioCode](#TFAR_fnc_setLrRadioCode)
 * [TFAR_fnc_setLrSettings](#TFAR_fnc_setLrSettings)
+* [TFAR_fnc_setLrSpeakers](#TFAR_fnc_setLrSpeakers)
 * [TFAR_fnc_setLrStereo](#TFAR_fnc_setLrStereo)
 * [TFAR_fnc_setLrVolume](#TFAR_fnc_setLrVolume)
 * [TFAR_fnc_setPersonalRadioFrequency](#TFAR_fnc_setPersonalRadioFrequency)
+* [TFAR_fnc_setRadioOwner](#TFAR_fnc_setRadioOwner)
 * [TFAR_fnc_setSwChannel](#TFAR_fnc_setSwChannel)
 * [TFAR_fnc_setSwFrequency](#TFAR_fnc_setSwFrequency)
 * [TFAR_fnc_setSwRadioCode](#TFAR_fnc_setSwRadioCode)
 * [TFAR_fnc_setSwSettings](#TFAR_fnc_setSwSettings)
+* [TFAR_fnc_setSwSpeakers](#TFAR_fnc_setSwSpeakers)
 * [TFAR_fnc_setSwStereo](#TFAR_fnc_setSwStereo)
 * [TFAR_fnc_setSwVolume](#TFAR_fnc_setSwVolume)
 * [TFAR_fnc_setVoiceVolume](#TFAR_fnc_setVoiceVolume)
+* [TFAR_fnc_setVolumeViaDialog](#TFAR_fnc_setVolumeViaDialog)
+* [TFAR_fnc_showRadioSpeakers](#TFAR_fnc_showRadioSpeakers)
 * [TFAR_fnc_swRadioMenu](#TFAR_fnc_swRadioMenu)
 * [TFAR_fnc_swRadioSubMenu](#TFAR_fnc_swRadioSubMenu)
 * [TFAR_fnc_updateDDDialog](#TFAR_fnc_updateDDDialog)
@@ -414,6 +437,41 @@ _radio = call TFAR_fnc_activeSwRadio;
 
 
 
+#### <a name="TFAR_fnc_addEventHandler">TFAR_fnc_addEventHandler</a>
+
+**Author(s):**
+
+* [L-H](https://github.com/CorruptedHeart)
+
+**Parameters:** 
+
+* 0: STRING - ID for custom handler
+* 1: STRING - ID for event
+* 2: CODE - Code to execute when event is fired.
+* 3: OBJECT - Unit to add the event to, ObjNull to add globally.
+
+**Returns:**
+
+ * NOTHING
+
+
+**Description:**
+
+Adds an eventhandler to the passed unit unless the unit is null then fires globally.
+
+
+**Example:**
+
+```
+["MyID", "OnSpeak", {
+_unit = _this select 0;
+_volume = _this select 1;
+hint format ["%1 is speaking %2", name _unit, _volume];
+}, player] call TFAR_fnc_addEventHandler;
+```
+
+
+
 #### <a name="TFAR_fnc_backpackLr">TFAR_fnc_backpackLr</a>
 
 **Author(s):**
@@ -422,7 +480,7 @@ _radio = call TFAR_fnc_activeSwRadio;
 
 **Parameters:** 
 
-* Nothing
+* 0: Object: Unit
 
 **Returns:**
 
@@ -437,7 +495,7 @@ Returns the backpack radio (if there is one)
 **Example:**
 
 ```
-_radio = call TFAR_fnc_backpackLR;
+_radio = player call TFAR_fnc_backpackLR;
 ```
 
 
@@ -618,6 +676,121 @@ Called internally by CBA UI
 
 
 
+#### <a name="TFAR_fnc_currentDirection">TFAR_fnc_currentDirection</a>
+
+**Author(s):**
+
+* [NKey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+* Nothing
+
+**Returns:**
+
+ * 0: NUMBER: head direction azimuth
+
+
+**Description:**
+
+Returns current direction of players head.
+
+
+**Example:**
+
+```
+call TFAR_fnc_currentDirection
+```
+
+
+
+#### <a name="TFAR_fnc_currentUnit">TFAR_fnc_currentUnit</a>
+
+**Author(s):**
+
+* [Nkey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+* Nothing
+
+**Returns:**
+
+ * OBJECT: current unit
+
+
+**Description:**
+
+Return current player unit (player or remote controlled by Zeus).
+
+
+**Example:**
+
+```
+call TFAR_fnc_currentUnit;
+```
+
+
+
+#### <a name="TFAR_fnc_defaultPositionCoordinates">TFAR_fnc_defaultPositionCoordinates</a>
+
+**Author(s):**
+
+* [NKey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+* 0: OBJECT - unit
+* 1: BOOLEAN - Is near player
+
+**Returns:**
+
+ * Nothing
+
+
+**Description:**
+
+Prepares the position coordinates of the passed unit.
+
+
+**Example:**
+
+```
+
+```
+
+
+
+#### <a name="TFAR_fnc_fireEventHandlers">TFAR_fnc_fireEventHandlers</a>
+
+**Author(s):**
+
+* [L-H](https://github.com/CorruptedHeart)
+
+**Parameters:** 
+
+* 0: STRING - ID for event
+* 1: OBJECT - unit to fire events on.
+* 2: ANY - parameters
+
+**Returns:**
+
+ * NOTHING
+
+
+**Description:**
+
+Fires all eventhandlers associated with the passed unit
+
+
+**Example:**
+
+```
+["OnSpeak", player, [player, TF_speak_volume_meters]] call TFAR_fnc_fireEventHandlers;
+```
+
+
+
 #### <a name="TFAR_fnc_forceSpectator">TFAR_fnc_forceSpectator</a>
 
 **Author(s):**
@@ -645,6 +818,34 @@ If false - normal behaviour restore.
 
 ```
 [player, true] call TFAR_fnc_forceSpectator;
+```
+
+
+
+#### <a name="TFAR_fnc_generateDDFreq">TFAR_fnc_generateDDFreq</a>
+
+**Author(s):**
+
+* [NKey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+* NOTHING
+
+**Returns:**
+
+ * NOTHING
+
+
+**Description:**
+
+Generate diver radio freq.
+
+
+**Example:**
+
+```
+call TFAR_fnc_generateDDFreq;
 ```
 
 
@@ -697,7 +898,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
 
 **Returns:**
 
- * ARRAY: Settings [0: NUMBER - Active channel, 1: NUMBER - Volume, 2: ARRAY - Frequencies for channels, 3: NUMBER - Stereo setting, 4: STRING - Encryption code, 5: NUMBER - Additional active channel, 6: NUMBER - Additional active channel stereo mode]
+ * ARRAY: Settings [0: NUMBER - Active channel, 1: NUMBER - Volume, 2: ARRAY - Frequencies for channels, 3: NUMBER - Stereo setting, 4: STRING - Encryption code, 5: NUMBER - Additional active channel, 6: NUMBER - Additional active channel stereo mode, 7: NUMBER - Speaker mode]
 
 
 **Description:**
@@ -726,7 +927,7 @@ _settings = call TFAR_fnc_generateLrSettings;
 
 **Returns:**
 
- * ARRAY: Settings [0: NUMBER - Active channel, 1: NUMBER - Volume, 2: ARRAY - Frequencies for channels, 3: NUMBER - Stereo setting, 4: STRING - Encryption code, 5: NUMBER - Additional active channel, 6: NUMBER - Additional active channel stereo mode]
+ * ARRAY: Settings [0: NUMBER - Active channel, 1: NUMBER - Volume, 2: ARRAY - Frequencies for channels, 3: NUMBER - Stereo setting, 4: STRING - Encryption code, 5: NUMBER - Additional active channel, 6: NUMBER - Additional active channel stereo mode, 7: OBJECT - Owner; 8: NUMBER - Speaker mode]
 
 
 **Description:**
@@ -1157,6 +1358,36 @@ Returns the current settings for the passed radio.
 
 
 
+#### <a name="TFAR_fnc_getLrSpeakers">TFAR_fnc_getLrSpeakers</a>
+
+**Author(s):**
+
+* [NKey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+Array: Radio
+* 0: OBJECT - Radio object
+* 1: STRING - Radio ID
+
+**Returns:**
+
+ * BOOLEAN : speakers or headphones
+
+
+**Description:**
+
+Gets the speakers setting of the passed radio
+
+
+**Example:**
+
+```
+_speakers = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getLrSpeakers;
+```
+
+
+
 #### <a name="TFAR_fnc_getLrStereo">TFAR_fnc_getLrStereo</a>
 
 **Author(s):**
@@ -1213,6 +1444,34 @@ Gets the volume of the passed radio
 
 ```
 _volume = (call TFAR_fnc_ActiveLrRadio) call TFAR_fnc_getLrVolume;
+```
+
+
+
+#### <a name="TFAR_fnc_getRadioOwner">TFAR_fnc_getRadioOwner</a>
+
+**Author(s):**
+
+* [L-H](https://github.com/CorruptedHeart)
+
+**Parameters:** 
+
+* STRING - radio classname
+
+**Returns:**
+
+ * STRING - UID of owner of radio
+
+
+**Description:**
+
+Gets the owner of a SW radio.
+
+
+**Example:**
+
+```
+_owner = (call TFAR_fnc_activeSwRadio) call TFAR_fnc_getRadioOwner;
 ```
 
 
@@ -1359,6 +1618,34 @@ Returns the current settings for the passed radio.
 
 ```
 (call TFAR_fnc_activeSwRadio) call TFAR_fnc_getSwSettings;
+```
+
+
+
+#### <a name="TFAR_fnc_getSwSpeakers">TFAR_fnc_getSwSpeakers</a>
+
+**Author(s):**
+
+* [NKey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+* STRING: Radio classname
+
+**Returns:**
+
+ * BOOLEAN: speakers or headphones
+
+
+**Description:**
+
+Gets the speakers setting of the passed radio
+
+
+**Example:**
+
+```
+_stereo = (call TFAR_fnc_ActiveSwRadio) call TFAR_fnc_getSwSpeakers;
 ```
 
 
@@ -1560,6 +1847,87 @@ _present = (vehicle player) call TFAR_fnc_hasVehicleRadio;;
 
 
 
+#### <a name="TFAR_fnc_haveDDRadio">TFAR_fnc_haveDDRadio</a>
+
+**Author(s):**
+
+
+**Parameters:** 
+
+* Nothing
+
+**Returns:**
+
+ * Bool
+
+
+**Description:**
+
+Returns whether the player has a DD radio.
+
+
+**Example:**
+
+```
+_hasDD = call TFAR_fnc_haveDDRadio;
+```
+
+
+
+#### <a name="TFAR_fnc_haveLRRadio">TFAR_fnc_haveLRRadio</a>
+
+**Author(s):**
+
+
+**Parameters:** 
+
+* Nothing
+
+**Returns:**
+
+ * BOOLEAN
+
+
+**Description:**
+
+Returns whether the player has a LR radio
+
+
+**Example:**
+
+```
+_hasLR = call TFAR_fnc_haveLRRadio;
+```
+
+
+
+#### <a name="TFAR_fnc_haveSWRadio">TFAR_fnc_haveSWRadio</a>
+
+**Author(s):**
+
+
+**Parameters:** 
+
+* Nothing
+
+**Returns:**
+
+ * BOOLEAN
+
+
+**Description:**
+
+Returns whether the player has a SW radio
+
+
+**Example:**
+
+```
+_hasSW = call TFAR_fnc_haveSWRadio;
+```
+
+
+
 #### <a name="TFAR_fnc_initialiseBaseModule">TFAR_fnc_initialiseBaseModule</a>
 
 **Author(s):**
@@ -1641,6 +2009,34 @@ Initialises variables based on module settings.
 
 
 
+#### <a name="TFAR_fnc_isForcedCurator">TFAR_fnc_isForcedCurator</a>
+
+**Author(s):**
+
+* [Nkey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+* OBJECT: unit to check
+
+**Returns:**
+
+ * BOOLEN: is unit forced curator
+
+
+**Description:**
+
+Return if unit if forced curator.
+
+
+**Example:**
+
+```
+player call TFAR_fnc_isForcedCurator;
+```
+
+
+
 #### <a name="TFAR_fnc_isPrototypeRadio">TFAR_fnc_isPrototypeRadio</a>
 
 **Author(s):**
@@ -1696,6 +2092,67 @@ Checks whether the passed radio is a TFAR radio.
 
 ```
 _isRadio = "NotARadioClass" call TFAR_fnc_isRadio;
+```
+
+
+
+#### <a name="TFAR_fnc_isSameRadio">TFAR_fnc_isSameRadio</a>
+
+**Author(s):**
+
+* [L-H](https://github.com/CorruptedHeart)
+
+**Parameters:** 
+
+* 0: STRING - radio classname
+* 1: STRING - radio classname
+
+**Returns:**
+
+ * BOOLEAN - same parent radio
+
+
+**Description:**
+
+Checks whether the two passed radios have the same prototype radio
+
+
+**Example:**
+
+```
+if([(call TFAR_fnc_activeSwRadio),"tf_fadak"] call TFAR_fnc_isSameRadio) then {
+hint "same parent radio";
+};
+```
+
+
+
+#### <a name="TFAR_fnc_isSpeaking">TFAR_fnc_isSpeaking</a>
+
+**Author(s):**
+
+* [L-H](https://github.com/CorruptedHeart)
+
+**Parameters:** 
+
+* OBJECT - Unit
+
+**Returns:**
+
+ * BOOLEAN - If the unit is speaking
+
+
+**Description:**
+
+Check whether a unit is speaking
+
+
+**Example:**
+
+```
+if (player call TFAR_fnc_isSpeaking) then {
+hint "You are speaking";
+};
 ```
 
 
@@ -1766,6 +2223,7 @@ _isolated = (vehicle player) call TFAR_fnc_isVehicleIsolated;
 
 * 0: OBJECT - unit
 * 1: BOOLEAN - Is near player
+* 3: STRING - Unit name
 
 **Returns:**
 
@@ -2100,7 +2558,7 @@ _radios = false call TFAR_fnc_radioToRequestCount;
 
 **Parameters:** 
 
-* Nothing
+* 0: OBJECT: unit
 
 **Returns:**
 
@@ -2115,7 +2573,7 @@ List of all the player's SW radios.
 **Example:**
 
 ```
-_radios = call TFAR_fnc_radiosList;
+_radios = currentUnit call TFAR_fnc_radiosList;
 ```
 
 
@@ -2127,7 +2585,7 @@ _radios = call TFAR_fnc_radiosList;
 
 **Parameters:** 
 
-* Nothing
+* 0: OBJECT: Unit
 
 **Returns:**
 
@@ -2142,7 +2600,37 @@ Sorts the SW radio list alphabetically.
 **Example:**
 
 ```
-_radios = call TFAR_fnc_radiosListSorted;
+_radios = currentUnit call TFAR_fnc_radiosListSorted;
+```
+
+
+
+#### <a name="TFAR_fnc_removeEventHandler">TFAR_fnc_removeEventHandler</a>
+
+**Author(s):**
+
+* [L-H](https://github.com/CorruptedHeart)
+
+**Parameters:** 
+
+* 0: STRING - ID for custom handler
+* 1: STRING - ID for event
+* 2: OBJECT - Unit to add the event to, ObjNull to add globally.
+
+**Returns:**
+
+ * NOTHING
+
+
+**Description:**
+
+Removes an event from a unit/global
+
+
+**Example:**
+
+```
+["MyID", "OnSpeak", player] call TFAR_fnc_removeEventHandler;
 ```
 
 
@@ -2152,6 +2640,7 @@ _radios = call TFAR_fnc_radiosListSorted;
 **Author(s):**
 
 * [NKey](https://github.com/michail-nikolaev)
+* [L-H](https://github.com/CorruptedHeart)
 
 **Parameters:** 
 
@@ -2213,6 +2702,8 @@ call TFAR_fnc_sendFrequencyInfo;
 **Parameters:** 
 
 * 1: OBJECT - Unit
+* 2: BOOLEAN - Is unit close to player
+* 3: STRING - Unit name
 
 **Returns:**
 
@@ -2284,6 +2775,34 @@ Sends information about the current TFAR version.
 
 ```
 call TFAR_fnc_sendVersionInfo;
+```
+
+
+
+#### <a name="TFAR_fnc_sessionTracker">TFAR_fnc_sessionTracker</a>
+
+**Author(s):**
+
+* [NKey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+* Nothing
+
+**Returns:**
+
+ * Nothing
+
+
+**Description:**
+
+Collects some statistic information to help make TFAR better.
+
+
+**Example:**
+
+```
+call TFAR_fnc_sessionTracker
 ```
 
 
@@ -2497,6 +3016,39 @@ Sets the frequency for the channel on the passed radio.
 
 
 
+#### <a name="TFAR_fnc_setChannelViaDialog">TFAR_fnc_setChannelViaDialog</a>
+
+**Author(s):**
+
+* [L-H](https://github.com/CorruptedHeart)
+
+**Parameters:** 
+
+* 0: NUMBER - Mouse button pressed (0,1)
+* 1: BOOL - LR radio
+* 2: STRING - (OPTIONAL) Update formatting.
+
+**Returns:**
+
+ * NOTHING
+
+
+**Description:**
+
+Sets the channel of the current Dialog radio.
+
+
+**Example:**
+
+```
+// LR radio
+[_this select 1, true] call TFAR_fnc_setChannelViaDialog;
+// SW radio
+[_this select 1, false] call TFAR_fnc_setChannelViaDialog;
+```
+
+
+
 #### <a name="TFAR_fnc_setLongRangeRadioFrequency">TFAR_fnc_setLongRangeRadioFrequency</a>
 
 **Author(s):**
@@ -2644,6 +3196,35 @@ _settings set [0, 2]; // sets the active channel to 2
 
 
 
+#### <a name="TFAR_fnc_setLrSpeakers">TFAR_fnc_setLrSpeakers</a>
+
+**Author(s):**
+
+* [NKey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+* 0: OBJECT - Radio object
+* 1: STRING - Radio ID
+
+**Returns:**
+
+ * Nothing
+
+
+**Description:**
+
+Sets the speakers setting for the passed radio
+
+
+**Example:**
+
+```
+[(call TFAR_fnc_activeLrRadio) select 0, (call TFAR_fnc_activeLrRadio) select 1] call TFAR_fnc_setLrSpeakers;
+```
+
+
+
 #### <a name="TFAR_fnc_setLrStereo">TFAR_fnc_setLrStereo</a>
 
 **Author(s):**
@@ -2728,6 +3309,36 @@ Sets the frequency for the active SW radio to passed frequency
 
 ```
 "65.12" call TFAR_fnc_setPersonalRadioFrequency;
+```
+
+
+
+#### <a name="TFAR_fnc_setRadioOwner">TFAR_fnc_setRadioOwner</a>
+
+**Author(s):**
+
+* [L-H](https://github.com/CorruptedHeart)
+
+**Parameters:** 
+
+* 0: STRING - radio classname
+* 1: STRING - UID of owner
+* 2: BOOLEAN - Local only
+
+**Returns:**
+
+ * Nothing
+
+
+**Description:**
+
+Sets the owner of a SW radio.
+
+
+**Example:**
+
+```
+[(call TFAR_fnc_activeSwRadio),player] call TFAR_fnc_setRadioOwner;
 ```
 
 
@@ -2830,6 +3441,7 @@ Allows setting of the encryption code for individual radios.
 
 * 0: STRING - Radio classname
 * 1: ARRAY - Settings, usually acquired via TFAR_fnc_getSwSettings and then changed.
+* 2: BOOLEAN - Set local only
 
 **Returns:**
 
@@ -2847,6 +3459,34 @@ Saves the settings for the passed radio and broadcasts it to all clients and the
 _settings = (call TFAR_fnc_activeSwRadio) call TFAR_fnc_getSwSettings;
 _settings set [0, 2]; // sets the active channel to 2
 [(call TFAR_fnc_activeSwRadio), _settings] call TFAR_fnc_setSwSettings;
+```
+
+
+
+#### <a name="TFAR_fnc_setSwSpeakers">TFAR_fnc_setSwSpeakers</a>
+
+**Author(s):**
+
+* [NKey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+* 0: STRING - Radio
+
+**Returns:**
+
+ * Nothing
+
+
+**Description:**
+
+Sets the speakers setting for the SW radio
+
+
+**Example:**
+
+```
+[call TFAR_fnc_ActiveSWRadio] call TFAR_fnc_setSwSpeakers;
 ```
 
 
@@ -2933,6 +3573,73 @@ Sets the volume for the player's voice in game
 
 ```
 [30] call TFAR_fnc_setVoiceVolume;
+```
+
+
+
+#### <a name="TFAR_fnc_setVolumeViaDialog">TFAR_fnc_setVolumeViaDialog</a>
+
+**Author(s):**
+
+* [L-H](https://github.com/CorruptedHeart)
+
+**Parameters:** 
+
+* 0: NUMBER - Mouse button pressed (0,1)
+* 1: BOOL - LR radio
+
+**Returns:**
+
+ * NOTHING
+
+
+**Description:**
+
+Sets the volume of the current Dialog radio.
+
+
+**Example:**
+
+```
+// LR radio
+[_this select 1, true] call TFAR_fnc_setVolumeViaDialog;
+// SW radio
+[_this select 1, false] call TFAR_fnc_setVolumeViaDialog;
+```
+
+
+
+#### <a name="TFAR_fnc_showRadioSpeakers">TFAR_fnc_showRadioSpeakers</a>
+
+**Author(s):**
+
+* [L-H](https://github.com/CorruptedHeart)
+* [Nkey](https://github.com/michail-nikolaev)
+
+**Parameters:** 
+
+* 0: OBJECT/STRING - Radio
+* 1: BOOLEAN - DD radio (Optional)
+
+**Returns:**
+
+ * Nothing
+
+
+**Description:**
+
+
+
+
+**Example:**
+
+```
+// LR radio
+[(call TFAR_fnc_activeLrRadio)] call TFAR_fnc_ShowRadioSpeakers;
+// SW radio
+[(call TFAR_fnc_activeSwRadio)] call TFAR_fnc_ShowRadioSpeakers;
+// DD radio
+["", true] call TFAR_fnc_ShowRadioSpeakers;
 ```
 
 
@@ -3151,7 +3858,7 @@ _isolated = player call TFAR_fnc_vehicleIsIsolatedAndInside;
 
 **Parameters:** 
 
-* Nothing
+* 0: Object - unit
 
 **Returns:**
 
@@ -3167,6 +3874,5 @@ position within the vehicle
 **Example:**
 
 ```
-_radio = call TFAR_fnc_VehicleLR;
+_radio = player call TFAR_fnc_VehicleLR;
 ```
-
