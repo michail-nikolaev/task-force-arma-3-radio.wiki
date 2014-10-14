@@ -14,9 +14,9 @@
 
 ### Long range radio classes:
 
-* `tf_mr3000` CSAT Long range radio
-* `tf_anprc155` AAF Long range radio
-* `tf_rt1523g` NATO Long range radio
+* `tf_mr3000`, `tf_mr3000_multicam` CSAT Long range radio
+* `tf_anprc155`, `tf_anprc155_coyote` AAF Long range radio
+* `tf_rt1523g`, `tf_rt1523g_big`, `tf_rt1523g_sage`, `tf_rt1523g_green`, `tf_rt1523g_fabric`, `tf_rt1523g_black`  NATO Long range radio
 
 
 ### Airborne radio classes
