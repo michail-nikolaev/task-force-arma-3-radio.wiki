@@ -1,13 +1,15 @@
 Task Force Arma 3 radio
 =======================
+# Please support TFAR on [MakeArmaNotWar](http://makearmanotwar.com/entry/pMP8c7vSS4#.VA1em_nV9UD)!
 
 Arma 3 Team Speak Radio Plugin ([documentation](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki))
-_v0.9.0 (04-27-2014)_
+_v0.9.3 (10-15-2014)_
 
+#####Not compatible with 0.9.2
 
 ###Installation
 
-* Download and unzip [0.9.0 radio archive](https://github.com/michail-nikolaev/task-force-arma-3-radio/raw/master/releases/0.9.0.zip).
+* Download and unzip [0.9.3 radio archive](https://github.com/michail-nikolaev/task-force-arma-3-radio/raw/master/releases/0.9.3.zip).
 * Copy `TeamSpeak 3 Client` folder content to the TeamSpeak root folder.
 * Copy `Arma 3` folder content to the `...\SteamApps\common\Arma 3 folder`.
 
@@ -52,7 +54,7 @@ _v0.9.0 (04-27-2014)_
 | `CTRL`&nbsp;+&nbsp;`NUM[1-9]` | Rapid switching of long range radio channels. |
 | `CTRL`&nbsp;+&nbsp;`TAB` | To change the direct speech volume. You can talk: Whispering, Normal or Yelling. Does not affect the signal volume in the radio transmission. |
 | `SHIFT`&nbsp;+&nbsp;`P` | To open an underwater transceiver interface (you should be wearing a rebreather). | 
-| `ALT`&nbsp;+&nbsp;`Caps Lock` | To talk on underwater transceiver. |
+| `CTRL`&nbsp;+&nbsp;`~` | To talk on underwater transceiver. |
 | `CTRL`&nbsp;+&nbsp;`]`| Select next personal radio. |
 | `CTRL`&nbsp;+&nbsp;`[`| Select previous personal radio. |
 | `CTRL`&nbsp;+&nbsp;`ALT`&nbsp;+&nbsp;`]`| Select next long range radio. |
@@ -100,7 +102,7 @@ _v0.9.0 (04-27-2014)_
 
 * Each vehicle slot has its own radio, which must be configured separately. If you plan to change the position in a vehicle – configure the radio in all the slots beforehand (for instance, on a driver or shooter slot).
 
-* Vehicles are classified into open and closed (isolated). If you are in an isolated vehicle, you will not hear voices from outside (and vice versa). However, if you turn out of the vehicle, you will hear voices both from inside and outside.
+* Vehicles are classified into open and closed (isolated). If you are in an isolated vehicle, you will almost not hear voices from outside (and vice versa). However, if you turn out of the vehicle, you will hear voices both from inside and outside.
 
 #####Radio interception
 
@@ -170,5 +172,14 @@ If this implementation ever becomes popular, it’d be great to avoid piles of i
 * [Krypto202](http://www.armaholic.com/users.php?m=details&id=45906&u=kripto202) for sounds.
 * [pastor399](http://forums.bistudio.com/member.php?128853-pastor399) for backpacks model and textures.
 * [J0nes](http://forums.bistudio.com/member.php?96513-J0nes) for help with models.
+* [Raspu86](http://forums.bistudio.com/member.php?132083-Raspu86) for backpacks models.
+* [Gandi](http://forums.bistudio.com/member.php?111588-Gandi) for textures
+* [Pixinger] (https://github.com/Pixinger) for help with Zeus.
+* [whoozle] (https://github.com/whoozle) for sound engine and help.
+* [MastersDisaster] (https://www.freesound.org/people/MastersDisaster/) for [Rotator switch sound] (https://www.freesound.org/people/MastersDisaster/sounds/218115/)
+* [CptDavo](http://forums.bistudio.com/member.php?75211-CptDavo) for help with textures.
+* [KoffeinFlummi](https://github.com/KoffeinFlummi) for help with code.
+* [R.m.K Gandi](http://steamcommunity.com/profiles/76561197984744647/) for backpack textures.
+* [Pomigit](http://forums.bistudio.com/member.php?97133-pomigit) for texture patterns.
 * Everyone user (especially who report bugs).
 * Sorry guys if I’ve forgot someone by chance.
