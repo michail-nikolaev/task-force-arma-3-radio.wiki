@@ -49,4 +49,4 @@ side. |
 | `_vehicle setVariable ["tf_range", 50000, true]`  | `30000` | Set maximum transmitting distance for vehicle. |
 | `_vehicle setVariable ["TF_RadioType", "tf_mr6000l", true]` | long range radio of side | Set radio type in vehicle. It is required to use long range radio class |
 | `TF_speakerDistance` | 20 | Distance for radios speaker sound |
-| `TF_give_microdagr_to_soldier` | true | Give MicroDAGR to soldier or not |
+| `TF_give_microdagr_to_soldier` | `true` | Give MicroDAGR to soldier or not |
