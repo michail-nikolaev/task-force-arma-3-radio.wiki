@@ -27,7 +27,7 @@ All events use the same `TFAR_fnc_AddEventHandler` call, you can remove an event
 | `OnSWChange` | When the local player switches their SW radio. | 0: OBJECT - unit. 1: STRING - New SW radio. 2: STRING - Old SW Radio. |
 | `OnLRchannelSet` | When the local player changes the LR channel | 0: OBJECT - unit. 1: OBJECT - LR Radio object. 2: STRING - LR radio qualifier. 3: NUMBER - Channel. 4: BOOLEAN - Additional channel. |
 | `OnLRstereoSet` | When the local player changes the LR stereo setting | 0: OBJECT - unit. 1: OBJECT - LR Radio object. 2: STRING - LR radio qualifier. 3: NUMBER - Stereo setting. 4: BOOLEAN - Additional channel. |
-| `OnSWchannelSet | When the local player changes the SW channel | 0: OBJECT - unit. 1: String - SW Radio. 2: NUMBER - Channel. 3: BOOLEAN - Additional channel. |
+| `OnSWchannelSet` | When the local player changes the SW channel | 0: OBJECT - unit. 1: String - SW Radio. 2: NUMBER - Channel. 3: BOOLEAN - Additional channel. |
 | `OnSWstereoSet` | When the local player changes the SW stereo setting | 0: OBJECT - unit. 1: STRING - SW Radio. 2: NUMBER - Stereo setting. 3: BOOLEAN - Additional channel. |
 | `OnRadioOwnerSet` | When the local player gets assigned as SW radio owner | 0: OBJECT - unit. 1: STRING - SW Radio ID. |
 | `OnSWvolumeSet` | When the local player sets the radio volume for SW radio | 0: OBJECT - unit. 1: STRING - SW Radio ID. 2: NUMBER - Volume. |
