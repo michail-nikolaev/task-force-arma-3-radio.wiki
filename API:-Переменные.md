@@ -100,7 +100,7 @@ tf_radio_channel_name
       </code>
       <ul>
         <li>
-Название канала <abbr title="TeamSpeak">TS</abbr> для «серьезного» режима.
+Название канала <abbr title="TeamSpeak">TS</abbr> в «серьезном» режиме.
         </li>
       </ul>
     </td>
@@ -117,7 +117,7 @@ tf_radio_channel_password
       </code>
       <ul>
         <li>
-Пароль канала <abbr title="TeamSpeak">TS</abbr> для «серьезного» для режима.
+Пароль канала <abbr title="TeamSpeak">TS</abbr> в «серьезном» режиме.
         </li>
       </ul>
     </td>
