@@ -2,8 +2,8 @@
 <table>
 
   <tr>
-    <th align="left" width="70%">Переменная</th>
-    <th align="right" width="25%">По&nbsp;умолчанию</th>
+    <th align="left" width="65%">Переменная</th>
+    <th align="right" width="30%">По&nbsp;умолчанию</th>
   </tr>
 
   <tr>
