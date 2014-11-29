@@ -1,4 +1,4 @@
-:beginner:&nbsp;&nbsp;**<abbr title="Task Force Arma 3 Radio">TFAR</abbr> [[Вики / Wiki|Home]]**
+:beginner:&nbsp;**<abbr title="Task Force Arma 3 Radio">TFAR</abbr>&nbsp;&nbsp;[[Вики / Wiki|Home]]**
 #####По-русски
 * **[[README|README]]**
 * **API**
