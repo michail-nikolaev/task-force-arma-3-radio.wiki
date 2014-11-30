@@ -1,13 +1,12 @@
-<table>
+<table border="1">
+  <caption>Radio classes</caption>
   <tr>
-    <th align="center" width="25%"><abbr title="BLUFOR">NATO</abbr></th>
-    <th align="center" width="25%"><abbr title="Independent (Greece)">AAF</abbr></th>
-    <th align="center" width="25%"><abbr title="OPFOR (Iran)">CSAT</abbr></th>
+    <th scope="col" width="33%"><abbr title="BLUFOR">NATO</abbr></th>
+    <th scope="col" width="34%"><abbr title="Independent (Greece)">AAF</abbr></th>
+    <th scope="col" width="33%"><abbr title="OPFOR (Iran)">CSAT</abbr></th>
   </tr>
   <tr>
-    <td colspan="3""><sup>:radio:</sup>&nbsp;
-      <strong>Commander radios</strong>
-    </td>
+    <th scope="colgroup" colspan="3"">Commander</th>
   </tr>
   <tr>
     <td>
@@ -34,9 +33,7 @@
   </tr>
 
   <tr>
-    <td colspan="3""><sup>:radio:</sup>&nbsp;
-      <strong>Squadmate radios</strong>
-    </td>
+    <th scope="colgroup" colspan="3">Squadmate</th>
   </tr>
   <tr>
     <td>
@@ -62,9 +59,7 @@
     </td>
   </tr>
   <tr>
-    <td colspan="3""><sup>:radio:</sup>&nbsp;
-      <strong>Long range radios</strong>
-    </td>
+    <th scope="colgroup" colspan="3">Long range</th>
   </tr>
   <tr>
     <td valign="top">
@@ -117,9 +112,7 @@
     </td>
   </tr>
   <tr>
-    <td colspan="3""><sup>:radio:</sup>&nbsp;
-      <strong>Airborne radios</strong>
-    </td>
+    <th scope="colgroup" colspan="3">Airborne</th>
   </tr>
   <tr>
     <td>
