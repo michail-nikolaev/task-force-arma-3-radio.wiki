@@ -1,52 +1,805 @@
-### API variables with description
+###List of variables and their descriptions
+<table>
 
-| Variable| Default value | Description | 
-| --- | --- | --- |
-| `tf_no_auto_long_range_radio` | `false` | Disables automatic backpack radio assigning for group leaders. May be overwritten at server level in userconfig.|
-| `TF_give_personal_radio_to_regular_soldier` | `false` | Enables assigning of personal radios to soldiers (instead of rifleman radio). |
-| `tf_west_radio_code` | `_bluefor` | Encryption code of BLUEFOR. |
-| `tf_east_radio_code` | `_opfor` | Encryption code of OPFOR. |
-| `tf_guer_radio_code` | `_independent` (in case if they are friendly to some side - they use it's code). |  Encryption code INDEPENDENT. |
-| `tf_radio_channel_name` | `TaskForceRadio` | TS channel name for "serious" mode. |
-| `tf_radio_channel_password` | `123` | TS channel password for "serious" mode. |
-| `TF_defaultWestBackpack` | `tf_rt1523g` | Long range radio class for BLUEFOR (may be overwritten for concrete faction). |
-| `TF_defaultEastBackpack` | `tf_mr3000` | Long range radio class for OPFOR (may be overwritten for concrete faction). |
-| `TF_defaultGuerBackpack` | `tf_anprc155` | Long range radio class for INDEPENDENT (may be overwritten for concrete faction). |
-| `TF_defaultWestPersonalRadio` | `tf_anprc152` | Personal radio class for BLUEFOR (may be overwritten for concrete faction). |
-| `TF_defaultEastPersonalRadio` | `tf_fadak` | Personal radio class for OPFOR (may be overwritten for concrete faction). |
-| `TF_defaultGuerPersonalRadio` | `tf_anprc148jem` | Personal radio class for INDEPENDENT (may be overwritten for concrete faction). |
-| `TF_defaultWestRiflemanRadio` | `tf_rf7800str` | Rifleman radio class for BLUEFOR (may be overwritten for concrete faction). |
-| `TF_defaultEastRiflemanRadio` | `tf_pnr1000a` | Rifleman radio class for OPFOR (may be overwritten for concrete faction). |
-| `TF_defaultGuerRiflemanRadio` | `tf_anprc154` | Rifleman radio class for INDEPENDENT (may be overwritten for concrete faction). |
-| `TF_defaultWestAirborneRadio` | `tf_anarc210` | Airborne radio class for BLUEFOR (may be overwritten for concrete faction). |
-| `TF_defaultEastAirborneRadio` | `tf_mr6000l` | Airborne radio class for OPFOR (may be overwritten for concrete faction). |
-| `TF_defaultGuerAirborneRadio` | `tf_anarc164` | Airborne radio class for INDEPENDENT (may be overwritten for concrete faction). |
-| `TF_terrain_interception_coefficient` | `7.0` | Coefficient defines how terrain intercepts radio signal. |
-| `TF_max_voice_volume` | `60` | Maximum distance of direct speak. For values more than `60` should be used together with function `TFAR_fnc_setVoiceVolume`. For values less than `60` - limits speech distance for player to some radios. |
-| `player setVariable ["tf_voiceVolume", 0.6, true]` | `1.0` | Volume level (gain) of direct speech (not affect the distance). Works like [fadeSound](https://community.bistudio.com/wiki/fadeSound). |
-| `player setVariable ["tf_unable_to_use_radio", true]` | `false` | in case of `true` player is unable to use radio. |
-| `player setVariable ["tf_globalVolume", 0.4]` | `1.0` | Global volume for radio and speech. Works like [fadeSound](https://community.bistudio.com/wiki/fadeSound). |
-| `player setVariable ["tf_receivingDistanceMultiplicator", 2]` | `1.0` | Used for multiplication of distance from transmitter to receiver (player). |
-|  `player setVariable ["tf_sendingDistanceMultiplicator", 0.5]` | `1.0` | Used for multiplication of transmitting range for player. |
-|  _faction_ _class_`_backpack_tf_faction_radio` |  | Overwrites long range radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
-|  _faction_ _class_`_personal_tf_faction_radio` |  | Overwrites personal radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
-|  _faction_ _class_`_rifleman_tf_faction_radio` |  | Overwrites rifleman radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
-| `tf_same_sw_frequencies_for_side`  | `false`  | Generate equal settings of short range radios for whole 
-|  _faction_ _class_`_airborne_tf_faction_radio` |  | Overwrites airborne radio class for faction. To get faction class use command [faction](https://community.bistudio.com/wiki/faction). |
-side. |
-| `tf_same_lr_frequencies_for_side` | `true` | Generate equal settings of long range radios for whole side. |
-| `tf_freq_west` | random value | In case of set `tf_same_sw_frequencies_for_side` used as settings for BLUEFOR short range radios (use together with `TFAR_fnc_generateSwSettings`). |
-| `tf_freq_east` | random value | In case of set `tf_same_sw_frequencies_for_side` used as settings for OPFOR short range radios (use together with `TFAR_fnc_generateSwSettings`). |
-| `tf_freq_guer` | random value | In case of set `tf_same_sw_frequencies_for_side` used as settings for INDEPENDENT short range radios (use together with `TFAR_fnc_generateSwSettings`). |
-| `tf_freq_west_lr` | random value | In case of set `tf_same_lr_frequencies_for_side` used as settings for BLUEFOR long range radios (use together with `TFAR_fnc_generateLrSettings`). |
-| `tf_freq_east_lr` | random value | In case of set `tf_same_lr_frequencies_for_side` used as settings for OPFOR long range radios (use together with `TFAR_fnc_generateLrSettings`). |
-| `tf_freq_guer_lr` | random value | In case of set `tf_same_lr_frequencies_for_side` used as settings for INDEPENDENT long range radios (use together with `TFAR_fnc_generateLrSettings`). |
-| `(group player) getVariable ["tf_sw_frequency"]` | random value | Stores settings of short range radios for a group. Read value after call (once) to `TFAR_fnc_processGroupFrequencySettings`. |
-| `(group player) getVariable ["tf_lr_frequency"]` | random value | Stores settings of long range radios for a group. Read value after call (once) to `TFAR_fnc_processGroupFrequencySettings`. |
-| `_vehicle setVariable ["tf_side", _value, true]` | `west`,`east` или `guer`  | Forces side of vehicle. |
-| `_vehicle setVariable ["tf_hasRadio", true, true]` | | Forces if vehicle has inbuilt radio. |
-| `_vehicle setVariable ["tf_isolatedAmount", 0.5, true]` | 0.0 | Set level of isolation for vehicle. In case of value more than `0.5` it is impossible to hear outside speech inside the vehicle. |
-| `_vehicle setVariable ["tf_range", 50000, true]`  | `30000` | Set maximum transmitting distance for vehicle. |
-| `_vehicle setVariable ["TF_RadioType", "tf_mr6000l", true]` | long range radio of side | Set radio type in vehicle. It is required to use long range radio class |
-| `TF_speakerDistance` | 20 | Distance for radios speaker sound |
-| `TF_give_microdagr_to_soldier` | `true` | Give MicroDAGR to soldier or not |
+  <tr>
+    <th align="left" width="65%">Variable</th>
+    <th align="right" width="25%">Defaults&nbsp;to</th>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_no_auto_long_range_radio
+      </code>
+      <ul>
+        <li>
+Disables automatic distribution of backpack radios to group leaders. May be overwritten at the server-level in <code>userconfig</code>.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+false
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_give_personal_radio_to_regular_soldier
+      </code>
+      <ul>
+        <li>
+Enables distribution of commander radios to squadmates.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+false
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_west_radio_code
+      </code>
+      <ul>
+        <li>
+BLUFOR's encryption code.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+_bluefor
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_east_radio_code
+      </code>
+      <ul>
+        <li>
+OPFOR's encryption code.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+_opfor
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_guer_radio_code
+      </code>
+      <ul>
+        <li>
+Independent's encryption code.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+_independent
+      </code>:white_small_square:<br />
+<sup>When allied to one of the sides, the friendly side's value is used instead.</sup>
+    </td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_radio_channel_name
+      </code>
+      <ul>
+        <li>
+<abbr title="TeamSpeak">TS</abbr> channel name in "serious" mode.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+TaskForceRadio
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_radio_channel_password
+      </code>
+      <ul>
+        <li>
+TS channel password in "serious" mode.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+123
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_defaultWestBackpack
+      </code>
+      <ul>
+        <li>
+Long range radio class for BLUFOR side — may be overwritten for a specific faction.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+tf_rt1523g
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_defaultEastBackpack
+      </code>
+      <ul>
+        <li>
+Long range radio class for OPFOR side — may be overwritten for a specific faction.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+tf_mr3000
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_defaultGuerBackpack
+      </code>
+      <ul>
+        <li>
+Long range radio class for Independent side — may be overwritten for a specific faction.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+tf_anprc155
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_defaultWestPersonalRadio
+      </code>
+      <ul>
+        <li>
+Commander radio class for BLUFOR side — may be overwritten for a specific faction.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+tf_anprc152
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_defaultEastPersonalRadio
+      </code>
+      <ul>
+        <li>
+Commander radio class for OPFOR side — may be overwritten for a specific faction.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+tf_fadak
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_defaultGuerPersonalRadio
+      </code>
+      <ul>
+        <li>
+Commander radio class for Independent side — may be overwritten for a specific faction.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+tf_anprc148jem
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_defaultWestRiflemanRadio
+      </code>
+      <ul>
+        <li>
+Squadmate radio class for BLUFOR side — may be overwritten for a specific faction.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+tf_rf7800str
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_defaultEastRiflemanRadio
+      </code>
+      <ul>
+        <li>
+Squadmate radio class for OPFOR side — may be overwritten for a specific faction.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+tf_pnr1000a
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_defaultGuerRiflemanRadio
+      </code>
+      <ul>
+        <li>
+Squadmate radio class for Independent side — may be overwritten for a specific faction.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+tf_anprc154
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_defaultWestAirborneRadio
+      </code>
+      <ul>
+        <li>
+Airborne radio class for BLUFOR side — may be overwritten for a vehicle.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+tf_anarc210
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_defaultEastAirborneRadio
+      </code>
+      <ul>
+        <li>
+Airborne radio class for OPFOR side — may be overwritten for a vehicle.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+tf_mr6000l
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_defaultGuerAirborneRadio
+      </code>
+      <ul>
+        <li>
+Airborne radio class for Independent side — may be overwritten for a vehicle.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+tf_anarc164
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_terrain_interception_coefficient
+      </code>
+      <ul>
+        <li>
+A coefficient defining the level of radio signal interruption caused by terrain.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+7.0
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_max_voice_volume
+      </code>
+      <ul>
+        <li>
+The maximum distance that direct speech travels. When using values over <code>60</code> — this should be used together with <code>TFAR_fnc_setVoiceVolume</code> function. Values under <code>60</code> — limit the propagation distance of player's speech to a specified radius.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+60
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+player setVariable ["tf_voiceVolume", 0.6, true]
+      </code>
+      <ul>
+        <li>
+The volume (gain level) of direct speech — does not affect the propagation distance. Works similar to <code><a href="https://community.bistudio.com/wiki/fadeSound">fadeSound</a></code>.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+1.0
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+player setVariable ["tf_unable_to_use_radio", true]
+      </code>
+      <ul>
+        <li>
+If <code>true</code> — player is unable to use radio.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+false
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+player setVariable ["tf_globalVolume", 0.4]
+      </code>
+      <ul>
+        <li>
+Global volume for radio and speech. Works similar to <code>fadeSound</code>.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+1.0
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+player setVariable ["tf_receivingDistanceMultiplicator", 2]
+      </code>
+      <ul>
+        <li>
+A multiplier for increasing, or lowering the distance from transmitter to receiver (player).
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+1.0
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+player setVariable ["tf_sendingDistanceMultiplicator", 0.5]
+      </code>
+      <ul>
+        <li>
+A multiplier for increasing or lowering the range of transmission.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+1.0
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <em>faction class</em>
+      <code>_backpack_tf_faction_radio</code>
+      <ul>
+        <li>
+Overwrites the long range radio class for a faction. To get "<em>faction class</em>" — use the <code><a href="https://community.bistudio.com/wiki/faction">faction</a></code> command.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <em>faction class</em>
+      <code>_personal_tf_faction_radio</code>
+      <ul>
+        <li>
+Overwrites the commander radio class for a faction. To get "<em>faction class</em>" — use the <code>faction</code> command.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <em>faction class</em>
+      <code>_rifleman_tf_faction_radio</code>
+      <ul>
+        <li>
+Overwrites the squadmate radio class for a faction. To get "<em>faction class</em>" — use the <code>faction</code> command.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <em>faction class</em>
+      <code>_airborne_tf_faction_radio</code>
+      <ul>
+        <li>
+Overwrites the airborne radio class for a faction. To get "<em>faction class</em>" — use the <code>faction</code> command.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_same_sw_frequencies_for_side
+      </code>
+      <ul>
+        <li>
+Generates identical short range radio settings for the entire faction.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+false
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_same_lr_frequencies_for_side
+      </code>
+      <ul>
+        <li>
+Generates identical long range radio settings for the entire faction.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+true
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_freq_west
+      </code>
+      <ul>
+        <li>
+If <code>tf_same_sw_frequencies_for_side</code> is enabled — used to configure the short range radios of BLUFOR —  to be used in conjunction with <code>TFAR_fnc_generateSwSettings</code>.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <em>
+random value
+      </em>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_freq_east
+      </code>
+      <ul>
+        <li>
+If <code>tf_same_sw_frequencies_for_side</code> is enabled — used to configure the short range radios of OPFOR —  to be used in conjunction with <code>TFAR_fnc_generateSwSettings</code>.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <em>
+random value
+      </em>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_freq_guer
+      </code>
+      <ul>
+        <li>
+If <code>tf_same_sw_frequencies_for_side</code> is enabled — used to configure the short range radios of Independent —  to be used in conjunction with <code>TFAR_fnc_generateSwSettings</code>.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <em>
+random value
+      </em>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_freq_west_lr
+      </code>
+      <ul>
+        <li>
+If <code>tf_same_lr_frequencies_for_side</code> is enabled — used to configure the long range radios of BLUFOR —  to be used in conjunction with <code>TFAR_fnc_generateLrSettings</code>.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <em>
+random value
+      </em>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_freq_east_lr
+      </code>
+      <ul>
+        <li>
+If <code>tf_same_lr_frequencies_for_side</code> is enabled — used to configure the long range radios of OPFOR —  to be used in conjunction with <code>TFAR_fnc_generateLrSettings</code>.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <em>
+random value
+      </em>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+tf_freq_guer_lr
+      </code>
+      <ul>
+        <li>
+If <code>tf_same_lr_frequencies_for_side</code> is enabled — used to configure the long range radios of Independent —  to be used in conjunction with <code>TFAR_fnc_generateLrSettings</code>.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <em>
+random value
+      </em>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+(group player) getVariable ["tf_sw_frequency"]
+      </code>
+      <ul>
+        <li>
+Stores the settings of short range radios for a group. Read this value only after a call (once) to <code>TFAR_fnc_processGroupFrequencySettings</code>.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <em>
+random value
+      </cem>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+(group player) getVariable ["tf_lr_frequency"]
+      </code>
+      <ul>
+        <li>
+Stores the settings of long range radios for a group. Read this value only after a call (once) to <code>TFAR_fnc_processGroupFrequencySettings</code>.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <em>
+random value
+      </em>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+_vehicle setVariable ["tf_side", _value, true]
+      </code>
+      <ul>
+        <li>
+Forces side designation of a vehicle, and as a consequence, also the type of radios used.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+west/east/guer
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+_vehicle setVariable ["tf_hasRadio", true, true]
+      </code>
+      <ul>
+        <li>
+Forces the presence of a vehicle-mounted radio.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+_vehicle setVariable ["tf_isolatedAmount", 0.5, true]
+      </code>
+      <ul>
+        <li>
+Sets the level of isolation for a vehicle. With values over <code>0.5</code> — it will be impossible to hear any outside speech from inside the vehicle (and vice versa).
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+0.0
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+_vehicle setVariable ["tf_range", 50000, true]
+      </code>
+      <ul>
+        <li>
+Sets the maximum range of transmission for a vehicle-mounted radio.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+30000
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+_vehicle setVariable ["TF_RadioType", "tf_mr6000l", true]
+      </code>
+      <ul>
+        <li>
+Sets the type of a vehicle-mounted radio. Must be a radio from long range class.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <em>
+long range radio of a faction
+      </em>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_speakerDistance
+      </code>
+      <ul>
+        <li>
+The propagation distance of sound from radio speakers.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+20
+      </code>:white_small_square:</td>
+  </tr>
+
+  <tr>
+    <td valign="top">:black_small_square:
+      <code>
+TF_give_microdagr_to_soldier
+      </code>
+      <ul>
+        <li>
+Determines whether or not <a href="https://www.rockwellcollins.com/sitecore/content/Data/Products/Navigation_and_Guidance/GPS_Devices/Micro_Defense_Advanced_GPS_Receiver-_MicroDAGR.aspx">MicroDAGR</a> is issued.
+        </li>
+      </ul>
+    </td>
+    <td align="right" valign="top">
+      <code>
+true
+      </code>:white_small_square:</td>
+  </tr>
+</table>
