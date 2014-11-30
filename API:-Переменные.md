@@ -1,9 +1,8 @@
-###Список переменных и их назначений
-<table>
-
+<table border="1">
+  <caption>Список переменных и их назначений</caption>
   <tr>
-    <th align="left" width="70%">Переменная</th>
-    <th align="right" width="27%">По&nbsp;умолчанию</th>
+    <th scope="col" align="left" width="70%">Переменная</th>
+    <th scope="col" align="right" width="27%">По&nbsp;умолчанию</th>
   </tr>
 
   <tr>
