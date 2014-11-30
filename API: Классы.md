@@ -1,26 +1,202 @@
-### Классы личных раций бойца:
+<table>
 
-* `tf_pnr1000a` Личная рация бойца CSAT
-* `tf_anprc154` Личная рация бойца AAF
-* `tf_rf7800str` Личная рация бойца NATO
+  <tr>
+    <th align="center" width="20%">Класс рации</th>
+    <th align="center" width="25%"><abbr title="Синие">NATO</abbr></th>
+    <th align="center" width="30%"><abbr title="Независимые (Греция)">AAF</abbr></th>
+    <th align="center" width="25%"><abbr title="Красные (Иран)">CSAT</abbr></th>
+  </tr>
 
+  <tr>
+    <td valign="top">:radio:
+      <sub><ins>
+Рация командира
+      </ins></sub>
+    </td>
+    <td>
+      <ul>
+        <li>
+          <code>
+tf_anprc152
+          </code>
+        </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>
+          <code>
+tf_anprc148jem
+          </code>
+        </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>
+          <code>
+tf_fadak
+          </code>
+        </li>
+      </ul>
+    </td>
+  </tr>
 
-### Классы персональных раций командира:
+  <tr>
+    <td valign="top">:radio:
+      <sub><ins>
+Рация бойца
+      </ins></sub>
+    </td>
+    <td>
+      <ul>
+        <li>
+          <code>
+tf_rf7800str
+          </code>
+        </li>
+      </ul>
+    </td>
 
-* `tf_fadak` Персональная рация командира CSAT
-* `tf_anprc148jem` Персональная рация командира AAF
-* `tf_anprc152` Персональная рация командира NATO
+    <td>
+      <ul>
+        <li>
+          <code>
+tf_anprc154
+          </code>
+        </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>
+          <code>
+tf_pnr1000a
+          </code>
+        </li>
+      </ul>
+    </td>
+  </tr>
 
+  <tr>
+    <td valign="top">:radio:
+      <sub><ins>
+Рация дальней связи
+      </ins></sub>
+    </td>
 
-### Классы раций дальней связи:
+    <td valign="top">
+      <ul>
+        <li>
+          <code>
+tf_rt1523g
+          </code>
+        </li>
+        <li>
+          <code>
+tf_rt1523g_big
+          </code>
+        </li>
+        <li>
+          <code>
+tf_rt1523g_black
+          </code>
+        </li>
+        <li>
+          <code>
+tf_rt1523g_fabric
+          </code>
+        </li>
+        <li>
+          <code>
+tf_rt1523g_green
+          </code>
+        </li>
+        <li>
+          <code>
+tf_rt1523g_rhs
+          </code>
+        </li>
+        <li>
+          <code>
+tf_rt1523g_sage
+          </code>
+        </li>
+      </ul>
+    </td>
 
-* `tf_mr3000`, `tf_mr3000_multicam`, `tf_mr3000_rhs` Рация дальней связи CSAT
-* `tf_anprc155`, `tf_anprc155_coyote` Рация дальней связи AAF
-* `tf_rt1523g`, `tf_rt1523g_big`, `tf_rt1523g_sage`, `tf_rt1523g_green`, `tf_rt1523g_fabric`, `tf_rt1523g_black`, `tf_rt1523g_rhs` Рация дальней связи NATO
+    <td valign="top">
+      <ul>
+        <li>
+          <code>
+tf_anprc155
+          </code>
+        </li>
+        <li>
+          <code>
+tf_anprc155_coyote
+          </code>
+        </li>
+      </ul>
+    </td>
 
+    <td valign="top">
+      <ul>
+        <li>
+          <code>
+tf_mr3000
+          </code>
+        </li>
+        <li>
+          <code>
+tf_mr3000_multicam
+          </code>
+        </li>
+        <li>
+          <code>
+tf_mr3000_rhs
+          </code>
+        </li>
+      </ul>
+    </td>
+  </tr>
 
-### Классы авиационных раций
+  <tr>
+    <td valign="top">:radio:
+      <sub><ins>
+Авиационная рация
+      </ins></sub>
+    </td>
 
-* `tf_mr6000l` Авиационная рация CSAT
-* `tf_anarc164` Авиационная рация AAF
-* `tf_anarc210` Авиационная рация NATO
+    <td>
+      <ul>
+        <li>
+          <code>
+tf_anarc210
+          </code>
+        </li>
+      </ul>
+    </td>
+
+    <td>
+      <ul>
+        <li>
+          <code>
+tf_anarc164
+          </code>
+        </li>
+      </ul>
+    </td>
+
+    <td>
+      <ul>
+        <li>
+          <code>
+tf_mr6000l
+          </code>
+        </li>
+      </ul>
+    </td>
+  </tr>
+
+</table>
