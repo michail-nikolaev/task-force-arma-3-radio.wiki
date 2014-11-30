@@ -8,19 +8,19 @@ Task Force Arma 3 Radio
 ###Inštalácia
 * Stiahnite si a rozbaľte [0.9.7 radio archív](https://github.com/michail-nikolaev/task-force-arma-3-radio/releases/download/0.9.7/0.9.7.zip).
 * Skopírujte `TeamSpeak 3 Client` obsah adresára do hlavného adresára s nainštalovaným TeamSpeak klientom.
-* Skopírujte `Arma 3` obsah adresára do `...\SteamApps\common\Arma 3 adresára`.    
+* Skopírujte `Arma 3` obsah adresára do – `...\SteamApps\common\Arma 3 adresára`.    
 
-> [TFAR](http://radio.task-force.ru/sk/) využíva [СBA](http://www.armaholic.com/page.php?id=18767) (Community Base Addons), ak už máte nainštalované CBA, Windows sa vás pri kopírovaní spýta na prepísanie adresára CBA.
+> [TFAR](http://radio.task-force.ru/sk/) využíva [СBA](http://www.armaholic.com/page.php?id=18767) (Community Base Addons), ak už máte nainštalované CBA – Windows sa vás pri kopírovaní spýta na prepísanie adresára CBA.
 
 ###Konfigurácia
 * Uistite sa že `Caps Lock` klávesu nepoužívate v TS3 klientovi ako "push-to-talk"      
 * Vypnite si v hre Arma 3 "voice over network" (VON), prípadne si zmeňte na niečo iné ako `Caps Lock` (aby ste sa vyvarovali duplicitnému prenosu hlasu).       
-* Otvorte si zoznam pluginov v TeamSpeak 3 klientovi:`Settings > Plugins`.
+* Otvorte si zoznam pluginov v TeamSpeak 3 klientovi– `Settings> Plugins`.
   1. Povoľte `Task Force Arma 3 Radio`.
   2. Doporučuje sa vypnúť `ACRE` a `radio ts ARMA3.ru` ak ich máte nainštalované, aby ste sa vyhli prípadným konfliktom s pluginmi.
   3. V každom prípade použite tlačidlo `Reload All` aby ste mohli reštartovať všetky pluginy.
-* Uistite sa, že máte nastavenú hlasitosť upozornení v TS3 klientovi : `Options > Payback > Sound Pack Volume` — nastavte si "plusovú" hodnotu.
-* Spustite hru s módmi `@CBA_A3` & `@task_force_radio`  (Community Base Addons: A3 Beta & Task Force Radio). Môžete to spraviť tak, že si pridáte mená modov do zástupcu na ploche za EXE súbor `…\arma3.exe -mod=@CBA_A3;@task_force_radio`, prípadne si povolíte/zapnete dané mody v nastaveniach hry (`Settings > Expansions`).
+* Uistite sa, že máte nastavenú hlasitosť upozornení v TS3 klientovi : `Options> Payback> Sound Pack Volume` — nastavte si "plusovú" hodnotu.
+* Spustite hru s módmi `@CBA_A3` & `@task_force_radio`  (Community Base Addons: A3 Beta & Task Force Radio). Môžete to spraviť tak, že si pridáte mená modov do zástupcu na ploche za EXE súbor `…\arma3.exe -mod=@CBA_A3;@task_force_radio`, prípadne si povolíte/zapnete dané mody v nastaveniach hry (`Settings> Expansions`).
 * Pripojte sa na TS do rovnakého kanálu s ostanými hráčmi, prípadne budete autoamticky presunutí do kanálu `TaskForceRadio`, ak taký existuje na TS3 serveri, hneď po spustení hry a pripojení sa na server.
 
 > Ak nepoužívate rovnaký "nick" v hre a na TS, plugin vám počas hry zmení nick na rovnaký ako máte v hre.
@@ -29,7 +29,7 @@ Task Force Arma 3 Radio
 
 > Nedoporučuje sa používať TS3 klienta na "multi-pripojenia" na viacero TS3 serverov súčasne.
 
-> Doporučuje sa vypnúť v TS3 klientovi výstražné zvuky: `Options> Notifications> Sound Pack: "Sounds Deactivated"`. Aby sa zmeny prejavili je potrebné reštartovať TS3 klienta.
+> Doporučuje sa vypnúť v TS3 klientovi výstražné zvuky– `Options> Notifications> Sound Pack: "Sounds Deactivated"`. Aby sa zmeny prejavili je potrebné reštartovať TS3 klienta.
 
 ###Používanie
 | Klávesy | Akcia |
@@ -63,7 +63,7 @@ Task Force Arma 3 Radio
 | :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%2520PNR1000A_2012.pdf)<br /><sup>(osobná)</sup> | <span style="color:red">OPFOR</span> | 30-512Mhz<br />/2&nbsp;km | [inštrukcie] |
 | :radio: [MR3000](http://www.railce.com/cw/casc/rohde/m3tr.htm)<br /><sup>(s dlhým dosahom)</sup> | <span style="color:red">OPFOR</span> | 30-87Mhz<br />/20&nbsp;km<br /><sup>(30&nbsp;pre&nbsp;autorádiá)</sup> | Ak chcete zmeniť frekvenciu, stlačte `CLR ESC`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel jednotlivých kanálov alebo horizontálnych šípok (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou vertikálne umiestnených šipok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
 | :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html)<br /><sup>(palubné rádio)</sup> | <span style="color:red">OPFOR</span> | 30-87Mhz<br />/40&nbsp;km | [inštrukcie] |
-| <span style="white-space: nowrap"> :radio: Podvodné vysielač</span> | Všetky | 32-41kHz<br />/70-300&nbsp;m<br /><sup>(závislá&nbsp;od&nbsp;veľkosti&nbsp;vĺn)</sup> | Ak chcete zmeniť frekvenciu, stlačte `MODE`, zadajte hodnotu (na klávesnici) a potvrďte `ADV`. Hlasitosť vysielačky môžete meniť pomocou tlačidiel umiestných na pravej strane vysielačky. |
+| :radio: Transceiver<br /><sup>(podvodné)</sup> | Všetky | 32-41kHz<br />/70-300&nbsp;m<br /><sup>(závislá&nbsp;od&nbsp;veľkosti&nbsp;vĺn)</sup> | Ak chcete zmeniť frekvenciu, stlačte `MODE`, zadajte hodnotu (na klávesnici) a potvrďte `ADV`. Hlasitosť vysielačky môžete meniť pomocou tlačidiel umiestných na pravej strane vysielačky. |
 
 > Vysielačky krátkeho a dlhého dosahu jednotlivej frakcie podporujú rovnaký protokol, takže dokážu spolu komunikovať. Ak je prenos vysielaný z vysielačky s krátkym dosahom, zvuk je prenášaný na vysokej frekvencii. V prípade prenosu z vysielačky s dlhým prenosom, bude zvuk nízkofrekvenčný.
 
@@ -108,7 +108,7 @@ Plugin podporuje dva prevádzkové režimy — **reálny** a **jednoduchý reži
 * Skúste znovu načítať (reload) plugin.
 * `Caps Lock` nefunguje v hre — možno preto, že máte "hernú" klávesnicu, kde `Caps Lock` kód je iný. Skúste zmeniť kód alebo klávesu za inú (úpravovu `userconfig`).
 * Ak kvôli nejakej chybe alebo niečomu inému nepočujete ostatných hráčov, aj mimo hru, otvorte si nastavenia TS3 klienta a nastavte si S`etup 3D Sound` a kliknite na `Center All`.
-* Pre elimináciu možných chýb s pluginom, vývojári môžu potrebovať súbor logov z TeamSpeak klienta. Na to aby ste skopírovali súbor s logmi vyberte si v TS3 klientovi `Tools > Client Log`, zaškrtnite všetky políčka vyššie a vyberte všetko pomocou `CTRL A` a skopírujte to do schránky.
+* Pre elimináciu možných chýb s pluginom, vývojári môžu potrebovať súbor logov z TeamSpeak klienta. Na to aby ste skopírovali súbor s logmi vyberte si v TS3 klientovi `Tools> Client Log`, zaškrtnite všetky políčka vyššie a vyberte všetko pomocou `CTRL A` a skopírujte to do schránky.
 * Ak TeamSpeak prestane pracovať (Bože chráň!) pri používaní pluginu — zobrazí sa vo Windowse okno s popisom chyby a cestou ku dump súboru TS3 klienta. Boli by sme veľmi vďační za zaslanie tohoto súboru aby sme mohli pracovať na odstránení prípadných problémov.
 
 ###Pre tvorcov misií
@@ -127,7 +127,7 @@ Plugin podporuje dva prevádzkové režimy — **reálny** a **jednoduchý reži
 * Ak chcete vynútiť stranu pre vozidlo: `_vehicle setVariable ["tf_side", _value, true]`. Možné hodnoty: `"west"`, `"east"`, `"guer".
 
 ###Pre administrátorov TS
-Ak chcete bezpečne používať plugin na TS3 serveri nastavte flood protection: `Klik pravým tlačítkom myši na server> Edit Virtual Server> More> Anti Flood`, nastavte hodnoty 30, 300, 3000 (od hora dole).
+Ak chcete bezpečne používať plugin na TS3 serveri nastavte flood protection — `klik pravým tlačítkom myši na server> Edit Virtual Server> More> Anti Flood`, nastavte hodnoty `30`, `300`, `3000` (od hora dole).
 
 ###Pre vývojárov
 Ak sa tato implementácia niekdy stane populárnou bolo by dobré, keby sa dokázalo zamedziť nekompatibilite. Z tohto dôvodu ak by niekto chcel prispieť do tohto projektu, kľudne ma kontaktujte — je veľmi pravdepodobné, že vaša implementácia bude začlenená spolu s ostatnými vylepšeniami. Tešíme na [prípadnú spoluprácu](https://github.com/michail-nikolaev/task-force-arma-3-radio/pulls?q=is%3Apr+is%3Aclosed). :smile:
