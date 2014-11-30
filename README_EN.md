@@ -15,21 +15,19 @@ A [TeamSpeak](http://www.teamspeak.com/) radio plugin for Arma 3.
 ###Configuration
 * Make sure `Caps Lock` key is not used for talking in TeamSpeak.
 * Turn off voice over network (VON) in game, or change its assgined key to something other than `Caps Lock` (to avoid voice doubling).
-* Open the plugin list in TeamSpeak: `Settings > Plugins`.
+* Open the plugin list in TeamSpeak – `Settings> Plugins`.
   1. Enable `Task Force Arma 3 Radio`.
   2. Disable `ACRE` and `radio ts ARMA3.ru` plugins, if they are installed, to avoid conflicts.
   3. Just in case – there is a `Reload All` button at the bottom left to restart all the plugins.
-* Make sure the volume of alerts is not turned off in TeamSpeak: `Options > Payback > Sound Pack Volume` - set a positive value.
-* Start the game with `@CBA_A3` & `@task_force_radio` add-ons (Community Base Addons: A3 Beta & Task Force Arrowhead Radio). It can be done by adding the associated mod names to your game shortcut, right after the EXE file `…\arma3.exe -mod=@CBA_A3;@task_force_radio`, though, it's always more preferable to configure mods from within game (`Settings -> Expansions`).
+* Make sure the volume of alerts is not turned off in TeamSpeak – `Options> Payback> Sound Pack Volume` – set a positive value.
+* Start the game with `@CBA_A3` & `@task_force_radio` add-ons (Community Base Addons: A3 Beta & Task Force Arrowhead Radio). It can be done by adding the associated mod names to your game shortcut, right after the EXE file `…\arma3.exe -mod=@CBA_A3;@task_force_radio`, though, it's always more preferable to configure mods from within game (`Settings> Expansions`).
 * Join the same channel with other players using the radio, or you will be navigated to the `TaskForceRadio` channel, if there is one at the start of a mission.
 
-> You will get the same nick both in the game profile and TeamSpeak - plugin will change your nickname in TS during the game.
-
-> Make sure your game nickname contains at least 3 characters.
-
+> You will get the same nick both in the game profile and TeamSpeak – plugin will change your nickname in TS during the game. Make sure your game nickname contains at least 3 characters.
+>
 > We do not recommend using the plugin with simultaneous connections to multiple TeamSpeak servers.
-
-> We recommend disabling the preconfigured alert sounds used by TeamSpeak: `Options> Notifications> Sound Pack: "Sounds Deactivated"`. To apply this change, make sure to restart TeamSpeak afterwards.
+>
+> We recommend disabling the preconfigured alert sounds used by TeamSpeak – `Options> Notifications> Sound Pack: "Sounds Deactivated"`. To apply this change, make sure to restart TeamSpeak afterwards.
 
 ###Controls
 | Keys | Action |
@@ -37,9 +35,9 @@ A [TeamSpeak](http://www.teamspeak.com/) radio plugin for Arma 3.
 | Push&#8288;-&#8288;to&#8288;-&#8288;talk&nbsp;hotkey&nbsp;in&nbsp;TS&nbsp;&nbsp;&nbsp; | Direct Speech. |
 | `Caps Lock` | To talk on a radio. |
 | `CTRL` + `Caps Lock` | To talk on a long range radio. |
-| `CTRL` + `P` | To open the handheld radio interface (the radio must be in the inventory slot). In that case, if you have a number of radios - you can select the one needed. It is also possible to set the radio as active (the one that will be used for transmission). Also it is possible to load radio settings from another radio with same encryption code. |
+| `CTRL` + `P` | To open the handheld radio interface (the radio must be in the inventory slot). In that case, if you have a number of radios – you can select the one needed. It is also possible to set the radio as active (the one that will be used for transmission). Also it is possible to load radio settings from another radio with same encryption code. |
 | `NUM[1-8]` | Rapid switching of shortwave radio channels. | 
-| `ALT` + `P` | Opens the long range radio interface - for this action to work, you either have to have long range radio on you, or you have to be in a vehicle as a driver, gunner, or co-pilot. If a number of radios are available – you’ll be asked to choose one. Also, one of them can be set as active. Furthermore, it is possible to load radio settings from another radio with same encryption code. |
+| `ALT` + `P` | Opens the long range radio interface – for this action to work, you either have to have long range radio on you, or you have to be in a vehicle as a driver, gunner, or co-pilot. If a number of radios are available – you’ll be asked to choose one. Also, one of them can be set as active. Furthermore, it is possible to load radio settings from another radio with same encryption code. |
 | `CTRL` + `NUM[1-9]` | Rapid switching of long range radio channels. |
 | `CTRL` + `TAB` | To change the direct speech volume. You can talk: Whispering, Normal or Yelling. Does not affect the signal volume in the radio transmission. |
 | `SHIFT` + `P` | To open an underwater transceiver interface (you should be wearing a rebreather). | 
@@ -57,25 +55,25 @@ A [TeamSpeak](http://www.teamspeak.com/) radio plugin for Arma 3.
 ###Radios
 | Radio | Side | Range/Distance | 
 | :--- | :--- | :--- |
-| :radio: [AN/PRC-152](http://en.wikipedia.org/wiki/AN/PRC-152) (commander) | <span style="color:blue">BLUFOR</span> | 30-512Mhz / 5 km |
-| :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp) (squadmate) | <span style="color:blue">BLUFOR</span> | 30-512Mhz / 2 km |
-| :radio: [RT-1523G (ASIP)](http://en.wikipedia.org/wiki/SINCGARS#Models) (long range) | <span style="color:blue">BLUFOR</span> | 30-87Mhz / 20 km<br />(30 km for [vehicle-mounted](http://en.wikipedia.org/wiki/Mobile_radio)) |
-| :radio: [AN/ARC-210](http://www.rockwellcollins.com/~/media/Files/Unsecure/Products/Product%20Brochures/Communcation%20and%20Networks/Communication%20Radios/ARC-210%20Integrated%20Comm%20Systems%20white%20paper.aspx) (airborne) | <span style="color:blue">BLUFOR</span> | 30-87Mhz / 40 km |
-| :radio: [AN/PRC148-JEM](https://www.thalescomminc.com/ground/anprc148-jem.asp) (commander) | <span style="color:green">Independent</span> | 30-512Mhz / 5 km |
-| :radio: [AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html) (squadmate) | <span style="color:green">Independent</span> | 30-512Mhz / 2 km |
-| :radio: [AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html) (long range)| <span style="color:green">Independent</span> | 30-87Mhz / 20 km<br />(30 km for vehicle-mounted) |
-| :radio: [AN/ARC-164](https://en.wikipedia.org/wiki/AN/ARC-164) (airborne) |  <span style="color:green">Independent</span> | 30-87Mhz / 40 km |
-| :radio: [FADAK](http://www.military.com/video/forces/military-foreign-forces/iran-unveils-3-new-military-products/2363087176001/) (commander) | <span style="color:red">OPFOR</span> | 30-512Mhz / 5 km | 
-| :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%2520PNR1000A_2012.pdf)  (squadmate) | <span style="color:red">OPFOR</span> | 30-512Mhz / 2 km | 
-| :radio: [MR3000](http://www.railce.com/cw/casc/rohde/m3tr.htm) (long range) | <span style="color:red">OPFOR</span> | 30-87Mhz / 20 km<br />(30 km for vehicle-mounted) | 
-| :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html) (airborne) | <span style="color:red">OPFOR</span> | 30-87Mhz / 40 km | 
-| :radio: Underwater transceiver | All | 32-41kHz / 70-300 m<br />(depending on waves) |
+| :radio: [AN/PRC-152](http://en.wikipedia.org/wiki/AN/PRC-152)<br /><sup>(commander)</sup> | <span style="color:blue">BLUFOR</span> | 30-512Mhz<br />/5 km |
+| :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)<br /><sup>(squadmate)</sup> | <span style="color:blue">BLUFOR</span> | 30-512Mhz<br />/2 km |
+| :radio: [RT-1523G (ASIP)](http://en.wikipedia.org/wiki/SINCGARS#Models)<br /><sup>(long range)</sup> | <span style="color:blue">BLUFOR</span> | 30-87Mhz<br />/20 km<br /><sup>(30 km for [vehicle-mounted](http://en.wikipedia.org/wiki/Mobile_radio))</sup> |
+| :radio: [AN/ARC-210](http://www.rockwellcollins.com/~/media/Files/Unsecure/Products/Product%20Brochures/Communcation%20and%20Networks/Communication%20Radios/ARC-210%20Integrated%20Comm%20Systems%20white%20paper.aspx)<br /><sup>(airborne)</sup> | <span style="color:blue">BLUFOR</span> | 30-87Mhz<br />/40 km |
+| :radio: [AN/PRC148-JEM](https://www.thalescomminc.com/ground/anprc148-jem.asp)<br /><sup>(commander)</sup> | <span style="color:green">Independent</span> | 30-512Mhz<br />/5 km |
+| :radio: [AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html)<br /><sup>(squadmate)</sup> | <span style="color:green">Independent</span> | 30-512Mhz<br />/2 km |
+| :radio: [AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html)<br /><sup>(long range)</sup> | <span style="color:green">Independent</span> | 30-87Mhz<br />/20 km<br /><sup>(30 km for vehicle-mounted)</sup> |
+| :radio: [AN/ARC-164](https://en.wikipedia.org/wiki/AN/ARC-164)<br /><sup>(airborne)</sup> | <span style="color:green">Independent</span> | 30-87Mhz<br />/40 km |
+| :radio: [FADAK](http://www.military.com/video/forces/military-foreign-forces/iran-unveils-3-new-military-products/2363087176001/)<br /><sup>(commander)</sup> | <span style="color:red">OPFOR</span> | 30-512Mhz<br />/5 km | 
+| :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%2520PNR1000A_2012.pdf)<br /><sup>(squadmate)</sup> | <span style="color:red">OPFOR</span> | 30-512Mhz<br />/2 km | 
+| :radio: [MR3000](http://www.railce.com/cw/casc/rohde/m3tr.htm)<br /><sup>(long range)</sup> | <span style="color:red">OPFOR</span> | 30-87Mhz<br />/20 km<br /><sup>(30 km for vehicle-mounted)</sup> | 
+| :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html)<br /><sup>(airborne)</sup> | <span style="color:red">OPFOR</span> | 30-87Mhz<br />/40 km | 
+| :radio: Underwater transceiver | All | 32-41kHz<br />/70-300 m<br /><sup>(depending on waves)</sup> |
 
 > Handheld and long range radios of one faction support a single protocol, therefore they can communicate with each other. If the transmission is carried out from the handheld radio – the sound will be high-frequency. In the case of long range transmission – it will be low-frequency.
 
-> Radio propagation is affected by terrain. Worst case scenario - you are at the edge of a steep hill. If you start moving away from the hill's edge, in direction opposite the transmitting player, you will start getting better signal reception. Best case scenario - a direct line of sight to the transmitter.
+> Radio propagation is affected by terrain. Worst case scenario – you are at the edge of a steep hill. If you start moving away from the hill's edge, in direction opposite the transmitting player, you will start getting better signal reception. Best case scenario – a direct line of sight to the transmitter.
 
-> Commander and long range radios support transmitting and receiving on two channels simultaneously. Pressing the "Setup additional channel" switch will mark the currently selected radio channel as additional. After switching to another channel you will hear both - active and additional channels.
+> Commander and long range radios support transmitting and receiving on two channels simultaneously. Pressing the "Setup additional channel" switch will mark the currently selected radio channel as additional. After switching to another channel you will hear both – active and additional channels.
 
 ####Distribution
 * By default, a long range radio is given to squad leaders. If a player is wearing a backpack – he will automatically put it on the ground.
@@ -95,37 +93,37 @@ A [TeamSpeak](http://www.teamspeak.com/) radio plugin for Arma 3.
 > To bypass the well-known game bug with disappearing world items and pick up a radio safely, we recommend you do so through the inventory screen while standing directly over its position on the ground.
 
 * Radio settings configured for vehicles are saved as well.
-* By default, radios of each faction use unique encryption codes, so you would not be able hear enemy chatter, even by switching to a known enemy frequency. To intercept enemy communication (and be able to talk on their frequency) - first you have to capture an enemy radiotower, by any means available. 
+* By default, radios of each faction use unique encryption codes, so you would not be able hear enemy chatter, even by switching to a known enemy frequency. To intercept enemy communication (and be able to talk on their frequency) – first you have to capture an enemy radiotower, by any means available. 
 
 > To listen to your enemy’s long range radio (backpack) it is preferable to remain inside your own vehicle. This way, you'd be able to listen to the comms of your enemy using backpack, while at the same time being able to broadcast to your allies using the vehicle radio as the active one.
 
 ####Divers
-* You can not talk underwater (even while wearing a diving suit). However, at close distance your companion can hear some indistinct speech (exception - if you are underwater in an isolated vehicle).
+* You can not talk underwater (even while wearing a diving suit). However, at close distance your companion can hear some indistinct speech (exception – if you are underwater in an isolated vehicle).
 * Being underwater, you can faintly hear muffled voices on land.
 * Use an underwater transceiver for communication among divers.
-* You can not use radio communication underwater (neither to talk nor to hear). If you want to pass some message on land - surface. Exception - submersible at the periscope depth (divers can use a long range radio there).
+* You can not use radio communication underwater (neither to talk nor to hear). If you want to pass some message – surface first. Exception – submersible at the periscope depth (divers can use a long range radio there).
 
 ###Operation modes
-The plugin supports two operation modes - **serious** and a **lightweight mode**.
+The plugin supports two operation modes – **serious** and a **lightweight mode**.
 
 * **Lightweight mode** — is the default mode. It is designed mainly for cooperative games. Its special feature is that using the plugin players can hear the dead, users not playing, users playing on a different server and users playing without the plugin avoiding the radio (just like with TeamSpeak). This makes games against people less convenient, but allows your friends to easily find out where you play, what's your frequency, etc. Naturally, those who play on the same server with activated addons and plugins will hear each other according to "radio laws": taking into account the radio frequency and distance.
 
-* **Serious mode** — designed for games played in player versus player (PvP) modes. To enable it, you need to create a TeamSpeak channel called `TaskForceRadio` (password – `123`). Players enable the radio plugin, join a server and plan their game tactics on the channel of their side. At the start of a mission, in a few seconds time, players will be forwarded to `TaskForceRadio` channel. In this way, players can hear only other live players that have plugin enabled and are on the same server. Dead players, in turn, can communicate only with each other. After a dead player respawns - he will hear only live players again. After the game ends, the players are transferred to the channel they used for game tactics before mission start.
+* **Serious mode** — designed for games played in player versus player (PvP) modes. To enable it, you need to create a TeamSpeak channel called `TaskForceRadio` (password – `123`). Players enable the radio plugin, join a server and plan their game tactics on the channel of their side. At the start of a mission, in a few seconds time, players will be forwarded to `TaskForceRadio` channel. In this way, players can hear only other live players that have plugin enabled and are on the same server. Dead players, in turn, can communicate only with each other. After a dead player respawns – he will hear only live players again. After the game ends, the players are transferred to the channel they used for game tactics before mission start.
 
 ###Problem solving
-* `Pipe error 230` - most likely, it means you forgot to enable the plugin in TeamSpeak.
-* If the plugin is red-marked in TS and does not load - you will probably have to update TeamSpeak.
-* If something doesn't work - try reaload the plugin first.
-* `Caps Lock` actions aren’t working - common issue with use of special gaming keyboards, where `Caps Lock` code is different. Try changing your key mapping (by editing the `userconfig`).
+* `Pipe error 230` – most likely, it means you forgot to enable the plugin in TeamSpeak.
+* If the plugin is red-marked in TS and does not load – you will probably have to update TeamSpeak.
+* If something doesn't work – try to reload the plugin first.
+* `Caps Lock` actions aren't working – common issue with use of special gaming keyboards, where `Caps Lock` code is different. Try changing your key mapping (by editing the `userconfig`).
 * If due to an error, you are no longer able to hear other players, even outside the game, open `Setup 3D Sound` in TeamSpeak and click `Center All`.
-* To eliminate possible errors with the plugin, developers may require your TeamSpeak logs. To copy it, select `Tools -> Client Log`, check all checkboxes at the top and, by selecting all of the text with `CTRL`&nbsp;+&nbsp;`A`, copy it to the clipboard.
-* If TeamSpeak stopped working (Heaven forbid!) while using the plugin - it will show a dialog with instructions on where you can find the dump file (information about an error). I'd appreciate if you attached this file in your bug reports.
+* To eliminate possible errors with the plugin, developers may require your TeamSpeak logs. To copy it, select `Tools> Client Log`, tick all checkboxes at the top and, by selecting all of the text with `CTRL`&nbsp;+&nbsp;`A`, copy it to the clipboard.
+* If TeamSpeak stopped working (Heaven forbid!) while using the plugin – it will show a dialog with instructions on where you can find the dump file (information about an error). I'd appreciate if you attached this file in your bug reports.
 
 ###For TS admins
-To be on the safe side, reduce the level of flood protection: `Right-click on the server> Edit Virtual Server> More> Anti Flood`, set the values at 30, 300 and 3000 (from the top).
+To be on the safe side, reduce the level of flood protection: – `right-click on the server> Edit Virtual Server> More> Anti Flood`, set the values at 30, 300 and 3000 (from the top).
 
 ###For developers
-If this plugin ever becomes popular, it would be great if we could avoid having piles of incompatible community forks. For this reason, if you’d like to contribute to the project, contact me - it is very likely that your improvements will be merged into the main branch. Looking forward to your [pull requests](https://github.com/michail-nikolaev/task-force-arma-3-radio/pulls?q=is%3Apr+is%3Aclosed). :smile:
+If this plugin ever becomes popular, it would be great if we could avoid having piles of incompatible community forks. For this reason, if you’d like to contribute to the project, contact me – it is very likely that your improvements will be merged into the main branch. Looking forward to your [pull requests](https://github.com/michail-nikolaev/task-force-arma-3-radio/pulls?q=is%3Apr+is%3Aclosed). :smile:
 
 ###Special Thanks
 * [Task Force Arrowhead](http://forum.task-force.ru/) squad for testing, support, patience and all the help.
