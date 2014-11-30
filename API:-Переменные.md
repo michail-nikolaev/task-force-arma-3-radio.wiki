@@ -89,7 +89,9 @@ tf_guer_radio_code
       <code>
 _independent
       </code>:white_small_square:<br />
-<sup>Будучи союзником одной из сторон, используется значение дружественной стороны.</sup>
+      <sup>
+Если в союзе с одной из сторон, то используется значение союзника.
+      </sup>
     </td>
   </tr>
 
@@ -560,9 +562,12 @@ tf_freq_west
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-случайное значение
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Случайное значение
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -577,9 +582,12 @@ tf_freq_east
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-случайное значение
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Случайное значение
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -594,9 +602,12 @@ tf_freq_guer
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-случайное значение
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Случайное значение
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -611,9 +622,12 @@ tf_freq_west_lr
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-случайное значение
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Случайное значение
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -628,9 +642,12 @@ tf_freq_east_lr
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-случайное значение
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Случайное значение
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -645,9 +662,12 @@ tf_freq_guer_lr
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-случайное значение
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Случайное значение
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -662,9 +682,12 @@ tf_freq_guer_lr
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-случайное значение
-      </cem>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Случайное значение
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -679,9 +702,12 @@ tf_freq_guer_lr
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-случайное значение
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Случайное значение
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -764,9 +790,12 @@ _vehicle setVariable ["TF_RadioType", "tf_mr6000l", true]
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-рация дальней связи фракции
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Рация дальней связи фракции.
+      </sup>
+    </td>
   </tr>
 
   <tr>
