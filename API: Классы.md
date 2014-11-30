@@ -1,7 +1,7 @@
 <table>
 
   <tr>
-    <th align="center" width="20%">Класс рации</th>
+    <th align="center" width="15%">Класс рации</th>
     <th align="center" width="25%"><abbr title="Синие">NATO</abbr></th>
     <th align="center" width="25%"><abbr title="Независимые (Греция)">AAF</abbr></th>
     <th align="center" width="25%"><abbr title="Красные (Иран)">CSAT</abbr></th>
