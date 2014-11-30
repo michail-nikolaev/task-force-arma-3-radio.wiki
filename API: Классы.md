@@ -1,13 +1,12 @@
-<table>
+<table border="1">
+  <caption>Классы раций</caption>
   <tr>
-    <th align="center" width="25%"><abbr title="Синие">NATO</abbr></th>
-    <th align="center" width="25%"><abbr title="Независимые (Греция)">AAF</abbr></th>
-    <th align="center" width="25%"><abbr title="Красные (Иран)">CSAT</abbr></th>
+    <th scope="col" width="33%"><abbr title="Синие">NATO</abbr></th>
+    <th scope="col" width="34%"><abbr title="Независимые (Греция)">AAF</abbr></th>
+    <th scope="col" width="33%"><abbr title="Красные (Иран)">CSAT</abbr></th>
   </tr>
   <tr>
-    <td colspan="3""><sup>:radio:</sup>&nbsp;
-      <strong>Рации командира</strong>
-    </td>
+    <th scope="colgroup" colspan="3"">Командира</th>
   </tr>
   <tr>
     <td>
@@ -34,9 +33,7 @@
   </tr>
 
   <tr>
-    <td colspan="3""><sup>:radio:</sup>&nbsp;
-      <strong>Рации бойца</strong>
-    </td>
+    <th scope="colgroup" colspan="3"">Бойца</th>
   </tr>
   <tr>
     <td>
@@ -62,9 +59,7 @@
     </td>
   </tr>
   <tr>
-    <td colspan="3""><sup>:radio:</sup>&nbsp;
-      <strong>Рации дальней звязи</strong>
-    </td>
+    <th scope="colgroup" colspan="3"">Дальней звязи</th>
   </tr>
   <tr>
     <td valign="top">
@@ -117,9 +112,7 @@
     </td>
   </tr>
   <tr>
-    <td colspan="3""><sup>:radio:</sup>&nbsp;
-      <strong>Авиационные рации</strong>
-    </td>
+    <th scope="colgroup" colspan="3"">Авиационные</strong></th>
   </tr>
   <tr>
     <td>
