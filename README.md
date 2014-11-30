@@ -17,19 +17,19 @@ Task Force Arma 3 Radio
 ###Настройка
 * Убедитесь, что в TeamSpeak клавиша `Caps Lock` не используется для разговора.
 * Также в Arma 3 отключите разговор по внутренней связи (VON) по нажатию `Caps Lock` (чтобы не двоиться).
-* Откройте список плагинов в Team Speak `Settings > Plugins`.
+* Откройте список плагинов в TeamSpeak – `Settings> Plugins`.
  1. Включите `Task Force Arma 3 Radio`.
  2. Отключите `ACRE` и `radio ts ARMA3.ru version`, если они есть, чтобы избежать конфликтов.
  3. На всякий случай внизу слева можно нажать кнопку Reload All для перезагрузки всех плагинов.
-* Убедитесь, что громкость оповещений в Team Speak не отключена: `Options > Payback > Sound Pack Volume` установите в положительное значение.
-* Запустите игру с аддонами `@CBA_A3` и `@task_force_radio` (Community Base Addons: A3 Beta и Task Force Arrowhead Radio). Это можно сделать, прописав в ярлыке игры имена модов после EXE файла `…\arma3.exe -mod=@CBA_A3;@task_force_radio`, но рекомендуется включить необходимые моды в настройках игры (Настройки - Дополнения, Settings > Expansions).
+* Убедитесь, что громкость оповещений в TeamSpeak не отключена – `Options> Payback> Sound Pack Volume` – установите в положительное значение.
+* Запустите игру с аддонами `@CBA_A3` и `@task_force_radio` (Community Base Addons: A3 Beta и Task Force Arrowhead Radio). Это можно сделать, прописав в ярлыке игры имена модов после EXE файла `…\arma3.exe -mod=@CBA_A3;@task_force_radio`, но рекомендуется включить необходимые моды в настройках игры – `Settings> Expansions`.
 * Зайдите в тот же канал, где находятся другие игроки, играющие с данной рацией, либо вас перебросит в канал `TaskForceRadio` в случае его наличия при старте миссии.
 
-> Если ник в профиле игры и TeamSpeak совпадает - плагин изменит ваш ник в TS в процессе игры.
-
-> Не рекомендуется использовать плагин при одновременном подключении к нескольким серверам в TeamSpeak
-
-> Рекомендуется отключить встроенные звуки оповещений TeamSpeak: `Options > Notifications > Sound Pack: "Sounds Deactivated"`. Для применения этой опции необходимо перезапустить TeamSpeak.
+> Если ник в профиле игры и TeamSpeak совпадает – плагин изменит ваш ник в TS в процессе игры.
+>
+> Не рекомендуется использовать плагин при одновременном подключении к нескольким серверам в TeamSpeak.
+>
+> Рекомендуется отключить встроенные звуки оповещений TeamSpeak – `Options> Notifications> Sound Pack: "Sounds Deactivated"`. Для применения этой опции необходимо перезапустить TeamSpeak.
 
 ###Использование
 | Клавиши | Действие |
@@ -57,25 +57,25 @@ Task Force Arma 3 Radio
 ###Рации
 | Рация | Сторона | Диапазон/Дальность | 
 | :--- | :--- | :--- |
-| :radio: [AN/PRC-152](http://ru.wikipedia.org/wiki/AN/PRC-152) (рация командира) | <span style="color:blue">Синие</span> | 30-512Mhz / 5 км |
-| :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp) (рация бойца) | <span style="color:blue">Синие</span> | 30-512Mhz / 2 км |
-| :radio: [RT-1523G (ASIP)](http://en.wikipedia.org/wiki/SINCGARS#Models) (дальняя связь) | <span style="color:blue">Синие</span> | 30-87Mhz / 20 км<br />(30 км для встроенной) |
-| :radio: [AN/ARC-210](http://www.rockwellcollins.com/~/media/Files/Unsecure/Products/Product%20Brochures/Communcation%20and%20Networks/Communication%20Radios/ARC-210%20Integrated%20Comm%20Systems%20white%20paper.aspx) (авиационная) | <span style="color:blue">Синие</span> | 30-87Mhz / 40 км |
-| :radio: [AN/PRC148-JEM](https://www.thalescomminc.com/ground/anprc148-jem.asp) (рация командира) | <span style="color:green">Независимые</span> | 30-512Mhz / 5 км | 
-| :radio: [AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html) (рация бойца) | <span style="color:green">Независимые</span> | 30-512Mhz / 2 км | 
-| :radio: [AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html) (дальняя связь)| <span style="color:green">Независимые</span> | 30-87Mhz / 20 км<br />(30 км для встроенной) | 
-| :radio: [AN/ARC-164](https://ru.wikipedia.org/wiki/AN/ARC-164) (авиационная) | <span style="color:green">Независимые</span> | 30-87Mhz / 40 км |
-| :radio: [FADAK](http://www.iran.ru/news/politics/87228/Iran_prodemonstriroval_tri_novyh_obrazca_voennogo_naznacheniya) (рация командира) | <span style="color:red">Красные</span> | 30-512Mhz / 5 км | 
-| :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%2520PNR1000A_2012.pdf) (рация бойца) | <span style="color:red">Красные</span> | 30-512Mhz / 2 км | 
-| :radio: [MR3000](http://www.railce.com/cw/casc/rohde/m3tr.htm) (дальняя связь) | <span style="color:red">Красные</span> | 30-87Mhz / 20 км<br />(30 км для встроенной) | 
-| :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html) (авиационная) | <span style="color:red">Красные</span> | 30-87Mhz / 40 км | 
-| :radio: Подводный приемопередатчик | Все | 32-41kHz / 70-300 м<br />(в&nbsp;зависимости&nbsp;от&nbsp;уровня&nbsp;волн) |
+| :radio: [AN/PRC-152](http://ru.wikipedia.org/wiki/AN/PRC-152)<br /><sup>(рация командира)</sup>  | <span style="color:blue">Синие</span> | 30-512Mhz<br />/5 км |
+| :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)<br /><sup>(рация бойца)</sup> | <span style="color:blue">Синие</span> | 30-512Mhz<br />/2 км |
+| :radio: [RT-1523G (ASIP)](http://en.wikipedia.org/wiki/SINCGARS#Models)<br /><sup>(дальняя связь)</sup> | <span style="color:blue">Синие</span> | 30-87Mhz<br />/20 км<br /><sup>(30 км для встроенной)</sup> |
+| :radio: [AN/ARC-210](http://www.rockwellcollins.com/~/media/Files/Unsecure/Products/Product%20Brochures/Communcation%20and%20Networks/Communication%20Radios/ARC-210%20Integrated%20Comm%20Systems%20white%20paper.aspx)<br /><sup>(авиационная)</sup> | <span style="color:blue">Синие</span> | 30-87Mhz<br />/40 км |
+| :radio: [AN/PRC148-JEM](https://www.thalescomminc.com/ground/anprc148-jem.asp)<br /><sup>(рация командира)</sup> | <span style="color:green">Независимые</span> | 30-512Mhz<br />/5 км | 
+| :radio: [AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html)<br /><sup>(рация бойца)</sup> | <span style="color:green">Независимые</span> | 30-512Mhz<br />/2 км | 
+| :radio: [AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html)<br /><sup>(дальняя связь)</sup> | <span style="color:green">Независимые</span> | 30-87Mhz<br />/20 км<br /><sup>(30 км для встроенной)</sup> | 
+| :radio: [AN/ARC-164](https://ru.wikipedia.org/wiki/AN/ARC-164)<br /><sup>(авиационная)</sup> | <span style="color:green">Независимые</span> | 30-87Mhz<br />/40 км |
+| :radio: [FADAK](http://www.iran.ru/news/politics/87228/Iran_prodemonstriroval_tri_novyh_obrazca_voennogo_naznacheniya)<br /><sup>(рация командира)</sup> | <span style="color:red">Красные</span> | 30-512Mhz<br />/5 км | 
+| :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%2520PNR1000A_2012.pdf)<br /><sup>(рация бойца)</sup> | <span style="color:red">Красные</span> | 30-512Mhz<br />/2 км | 
+| :radio: [MR3000](http://www.railce.com/cw/casc/rohde/m3tr.htm)<br /><sup>(дальняя связь)</sup> | <span style="color:red">Красные</span> | 30-87Mhz<br />/20 км<br /><sup>(30 км для встроенной)</sup> | 
+| :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html)<br /><sup>(авиационная)</sup> | <span style="color:red">Красные</span> | 30-87Mhz<br />/40 км | 
+| :radio: Подводный приемопередатчик | Все | 32-41kHz<br />/70-300 м<br /><sup>(в&nbsp;зависимости&nbsp;от&nbsp;уровня&nbsp;волн)</sup> |
 
-> Ручная и дальняя рации одной фракции поддерживают единый протокол, поэтому могут связываться друг с другом. В случае если передача осуществляется с ручной -  звук будет высокочастотным. В случае передачи с дальней - низкочастотным. 
+> Ручная и дальняя рации одной фракции поддерживают единый протокол, поэтому могут связываться друг с другом. В случае если передача осуществляется с ручной – звук будет высокочастотным. В случае передачи с дальней – низкочастотным. 
 
-> Распространению радио сигнала мешает ландшафт. Худший случай - вы прямо за крутым холмом. Если вы начнете двигаться от края холма в направлении от передающего - сигнал будет улучшаться. Лучший случай - прямая видимость.
+> Распространению радио сигнала мешает ландшафт. Худший случай – вы прямо за крутым холмом. Если вы начнете двигаться от края холма в направлении от передающего – сигнал будет улучшаться. Лучший случай – прямая видимость.
 
-> Рация командира и рация дальней связи позволяют одновременно принимать и передавать два канала. Нажатие на рации «Настроить дополнительный канал» сделает текущий канал дополнительным. Переключившись на другой канал вы будет слышать два канала - активный и дополнительный.
+> Рация командира и рация дальней связи позволяют одновременно принимать и передавать два канала. Нажатие на рации «Настроить дополнительный канал» сделает текущий канал дополнительным. Переключившись на другой канал вы будет слышать два канала – активный и дополнительный.
 
 ####Распределение
 * По умолчанию рация дальней связи выдается лидерам отрядов. Если у игрока надет рюкзак - он его автоматически положит на землю.
@@ -118,11 +118,11 @@ Task Force Arma 3 Radio
 * Если что-то поломалось - попробуйте перезапустить плагин.
 * Не работают действия на `Caps Lock` - возможно из-за геймерской клавиатуры, где код `Caps Lock` отличается. Попробуйте изменить используемые клавиши (путем редактирования `userconfig`).
 * Если из-за ошибки или еще чего-то вы перестали слышать других игроков даже вне игры, откройте `Setup 3D Sound` в TeamSpeak и кликните `Center All`.
-* Для устранения возможных ошибок с плагином разработчикам может потребоваться лог TeamSpeak, чтобы его скопировать выберите `Tools` > `Client Log`, поставьте все галочки сверху и, выделив весь текст на `CTRL` + `A` Скопируйте его в буфер обмена
-* Если TeamSpeak (тьфу-тьфу-тьфу) упал при использовании плагина - он показывает окошко с описанием того, где можно найти дамп (путь к файлу). Буду очень благодарен за этот файлик. 
+* Для устранения возможных ошибок с плагином разработчикам может потребоваться лог TeamSpeak. Чтобы его скопировать зайдите в `Tools> Client Log` – поставьте все галочки сверху и – выделив весь текст через `CTRL` + `A` – скопируйте его в буфер обмена.
+* Если TeamSpeak упал при использовании плагина – он покажет окошко с описанием того, где можно найти дамп (путь к файлу). Буду очень благодарен за этот файлик. 
 
 ###Администраторам TS
-На всякий случай уменьшите уровень защиты от флуда: `Правый клик по серверу > Edit Virtual Server > More > Anti Flood` поставьте значения 30, 300, 3000 (сверху вниз).
+На всякий случай уменьшите уровень защиты от флуда – `правый клик по серверу> Edit Virtual Server> More> Anti Flood` – поставьте значения `30`, `300`, `3000` (сверху вниз).
 
 ###Разработчикам
 Если данная разработка будет как-либо популярна, то хотелось бы избежать кучи несовместимых форков. По этой причине, в случае желания внесения изменений связывайтесь со мной - велика вероятность, что ваши разработки будут включены в главную ветку. Ждем [запросов на включение](https://github.com/michail-nikolaev/task-force-arma-3-radio/pulls?q=is%3Apr+is%3Aclosed) ваших изменений. :smile:
