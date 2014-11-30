@@ -1,6 +1,5 @@
-###List of variables and their descriptions
-<table>
-
+<table border="1">
+  <caption>List of variables and their descriptions</caption>
   <tr>
     <th scope="col" align="left" width="65%">Variable</th>
     <th scope="col" align="right" width="25%">Defaults&nbsp;to</th>
