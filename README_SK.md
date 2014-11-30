@@ -49,7 +49,7 @@ Task Force Arma 3 Radio
 > Môžete si nakonfigurovať klávesy v konfiguračnom súbore, ktorý možno nájsť v priečinku hry `...\Arma 3\userconfig\task_force_radio\radio_keys.hpp`. Tento súbor je editovateľný v Notepad-e.
 
 ###Vysielačky
-| Vysielačka&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Strana | Rozsah/Dosah | Návod na používanie |
+| Vysielačka&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Strana | Rozsah /Dosah | Návod na používanie |
 | :--- | :--- | :--- | :--- |
 | :radio: [AN/PRC-152](http://en.wikipedia.org/wiki/AN/PRC-152)<br /><sup>(osobná)</sup> | <span style="color:blue">BLUFOR</span> | 30-512Mhz<br />/5&nbsp;km | Ak chcete zmeniť frekvenciu, stlačte `CLR`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel so šipkami (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou `PRE+` a `PRE-` tlačítok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
 | :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)<br /><sup>(osobná)</sup> | <span style="color:blue">BLUFOR</span> | 30-512Mhz<br />/2&nbsp;km | [inštrukcie] |
@@ -63,7 +63,7 @@ Task Force Arma 3 Radio
 | :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%2520PNR1000A_2012.pdf)<br /><sup>(osobná)</sup> | <span style="color:red">OPFOR</span> | 30-512Mhz<br />/2&nbsp;km | [inštrukcie] |
 | :radio: [MR3000](http://www.railce.com/cw/casc/rohde/m3tr.htm)<br /><sup>(s dlhým dosahom)</sup> | <span style="color:red">OPFOR</span> | 30-87Mhz<br />/20&nbsp;km<br /><sup>(30&nbsp;pre&nbsp;autorádiá)</sup> | Ak chcete zmeniť frekvenciu, stlačte `CLR ESC`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel jednotlivých kanálov alebo horizontálnych šípok (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou vertikálne umiestnených šipok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
 | :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html)<br /><sup>(palubné rádio)</sup> | <span style="color:red">OPFOR</span> | 30-87Mhz<br />/40&nbsp;km | [inštrukcie] |
-| :radio: Transceiver<br /><sup>(podvodné)</sup> | Všetky | 32-41kHz<br />/70-300&nbsp;m<br /><sup>(závislá&nbsp;od&nbsp;veľkosti&nbsp;vĺn)</sup> | Ak chcete zmeniť frekvenciu, stlačte `MODE`, zadajte hodnotu (na klávesnici) a potvrďte `ADV`. Hlasitosť vysielačky môžete meniť pomocou tlačidiel umiestných na pravej strane vysielačky. |
+| :radio: Transceiver<br /><sup>(podvodné)</sup> | Všetky | 32-41kHz<br />/70-300&nbsp;m<br /><sup>(závislá&nbsp;od&nbsp;vĺn)</sup> | Ak chcete zmeniť frekvenciu, stlačte `MODE`, zadajte hodnotu (na klávesnici) a potvrďte `ADV`. Hlasitosť vysielačky môžete meniť pomocou tlačidiel umiestných na pravej strane vysielačky. |
 
 > Vysielačky krátkeho a dlhého dosahu jednotlivej frakcie podporujú rovnaký protokol, takže dokážu spolu komunikovať. Ak je prenos vysielaný z vysielačky s krátkym dosahom, zvuk je prenášaný na vysokej frekvencii. V prípade prenosu z vysielačky s dlhým prenosom, bude zvuk nízkofrekvenčný.
 
