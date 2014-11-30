@@ -1,26 +1,147 @@
-### Rifleman radio classes:
+<table>
+  <tr>
+    <th align="center" width="25%"><abbr title="BLUFOR">NATO</abbr></th>
+    <th align="center" width="25%"><abbr title="Independent (Greece)">AAF</abbr></th>
+    <th align="center" width="25%"><abbr title="OPFOR (Iran)">CSAT</abbr></th>
+  </tr>
+  <tr>
+    <td colspan="3""><sup>:radio:</sup>&nbsp;
+      <strong>Commander radios</strong>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <ul>
+        <li>
+          <code>tf_anprc152</code>
+        </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>
+          <code>tf_anprc148jem</code>
+        </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>
+          <code>tf_fadak</code>
+        </li>
+      </ul>
+    </td>
+  </tr>
 
-* `tf_pnr1000a` CSAT Rifleman radio
-* `tf_anprc154` AAF Rifleman radio
-* `tf_rf7800str` NATO Rifleman radio
-
-
-### Personal radio classes:
-
-* `tf_fadak` CSAT Personal radio
-* `tf_anprc148jem` AAF Personal radio
-* `tf_anprc152` NATO Personal radio
-
-
-### Long range radio classes:
-
-* `tf_mr3000`, `tf_mr3000_multicam`, `tf_mr3000_rhs` CSAT Long range radio
-* `tf_anprc155`, `tf_anprc155_coyote` AAF Long range radio
-* `tf_rt1523g`, `tf_rt1523g_big`, `tf_rt1523g_sage`, `tf_rt1523g_green`, `tf_rt1523g_fabric`, `tf_rt1523g_black`, `tf_rt1523g_rhs`  NATO Long range radio
-
-
-### Airborne radio classes
-
-* `tf_mr6000l` CSAT Airborne radio
-* `tf_anarc164` AAF Airborne radio
-* `tf_anarc210` NATO Airboorne radio
+  <tr>
+    <td colspan="3""><sup>:radio:</sup>&nbsp;
+      <strong>Squadmate radios</strong>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <ul>
+        <li>
+          <code>tf_rf7800str</code>
+        </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>
+          <code>tf_anprc154</code>
+        </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>
+          <code>tf_pnr1000a</code>
+        </li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3""><sup>:radio:</sup>&nbsp;
+      <strong>Long range radios</strong>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <ul>
+        <li>
+          <code>tf_rt1523g</code>
+        </li>
+        <li>
+          <code>tf_rt1523g_big</code>
+        </li>
+        <li>
+          <code>tf_rt1523g_black</code>
+        </li>
+        <li>
+          <code>tf_rt1523g_fabric</code>
+        </li>
+        <li>
+          <code>tf_rt1523g_green</code>
+        </li>
+        <li>
+          <code>tf_rt1523g_rhs</code>
+        </li>
+        <li>
+          <code>tf_rt1523g_sage</code>
+        </li>
+      </ul>
+    </td>
+    <td valign="top">
+      <ul>
+        <li>
+          <code>tf_anprc155</code>
+        </li>
+        <li>
+          <code>tf_anprc155_coyote</code>
+        </li>
+      </ul>
+    </td>
+    <td valign="top">
+      <ul>
+        <li>
+          <code>tf_mr3000</code>
+        </li>
+        <li>
+          <code>tf_mr3000_multicam</code>
+        </li>
+        <li>
+          <code>tf_mr3000_rhs</code>
+        </li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3""><sup>:radio:</sup>&nbsp;
+      <strong>Airborne radios</strong>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <ul>
+        <li>
+          <code>tf_anarc210</code>
+        </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>
+          <code>tf_anarc164</code>
+        </li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>
+          <code>tf_mr6000l</code>
+        </li>
+      </ul>
+    </td>
+  </tr>
+</table>
