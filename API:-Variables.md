@@ -89,7 +89,9 @@ Independent's encryption code.
       <code>
 _independent
       </code>:white_small_square:<br />
-<sup>When allied to one of the sides, the friendly side's value is used instead.</sup>
+      <sup>
+When allied to one of the sides, the friendly side's value is applied.
+      </sup>
     </td>
   </tr>
 
@@ -560,9 +562,12 @@ If <code>tf_same_sw_frequencies_for_side</code> is enabled — used to configure
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-random value
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Random value.
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -577,9 +582,12 @@ If <code>tf_same_sw_frequencies_for_side</code> is enabled — used to configure
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-random value
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Random value.
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -594,9 +602,12 @@ If <code>tf_same_sw_frequencies_for_side</code> is enabled — used to configure
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-random value
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Random value.
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -611,9 +622,12 @@ If <code>tf_same_lr_frequencies_for_side</code> is enabled — used to configure
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-random value
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Random value.
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -628,9 +642,12 @@ If <code>tf_same_lr_frequencies_for_side</code> is enabled — used to configure
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-random value
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Random value.
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -645,9 +662,12 @@ If <code>tf_same_lr_frequencies_for_side</code> is enabled — used to configure
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-random value
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Random value.
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -662,9 +682,12 @@ Stores the settings of short range radios for a group. Read this value only afte
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-random value
-      </cem>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Random value.
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -679,9 +702,12 @@ Stores the settings of long range radios for a group. Read this value only after
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-random value
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Random value.
+      </sup>
+    </td>
   </tr>
 
   <tr>
@@ -764,9 +790,12 @@ Sets the type of a vehicle-mounted radio. Must be a radio from long range class.
       </ul>
     </td>
     <td align="right" valign="top">
-      <em>
-long range radio of a faction
-      </em>:white_small_square:</td>
+      <code>
+      </code>:white_small_square:<br />
+      <sup>
+Long range radio of a faction.
+      </sup>
+    </td>
   </tr>
 
   <tr>
