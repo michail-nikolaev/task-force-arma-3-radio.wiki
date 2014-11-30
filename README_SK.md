@@ -19,8 +19,8 @@ Task Force Arma 3 Radio
   1. Povoľte `Task Force Arma 3 Radio`.
   2. Doporučuje sa vypnúť `ACRE` a `radio ts ARMA3.ru` ak ich máte nainštalované, aby ste sa vyhli prípadným konfliktom s pluginmi.
   3. V každom prípade použite tlačidlo `Reload All` aby ste mohli reštartovať všetky pluginy.
-* Uistite sa, že máte nastavenú hlasitosť upozornení v TS3 klientovi : `Options > Payback > Sound Pack Volume` - nastavte si "plusovú" hodnotu.
-* Spustite hru s módmi `@CBA_A3` & `@task_force_radio`  (Community Base Addons: A3 Beta & Task Force Radio). Môžete to spraviť tak, že si pridáte mená modov do zástupcu na ploche za EXE súbor `…\arma3.exe -mod=@CBA_A3;@task_force_radio`, prípadne si povolíte/zapnete dané mody v nastaveniach hry (`Settings -> Expansions`).
+* Uistite sa, že máte nastavenú hlasitosť upozornení v TS3 klientovi : `Options > Payback > Sound Pack Volume` — nastavte si "plusovú" hodnotu.
+* Spustite hru s módmi `@CBA_A3` & `@task_force_radio`  (Community Base Addons: A3 Beta & Task Force Radio). Môžete to spraviť tak, že si pridáte mená modov do zástupcu na ploche za EXE súbor `…\arma3.exe -mod=@CBA_A3;@task_force_radio`, prípadne si povolíte/zapnete dané mody v nastaveniach hry (`Settings > Expansions`).
 * Pripojte sa na TS do rovnakého kanálu s ostanými hráčmi, prípadne budete autoamticky presunutí do kanálu `TaskForceRadio`, ak taký existuje na TS3 serveri, hneď po spustení hry a pripojení sa na server.
 
 > Ak nepoužívate rovnaký "nick" v hre a na TS, plugin vám počas hry zmení nick na rovnaký ako máte v hre.
@@ -34,12 +34,12 @@ Task Force Arma 3 Radio
 ###Používanie
 | Klávesy | Akcia |
 | :--- | :--- |
-| Push&#8288;-&#8288;to&#8288;-&#8288;talk&nbsp;klávesa&nbsp;v&nbsp;TS | Priame hovorenie. |
+| <pre>TESTING PRE TAG WITHOUT NBSP HTML CHARACTERS</pre> | Priame hovorenie. |
 | `Caps Lock` | Hovorenie do vysielačky. |
 | `CTRL` + `Caps Lock` | Hovorenie do vysielačky s dlhým dosahom. |
-| `CTRL` + `P` | Otvorí rozhranie osobnej vysielačky (vysielačka musí byť v inventári). V prípade, že máte niekoľko vysielačiek v inventári - môžete si vybrať to ktoré potrebujete. Je tiež možné nastaviť vysielačku ako aktívnu (tú, ktorú budete používať). |
+| `CTRL` + `P` | Otvorí rozhranie osobnej vysielačky (vysielačka musí byť v inventári). V prípade, že máte niekoľko vysielačiek v inventári — môžete si vybrať to ktoré potrebujete. Je tiež možné nastaviť vysielačku ako aktívnu (tú, ktorú budete používať). |
 | `NUM[1-8]` | Rýchle prepínanie kanálov na osobnej vysielačke. | 
-| `ALT` + `P` | Otvorí rozhranie vysielačky s dlhým dosahom (vysielačku s dlhým dosahom musíte mať na na chrbte namiesto batohu, alebo by ste mali byť vo vozidle v pozícii vodiča, strelca, pilota alebo pilota asistenta).  Ak je k dispozícii viacero vysielačiek - otvorí sa vám ponuka na výber jednej z nich, ktorú budete používať ako aktívnu. |
+| `ALT` + `P` | Otvorí rozhranie vysielačky s dlhým dosahom (vysielačku s dlhým dosahom musíte mať na na chrbte namiesto batohu, alebo by ste mali byť vo vozidle v pozícii vodiča, strelca, pilota alebo pilota asistenta).  Ak je k dispozícii viacero vysielačiek — otvorí sa vám ponuka na výber jednej z nich, ktorú budete používať ako aktívnu. |
 | `CTRL` + `NUM[1-9]` | Rýchle prepínanie kanálov na vysielačke dlhého dosahu. |
 | `CTRL` + `TAB` | Zmena hlasitosti priamej reči. Môžete hovoriť: šepkať, normálne alebo kričať. Nemá vplyv na hlasitosť signálu v rádiovom prenose. |
 | `SHIFT` + `P` | Ak chcete otvoriť rozhranie vysielačky použiteľnej pod vodou (mali by ste mať na sebe dýchací prístroj). | 
@@ -51,18 +51,18 @@ Task Force Arma 3 Radio
 ###Vysielačky
 | Vysielačka&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Strana | Rozsah/Dosah | Návod na používanie |
 | :--- | :--- | :--- | :--- |
-| :radio: [AN/PRC-152](http://en.wikipedia.org/wiki/AN/PRC-152)<br />(osobná) | <span style="color:blue">BLUFOR</span> | 30-512Mhz /&nbsp;5&nbsp;km | Ak chcete zmeniť frekvenciu, stlačte `CLR`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel so šipkami (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou `PRE+` a `PRE-` tlačítok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
-| :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)<br />(osobná) | <span style="color:blue">BLUFOR</span> | 30-512Mhz /&nbsp;2&nbsp;km | [inštrukcie] |
-| :radio: [RT-1523G (ASIP)](http://en.wikipedia.org/wiki/SINCGARS#Models)<br />(s dlhým dosahom) | <span style="color:blue">BLUFOR</span> | 30-87Mhz /&nbsp;20&nbsp;km (30&nbsp;pre&nbsp;[autorádiá](http://en.wikipedia.org/wiki/Mobile_radio)) | 20 km	Ak chcete zmeniť frekvenciu, stlačte `MENU CLR`, zadajte hodnotu (na klávesnici) a potvrďte `FREQ`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel jednotlivých kanálov na vysielačke (celkovo 9 kanálov). Hlasitosť vysielačky môžete meniť pomocou `TIME` a `BATT CALL` tlačítok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `STO`.|
-| :radio: [AN/ARC-210](http://www.rockwellcollins.com/~/media/Files/Unsecure/Products/Product%20Brochures/Communcation%20and%20Networks/Communication%20Radios/ARC-210%20Integrated%20Comm%20Systems%20white%20paper.aspx)<br />(palubné rádio) | <span style="color:blue">BLUFOR</span> | 30-87Mhz /&nbsp;40&nbsp;km | [inštrukcie] |
-| :radio: [AN/PRC148-JEM](https://www.thalescomminc.com/ground/anprc148-jem.asp)<br />(osobná) | <span style="color:green">Nezávislé</span> | 30-512Mhz /&nbsp;5&nbsp;km | Ak chcete zmeniť frekvenciu, stlačte `ESC`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel so šipkami (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou `MOD` a `GR` tlačítok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `ALT`.|
-| :radio: [AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html)<br />(osobná) | <span style="color:green">Nezávislé</span> | 30-512Mhz /&nbsp;2&nbsp;km | [inštrukcie] |
-| :radio: [AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html)<br />(s dlhým dosahom)| <span style="color:green">Nezávislé</span>  | 30-87Mhz /&nbsp;20&nbsp;km (30&nbsp;pre&nbsp;autorádiá) | Ak chcete zmeniť frekvenciu, stlačte `ESC`, zadajte hodnotu (na klávesnici) a potvrďte `MENU`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel so šípkami (hore & dole). Hlasitosť vysielačky môžete meniť pomocou tlačidla reproduktora. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `PRE`.|
-| :radio: [AN/ARC-164](https://en.wikipedia.org/wiki/AN/ARC-164)<br />(palubné rádio) |  <span style="color:green">Nezávislé</span> | 30-87Mhz /&nbsp;40&nbsp;km | [inštrukcie] |
-| :radio: [FADAK](http://www.military.com/video/forces/military-foreign-forces/iran-unveils-3-new-military-products/2363087176001/)<br />(osobná) | <span style="color:red">OPFOR</span> | 30-512Mhz /&nbsp;5&nbsp;km | Ak chcete zmeniť frekvenciu, stlačte `CLR`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel `SET` a `PWR` (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou `DATA` a `SEND` tlačidiel. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
-| :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%2520PNR1000A_2012.pdf)<br />(osobná) | <span style="color:red">OPFOR</span> | 30-512Mhz /&nbsp;2&nbsp;km | [inštrukcie] |
-| :radio: [MR3000](http://www.railce.com/cw/casc/rohde/m3tr.htm)<br />(s dlhým dosahom) | <span style="color:red">OPFOR</span> | 30-87Mhz /&nbsp;20&nbsp;km (30&nbsp;pre&nbsp;autorádiá) | Ak chcete zmeniť frekvenciu, stlačte `CLR ESC`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel jednotlivých kanálov alebo horizontálnych šípok (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou vertikálne umiestnených šipok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
-| :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html)<br />(palubné rádio) | <span style="color:red">OPFOR</span> | 30-87Mhz /&nbsp;40&nbsp;km | [inštrukcie] |
+| :radio: [AN/PRC-152](http://en.wikipedia.org/wiki/AN/PRC-152)<br /><sup>(osobná)</sup> | <span style="color:blue">BLUFOR</span> | 30-512Mhz /&nbsp;5&nbsp;km | Ak chcete zmeniť frekvenciu, stlačte `CLR`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel so šipkami (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou `PRE+` a `PRE-` tlačítok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
+| :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)<br /><sup>(osobná)</sup> | <span style="color:blue">BLUFOR</span> | 30-512Mhz /&nbsp;2&nbsp;km | [inštrukcie] |
+| :radio: [RT-1523G (ASIP)](http://en.wikipedia.org/wiki/SINCGARS#Models)<br /><sup>(s dlhým dosahom)</sup> | <span style="color:blue">BLUFOR</span> | 30-87Mhz /&nbsp;20&nbsp;km (30&nbsp;pre&nbsp;[autorádiá](http://en.wikipedia.org/wiki/Mobile_radio)) | 20 km	Ak chcete zmeniť frekvenciu, stlačte `MENU CLR`, zadajte hodnotu (na klávesnici) a potvrďte `FREQ`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel jednotlivých kanálov na vysielačke (celkovo 9 kanálov). Hlasitosť vysielačky môžete meniť pomocou `TIME` a `BATT CALL` tlačítok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `STO`.|
+| :radio: [AN/ARC-210](http://www.rockwellcollins.com/~/media/Files/Unsecure/Products/Product%20Brochures/Communcation%20and%20Networks/Communication%20Radios/ARC-210%20Integrated%20Comm%20Systems%20white%20paper.aspx)<br /><sup>(palubné rádio)</sup> | <span style="color:blue">BLUFOR</span> | 30-87Mhz /&nbsp;40&nbsp;km | [inštrukcie] |
+| :radio: [AN/PRC148-JEM](https://www.thalescomminc.com/ground/anprc148-jem.asp)<br /><sup>(osobná)</sup> | <span style="color:green">Nezávislé</span> | 30-512Mhz /&nbsp;5&nbsp;km | Ak chcete zmeniť frekvenciu, stlačte `ESC`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel so šipkami (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou `MOD` a `GR` tlačítok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `ALT`.|
+| :radio: [AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html)<br /><sup>(osobná)</sup> | <span style="color:green">Nezávislé</span> | 30-512Mhz /&nbsp;2&nbsp;km | [inštrukcie] |
+| :radio: [AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html)<br /><sup>(s dlhým dosahom)</sup> | <span style="color:green">Nezávislé</span>  | 30-87Mhz /&nbsp;20&nbsp;km (30&nbsp;pre&nbsp;autorádiá) | Ak chcete zmeniť frekvenciu, stlačte `ESC`, zadajte hodnotu (na klávesnici) a potvrďte `MENU`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel so šípkami (hore & dole). Hlasitosť vysielačky môžete meniť pomocou tlačidla reproduktora. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `PRE`.|
+| :radio: [AN/ARC-164](https://en.wikipedia.org/wiki/AN/ARC-164)<br /><sup>(palubné rádio)</sup> |  <span style="color:green">Nezávislé</span> | 30-87Mhz /&nbsp;40&nbsp;km | [inštrukcie] |
+| :radio: [FADAK](http://www.military.com/video/forces/military-foreign-forces/iran-unveils-3-new-military-products/2363087176001/)<br /><sup>(osobná)</sup> | <span style="color:red">OPFOR</span> | 30-512Mhz /&nbsp;5&nbsp;km | Ak chcete zmeniť frekvenciu, stlačte `CLR`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel `SET` a `PWR` (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou `DATA` a `SEND` tlačidiel. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
+| :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%2520PNR1000A_2012.pdf)<br /><sup>(osobná)</sup> | <span style="color:red">OPFOR</span> | 30-512Mhz /&nbsp;2&nbsp;km | [inštrukcie] |
+| :radio: [MR3000](http://www.railce.com/cw/casc/rohde/m3tr.htm)<br /><sup>(s dlhým dosahom)</sup> | <span style="color:red">OPFOR</span> | 30-87Mhz /&nbsp;20&nbsp;km (30&nbsp;pre&nbsp;autorádiá) | Ak chcete zmeniť frekvenciu, stlačte `CLR ESC`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel jednotlivých kanálov alebo horizontálnych šípok (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou vertikálne umiestnených šipok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
+| :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html)<br /><sup>(palubné rádio)</sup> | <span style="color:red">OPFOR</span> | 30-87Mhz /&nbsp;40&nbsp;km | [inštrukcie] |
 | <span style="white-space: nowrap"> :radio: Podvodné vysielač</span> | Všetky | 32-41kHz<br />/&nbsp;70-300&nbsp;m (závislá od veľkosti vĺn) | Ak chcete zmeniť frekvenciu, stlačte `MODE`, zadajte hodnotu (na klávesnici) a potvrďte `ADV`. Hlasitosť vysielačky môžete meniť pomocou tlačidiel umiestných na pravej strane vysielačky. |
 
 > Vysielačky krátkeho a dlhého dosahu jednotlivej frakcie podporujú rovnaký protokol, takže dokážu spolu komunikovať. Ak je prenos vysielaný z vysielačky s krátkym dosahom, zvuk je prenášaný na vysokej frekvencii. V prípade prenosu z vysielačky s dlhým prenosom, bude zvuk nízkofrekvenčný.
@@ -75,7 +75,7 @@ Task Force Arma 3 Radio
 ####Vozidlá
 * Vysielačka s dlhým dosahom je k dispozícii pre vodiča, veliteľa, strelca, pilota a kopilota. Nie však všetky vozidlá podporujú zabudované vysielačky.
 
-* Každý slot vo vozidle má vlastnú vysielačku, ktorá musí byť nakonfigurovaná samostatne. Ak plánujete meniť pozície vo vozidle - treba nakonfigurovať všetky vysielačky vo všetkých pozíciách dopredu (napr. na pozícii vodiča alebo strelca).
+* Každý slot vo vozidle má vlastnú vysielačku, ktorá musí byť nakonfigurovaná samostatne. Ak plánujete meniť pozície vo vozidle — treba nakonfigurovať všetky vysielačky vo všetkých pozíciách dopredu (napr. na pozícii vodiča alebo strelca).
 
 * Vozidlá sa delia na skupiny otovrené a uzavreté (izolované). Ak ste v izolovanom vozidle, nebudete počuť žiadne hlasy z vonku (a naopak). Avšak ak vystúpite z vozidla, budete počuť hlasy vonku a takisto aj z vozidla.
 
@@ -85,31 +85,31 @@ Task Force Arma 3 Radio
 > Je doporučené nastavovať si vysielačky pri bedni kde sa nachádzajú (aby sa nestalo, že vám kvoli chybe hry zmizne z inventára).
 
 * Nastavenie vysielačiek vo vozidlách sa takisto ukladá a zostáva zachované.
-* V predvolenom nastavení vysielačiek každú frakcia používa svoje vlastné šifrovacie kódy, takže nebudete počuť nepriateľské vysielanie, takisto ani nezistíte nastavenie frekvencie nepriateľa. Ak chcete odpočúvať vysielanie nepriateľa (a vysielať na ich frekvencii) - je nutné akýmkoľvek spôsobom zmocniť sa vysielačky nepriateľa. 
+* V predvolenom nastavení vysielačiek každú frakcia používa svoje vlastné šifrovacie kódy, takže nebudete počuť nepriateľské vysielanie, takisto ani nezistíte nastavenie frekvencie nepriateľa. Ak chcete odpočúvať vysielanie nepriateľa (a vysielať na ich frekvencii) — e nutné akýmkoľvek spôsobom zmocniť sa vysielačky nepriateľa. 
 
 > Ak chcete odpočúvať vysielanie nepriateľa na zobratej vysielačke dlhého dosahu (batoh),  je doporučené byť vo vlastnom vozidle. V takomto prípade môžete odpočúvať nepriateľské vysielanie pomocou zabratej vysielačky (batoh) a zároveň používať svoju vlastnú vysielačku vo vozidle a komunikovať so svojimi spoluháčmi.
 
 ####Potápači
-* Pod vodou nemôžete rozprávať (okre iného máte na sebe aj potápačský oblek). Avšak, v tesnej blízkosti váš spoločník môže počuť nejakú nezreteľnú reč (výnimka je - ak ste pod vodou v izolovanom vozidle - ponorke).
+* Pod vodou nemôžete rozprávať (okre iného máte na sebe aj potápačský oblek). Avšak, v tesnej blízkosti váš spoločník môže počuť nejakú nezreteľnú reč (výnimka je — ak ste pod vodou v izolovanom vozidle — ponorke).
 * Ak ste pod vodou, môžete slabo počuť tlmené hlasy zo súše.
 * Použite vysielačky určené na použitie pod vodou pre komunikáciu medzi potápačmi.
-* Pod vodou nie je možné používať štandardnú rádiovú komunikáciu (ani počúvať ani hovoriť). Ak chcete odvysielať nejakú správu na povrch - musíte tak spraviť nad hladinou. Výnimka je ponorka v hĺbke periskopu (potápači môžu použiť vysielačku s dlhým dosahom tam).
+* Pod vodou nie je možné používať štandardnú rádiovú komunikáciu (ani počúvať ani hovoriť). Ak chcete odvysielať nejakú správu na povrch — musíte tak spraviť nad hladinou. Výnimka je ponorka v hĺbke periskopu (potápači môžu použiť vysielačku s dlhým dosahom tam).
 
 ###Prevádzkové režimy
-Plugin podporuje dva prevádzkové režimy - **reálny** a **jednoduchý režim**.
+Plugin podporuje dva prevádzkové režimy — **reálny** a **jednoduchý režim**.
 
-* **Jednoduchý režim** — je predvolený režim. Je určený predovšetkým pre kooperatívne hry. Jeho zvláštnosťou je, že použitím pluginu v tomto režime hráči počujú tých ktorí sú mŕtvi, používateľov ktorí nehrajú, tých ktorí hrajú na inom serveri a takisto tých ktorí hrajú bez pluginu prípadne nechcú použivať vysielačky (používanie je rovnaké ako TeamSpeak). To robí hry proti ľuďom menej pohodlné, ale umožňuje vašim priateľom ľahko zistiť, kde hráte, aká je vaša frekvencia, atď. Samozrejme, že tí, ktorí hrajú na rovnakom serveri s aktivovanými addonmi a pluginom sa počujú navzájom v súlade s "rádioprotokolom"  - s prihliadnutím na frekvenciu a vzdialenosti.
+* **Jednoduchý režim** — je predvolený režim. Je určený predovšetkým pre kooperatívne hry. Jeho zvláštnosťou je, že použitím pluginu v tomto režime hráči počujú tých ktorí sú mŕtvi, používateľov ktorí nehrajú, tých ktorí hrajú na inom serveri a takisto tých ktorí hrajú bez pluginu prípadne nechcú použivať vysielačky (používanie je rovnaké ako TeamSpeak). To robí hry proti ľuďom menej pohodlné, ale umožňuje vašim priateľom ľahko zistiť, kde hráte, aká je vaša frekvencia, atď. Samozrejme, že tí, ktorí hrajú na rovnakom serveri s aktivovanými addonmi a pluginom sa počujú navzájom v súlade s "rádioprotokolom" — s prihliadnutím na frekvenciu a vzdialenosti.
 
-* **Reálny režim** — určené pre hry, kde hráči vystupujú proti ostatným hráčom. Ak ho chcete aktivovať, musíte vytvoriť TeamSpeak kanál s názvom `TaskForceRadio` (heslo do kanálu – `123`). Hráči si musia zapnúť a povoliť plugin v TS3 klientovi tak ako bolo spomenuté vyššie v tomto návode. Na začiatku eventu alebo akcie na serveri sa dohodnú čo budú hrať a podobne a hneď po pripojení na herný server a zapojenia sa do hry budú pluginom automaticky prehodení do `TaskForceRadio` kanálu na TS. V prípade použitia tohoto režimu, bude počuť iba "živých" hráčov s povoleným pluginom a hrajúcich na rovnakom serveri. Mŕtvi hráči, naopak, môžu vzájomne komunikovať. V prípade respawnu mŕtveho hráča - bude tento počuť len živých hráčov znova. Po skončení hry budú automaticky hráči prehodení pluginom do kanálu na TeamSpeaku tak ako boli pred začatím misie.
+* **Reálny režim** — určené pre hry, kde hráči vystupujú proti ostatným hráčom. Ak ho chcete aktivovať, musíte vytvoriť TeamSpeak kanál s názvom `TaskForceRadio` (heslo do kanálu – `123`). Hráči si musia zapnúť a povoliť plugin v TS3 klientovi tak ako bolo spomenuté vyššie v tomto návode. Na začiatku eventu alebo akcie na serveri sa dohodnú čo budú hrať a podobne a hneď po pripojení na herný server a zapojenia sa do hry budú pluginom automaticky prehodení do `TaskForceRadio` kanálu na TS. V prípade použitia tohoto režimu, bude počuť iba "živých" hráčov s povoleným pluginom a hrajúcich na rovnakom serveri. Mŕtvi hráči, naopak, môžu vzájomne komunikovať. V prípade respawnu mŕtveho hráča — bude tento počuť len živých hráčov znova. Po skončení hry budú automaticky hráči prehodení pluginom do kanálu na TeamSpeaku tak ako boli pred začatím misie.
 
 ###Riešenie problémov
-* `Pipe error 230` - s najväčšou pravdepodobnosťou ste zabudli povoliť plugin v TeamSpeaku.
-* V TS je plugin červený a nie je aktivovaný - je potrebné aktualizovať TeamSpeak klienta.
+* `Pipe error 230` — s najväčšou pravdepodobnosťou ste zabudli povoliť plugin v TeamSpeaku.
+* V TS je plugin červený a nie je aktivovaný — je potrebné aktualizovať TeamSpeak klienta.
 * Skúste znovu načítať (reload) plugin.
-* `Caps Lock` nefunguje v hre - možno preto, že máte "hernú" klávesnicu, kde `Caps Lock` kód je iný. Skúste zmeniť kód alebo klávesu za inú (úpravovu `userconfig`).
+* `Caps Lock` nefunguje v hre — možno preto, že máte "hernú" klávesnicu, kde `Caps Lock` kód je iný. Skúste zmeniť kód alebo klávesu za inú (úpravovu `userconfig`).
 * Ak kvôli nejakej chybe alebo niečomu inému nepočujete ostatných hráčov, aj mimo hru, otvorte si nastavenia TS3 klienta a nastavte si S`etup 3D Sound` a kliknite na `Center All`.
-* Pre elimináciu možných chýb s pluginom, vývojári môžu potrebovať súbor logov z TeamSpeak klienta. Na to aby ste skopírovali súbor s logmi vyberte si v TS3 klientovi `Tools -> Client Log`, zaškrtnite všetky políčka vyššie a vyberte všetko pomocou `CTRL A` a skopírujte to do schránky.
-* Ak TeamSpeak prestane pracovať (Bože chráň!) pri používaní pluginu - zobrazí sa vo Windowse okno s popisom chyby a cestou ku dump súboru TS3 klienta. Boli by sme veľmi vďační za zaslanie tohoto súboru aby sme mohli pracovať na odstránení prípadných problémov.
+* Pre elimináciu možných chýb s pluginom, vývojári môžu potrebovať súbor logov z TeamSpeak klienta. Na to aby ste skopírovali súbor s logmi vyberte si v TS3 klientovi `Tools > Client Log`, zaškrtnite všetky políčka vyššie a vyberte všetko pomocou `CTRL A` a skopírujte to do schránky.
+* Ak TeamSpeak prestane pracovať (Bože chráň!) pri používaní pluginu — zobrazí sa vo Windowse okno s popisom chyby a cestou ku dump súboru TS3 klienta. Boli by sme veľmi vďační za zaslanie tohoto súboru aby sme mohli pracovať na odstránení prípadných problémov.
 
 ###Pre tvorcov misií
 * Triedy vysielačiek s dlhým dosahom: `tf_rt1523g`,`tf_mr3000`,`tf_anprc155`. Je možné pridať hráčom v editore týmto spôsobom: `this addBackpack "tf_rt1523g";`
@@ -122,15 +122,15 @@ Plugin podporuje dva prevádzkové režimy - **reálny** a **jednoduchý režim*
 * Použitím `call generateSwSetting` a `call generateLrSettings` môžete taktiež vygenerovať náhodné nastavenia pre osobné vysielačky aj vysielačky s dlhým dosahom. Výsledkom je pole: `[active_channel, volume, frequencies..of..channels, reserved, stereo_setting]`. Takéto polia sa používajú vo funkciách nižšie.
 * Nastavte hodnoty `tf_freq_west`, `ft_freq_east` a `tf_freq_guer` spoločne s `tf_same_sw_frequencies_for_side = true` aby ste prednastavili osobné vysielačky pre frakciu. Podobne tiež  `tf_freq_west_lr`, `ft_freq_east_lr` a `ft_freq_east_lr` spolu s `tf_same_lr_frequencies_for_side = true`.
 * Nastavte hodnoty `(group _player) setVariable["tf_lr_frequency", _value, true]` spolu s `tf_same_lr_frequencies_for_side = false` aby ste prednastavili vysielačky s dlhým dosahom pre nejakú skopinu. Podobne aj `tf_sw_frequency` spoločne s `tf_same_sw_frequencies_for_side = false`.
-* `call tf_getTeamSpeakServerName` - nám dá meno TeamSpeak servera, `call tf_getTeamSpeakChannelName` - nám dá meno TeamSpeak kanála, `call tf_isTeamSpeakPluginEnabled` - je TeamSpeak plugin aktívny.
-* `tf_radio_channel_name` a `tf_radio_channel_password` - zmena hesla a názvu kanálu pre použite pluginu v reálnom móde.
+* `call tf_getTeamSpeakServerName` — nám dá meno TeamSpeak servera, `call tf_getTeamSpeakChannelName` — nám dá meno TeamSpeak kanála, `call tf_isTeamSpeakPluginEnabled` — je TeamSpeak plugin aktívny.
+* `tf_radio_channel_name` a `tf_radio_channel_password` — zmena hesla a názvu kanálu pre použite pluginu v reálnom móde.
 * Ak chcete vynútiť stranu pre vozidlo: `_vehicle setVariable ["tf_side", _value, true]`. Možné hodnoty: `"west"`, `"east"`, `"guer".
 
 ###Pre administrátorov TS
 Ak chcete bezpečne používať plugin na TS3 serveri nastavte flood protection: `Klik pravým tlačítkom myši na server> Edit Virtual Server> More> Anti Flood`, nastavte hodnoty 30, 300, 3000 (od hora dole).
 
 ###Pre vývojárov
-Ak sa tato implementácia niekdy stane populárnou bolo by dobré, keby sa dokázalo zamedziť nekompatibilite. Z tohto dôvodu ak by niekto chcel prispieť do tohto projektu, kľudne ma kontaktujte - je veľmi pravdepodobné, že vaša implementácia bude začlenená spolu s ostatnými vylepšeniami. Tešíme na [prípadnú spoluprácu](https://github.com/michail-nikolaev/task-force-arma-3-radio/pulls?q=is%3Apr+is%3Aclosed). :smile:
+Ak sa tato implementácia niekdy stane populárnou bolo by dobré, keby sa dokázalo zamedziť nekompatibilite. Z tohto dôvodu ak by niekto chcel prispieť do tohto projektu, kľudne ma kontaktujte — je veľmi pravdepodobné, že vaša implementácia bude začlenená spolu s ostatnými vylepšeniami. Tešíme na [prípadnú spoluprácu](https://github.com/michail-nikolaev/task-force-arma-3-radio/pulls?q=is%3Apr+is%3Aclosed). :smile:
 
 ###Veľká vďaka patrí
 * [Task Force Arrowhead](http://forum.task-force.ru/) squad za testovanie, podporu, trpezlivosť a všetku pomoc.
