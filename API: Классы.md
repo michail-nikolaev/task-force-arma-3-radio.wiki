@@ -6,7 +6,7 @@
     <th scope="col" width="33%"><abbr title="Красные (Иран)">CSAT</abbr></th>
   </tr>
   <tr>
-    <th scope="colgroup" colspan="3"">Командира</th>
+    <th scope="colgroup" colspan="3">Командира</th>
   </tr>
   <tr>
     <td>
@@ -33,7 +33,7 @@
   </tr>
 
   <tr>
-    <th scope="colgroup" colspan="3"">Бойца</th>
+    <th scope="colgroup" colspan="3">Бойца</th>
   </tr>
   <tr>
     <td>
@@ -59,7 +59,7 @@
     </td>
   </tr>
   <tr>
-    <th scope="colgroup" colspan="3"">Дальней звязи</th>
+    <th scope="colgroup" colspan="3">Дальней звязи</th>
   </tr>
   <tr>
     <td valign="top">
@@ -112,7 +112,7 @@
     </td>
   </tr>
   <tr>
-    <th scope="colgroup" colspan="3"">Авиационные</strong></th>
+    <th scope="colgroup" colspan="3">Авиационные</strong></th>
   </tr>
   <tr>
     <td>
