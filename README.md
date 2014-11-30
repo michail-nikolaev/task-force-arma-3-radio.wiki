@@ -55,37 +55,37 @@ Task Force Arma 3 Radio
 | `ESC` | Выход из интерфейса рации. |
 
 ###Рации
-| Рация | Сторона | Диапазон/Дальность | 
+| Рация | Сторона | Диапазон /Дальность | 
 | :--- | :--- | :--- |
-| :radio: [AN/PRC-152](http://ru.wikipedia.org/wiki/AN/PRC-152)<br /><sup>(рация командира)</sup>  | <span style="color:blue">Синие</span> | 30-512Mhz<br />/5 км |
-| :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)<br /><sup>(рация бойца)</sup> | <span style="color:blue">Синие</span> | 30-512Mhz<br />/2 км |
-| :radio: [RT-1523G (ASIP)](http://en.wikipedia.org/wiki/SINCGARS#Models)<br /><sup>(рация дальней связи)</sup> | <span style="color:blue">Синие</span> | 30-87Mhz<br />/20 км<br /><sup>(30 км для встроенной)</sup> |
+| :radio: [AN/PRC-152](http://ru.wikipedia.org/wiki/AN/PRC-152)<br /><sup>(командира)</sup>  | <span style="color:blue">Синие</span> | 30-512Mhz<br />/5 км |
+| :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)<br /><sup>(бойца)</sup> | <span style="color:blue">Синие</span> | 30-512Mhz<br />/2 км |
+| :radio: [RT-1523G (ASIP)](http://en.wikipedia.org/wiki/SINCGARS#Models)<br /><sup>(дальней связи)</sup> | <span style="color:blue">Синие</span> | 30-87Mhz<br />/20 км<br /><sup>(30 км для встроенной)</sup> |
 | :radio: [AN/ARC-210](http://www.rockwellcollins.com/~/media/Files/Unsecure/Products/Product%20Brochures/Communcation%20and%20Networks/Communication%20Radios/ARC-210%20Integrated%20Comm%20Systems%20white%20paper.aspx)<br /><sup>(авиационная)</sup> | <span style="color:blue">Синие</span> | 30-87Mhz<br />/40 км |
-| :radio: [AN/PRC148-JEM](https://www.thalescomminc.com/ground/anprc148-jem.asp)<br /><sup>(рация командира)</sup> | <span style="color:green">Независимые</span> | 30-512Mhz<br />/5 км | 
-| :radio: [AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html)<br /><sup>(рация бойца)</sup> | <span style="color:green">Независимые</span> | 30-512Mhz<br />/2 км | 
-| :radio: [AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html)<br /><sup>(рация дальней связи)</sup> | <span style="color:green">Независимые</span> | 30-87Mhz<br />/20 км<br /><sup>(30 км для встроенной)</sup> | 
+| :radio: [AN/PRC148-JEM](https://www.thalescomminc.com/ground/anprc148-jem.asp)<br /><sup>(командира)</sup> | <span style="color:green">Независимые</span> | 30-512Mhz<br />/5 км | 
+| :radio: [AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html)<br /><sup>(бойца)</sup> | <span style="color:green">Независимые</span> | 30-512Mhz<br />/2 км | 
+| :radio: [AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html)<br /><sup>(дальней связи)</sup> | <span style="color:green">Независимые</span> | 30-87Mhz<br />/20 км<br /><sup>(30 км для встроенной)</sup> | 
 | :radio: [AN/ARC-164](https://ru.wikipedia.org/wiki/AN/ARC-164)<br /><sup>(авиационная)</sup> | <span style="color:green">Независимые</span> | 30-87Mhz<br />/40 км |
-| :radio: [FADAK](http://www.iran.ru/news/politics/87228/Iran_prodemonstriroval_tri_novyh_obrazca_voennogo_naznacheniya)<br /><sup>(рация командира)</sup> | <span style="color:red">Красные</span> | 30-512Mhz<br />/5 км | 
-| :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%2520PNR1000A_2012.pdf)<br /><sup>(рация бойца)</sup> | <span style="color:red">Красные</span> | 30-512Mhz<br />/2 км | 
-| :radio: [MR3000](http://www.railce.com/cw/casc/rohde/m3tr.htm)<br /><sup>(рация дальней связи)</sup> | <span style="color:red">Красные</span> | 30-87Mhz<br />/20 км<br /><sup>(30 км для встроенной)</sup> | 
+| :radio: [FADAK](http://www.iran.ru/news/politics/87228/Iran_prodemonstriroval_tri_novyh_obrazca_voennogo_naznacheniya)<br /><sup>(командира)</sup> | <span style="color:red">Красные</span> | 30-512Mhz<br />/5 км | 
+| :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%2520PNR1000A_2012.pdf)<br /><sup>(бойца)</sup> | <span style="color:red">Красные</span> | 30-512Mhz<br />/2 км | 
+| :radio: [MR3000](http://www.railce.com/cw/casc/rohde/m3tr.htm)<br /><sup>(дальней связи)</sup> | <span style="color:red">Красные</span> | 30-87Mhz<br />/20 км<br /><sup>(30 км для встроенной)</sup> | 
 | :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html)<br /><sup>(авиационная)</sup> | <span style="color:red">Красные</span> | 30-87Mhz<br />/40 км | 
-| :radio: Подводный приемопередатчик | Все | 32-41kHz<br />/70-300 м<br /><sup>(в&nbsp;зависимости&nbsp;от&nbsp;уровня&nbsp;волн)</sup> |
+| :radio: Приемопередатчик<br /><sup>(подводный)</sup> | Все | 32-41kHz<br />/70-300 м<br /><sup>(в&nbsp;зависимости&nbsp;от&nbsp;уровня&nbsp;волн)</sup> |
 
 > Ручная и дальняя рации одной фракции поддерживают единый протокол, поэтому могут связываться друг с другом. В случае если передача осуществляется с ручной – звук будет высокочастотным. В случае передачи с дальней – низкочастотным. 
 
-> Распространению радио сигнала мешает ландшафт. Худший случай – вы прямо за крутым холмом. Если вы начнете двигаться от края холма в направлении от передающего – сигнал будет улучшаться. Лучший случай – прямая видимость.
+> Распространению радио сигнала мешает ландшафт. В худшем случае – вы прямо за крутым холмом. Если вы начнете двигаться от края холма в направлении противоположном вещающему игроку – сигнал будет улучшаться. В лучшем случае – прямая видимость.
 
 > Рация командира и рация дальней связи позволяют одновременно принимать и передавать два канала. Нажатие на рации «Настроить дополнительный канал» сделает текущий канал дополнительным. Переключившись на другой канал вы будет слышать два канала – активный и дополнительный.
 
 ####Распределение
-* По умолчанию рация дальней связи выдается лидерам отрядов. Если у игрока надет рюкзак - он его автоматически положит на землю.
+* По умолчанию рация дальней связи выдается лидерам отрядов. Если у игрока надет рюкзак - он его автоматически сбросит на землю.
 
-* Рация ближней связи выдается игрокам, у которых есть `ItemRadio` в инвентаре. Выдача рации может потребовать нескольких секунд ожидания (следите за сообщениями в центре экрана).
+* Рация ближней связи выдается игрокам, у которых есть `ItemRadio` в инвентаре. Выдача рации может потребовать нескольких секунд ожидания – следите за сообщениями в центре экрана.
 
 ####В технике
 * Рация дальней связи доступна в технике водителю, командиру, стрелку и помощнику пилота. Не вся техника имеет встроенные рации.
 
-* У каждого слота техники своя рация, которая должна быть настроена отдельно. Если вы планируете пересаживаться с места на места в технике - предварительно настройте рацию на всех слотах (например на слоте водителя и на слоте стрелка).
+* У каждого слота техники своя рация, которая должна быть настроена отдельно. Если вы планируете пересаживаться с места на места в технике - предварительно настройте рацию на всех слотах – например на слоте водителя и на слоте стрелка.
 
 * Техника делиться  на открытую и закрытую (изолированную). Если вы находитесь в изолированной технике, то почти не будете слышать голоса снаружи (и наоборот). Однако если вы выглянете из техники, то будете слышать как голоса внутри, так и снаружи.
 
