@@ -1,18 +1,21 @@
 <table>
-
   <tr>
-    <th align="center" width="20%">Класс рации</th>
     <th align="center" width="25%"><abbr title="Синие">NATO</abbr></th>
-    <th align="center" width="30%"><abbr title="Независимые (Греция)">AAF</abbr></th>
+    <th align="center" width="25%"><abbr title="Независимые (Греция)">AAF</abbr></th>
     <th align="center" width="25%"><abbr title="Красные (Иран)">CSAT</abbr></th>
   </tr>
- 
   <tr>
-    <td valign="top">:radio:
-      <sub><ins>
-Рация командира
-      </ins></sub>
+    <td colspan="3"">:radio:
+      <sub>
+        <ins>
+          <strong>
+Рации командира
+          </strong>
+        </ins>
+      </sub>
     </td>
+  </tr>
+  <tr>
     <td>
       <ul>
         <li>
@@ -43,11 +46,17 @@ tf_fadak
   </tr>
 
   <tr>
-    <td valign="top">:radio:
-      <sub><ins>
-Рация бойца
-      </ins></sub>
+    <td colspan="3"">:radio:
+      <sub>
+        <ins>
+          <strong>
+Рации бойца
+          </strong>
+        </ins>
+      </sub>
     </td>
+  </tr>
+  <tr>
     <td>
       <ul>
         <li>
@@ -57,7 +66,6 @@ tf_rf7800str
         </li>
       </ul>
     </td>
-
     <td>
       <ul>
         <li>
@@ -77,14 +85,18 @@ tf_pnr1000a
       </ul>
     </td>
   </tr>
- 
   <tr>
-    <td valign="top">:radio:
-      <sub><ins>
-Рация дальней связи
-      </ins></sub>
+    <td colspan="3"">:radio:
+      <sub>
+        <ins>
+          <strong>
+Рации дальней звязи
+          </strong>
+        </ins>
+      </sub>
     </td>
-
+  </tr>
+  <tr>
     <td valign="top">
       <ul>
         <li>
@@ -124,7 +136,6 @@ tf_rt1523g_sage
         </li>
       </ul>
     </td>
-
     <td valign="top">
       <ul>
         <li>
@@ -139,7 +150,6 @@ tf_anprc155_coyote
         </li>
       </ul>
     </td>
-
     <td valign="top">
       <ul>
         <li>
@@ -160,14 +170,18 @@ tf_mr3000_rhs
       </ul>
     </td>
   </tr>
-
   <tr>
-    <td valign="top">:radio:
-      <sub><ins>
-Авиационная рация
-      </ins></sub>
+    <td colspan="3"">:radio:
+      <sub>
+        <ins>
+          <strong>
+Авиационные рации
+          </strong>
+        </ins>
+      </sub>
     </td>
-
+  </tr>
+  <tr>
     <td>
       <ul>
         <li>
@@ -177,7 +191,6 @@ tf_anarc210
         </li>
       </ul>
     </td>
-
     <td>
       <ul>
         <li>
@@ -187,7 +200,6 @@ tf_anarc164
         </li>
       </ul>
     </td>
-
     <td>
       <ul>
         <li>
@@ -198,7 +210,6 @@ tf_mr6000l
       </ul>
     </td>
   </tr>
-
 </table>
 
 
