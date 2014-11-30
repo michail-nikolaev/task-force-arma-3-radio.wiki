@@ -8,9 +8,7 @@
     <td colspan="3"">:radio:
       <sub>
         <ins>
-          <strong>
-Рации командира
-          </strong>
+          <strong>Рации командира</strong>
         </ins>
       </sub>
     </td>
@@ -19,27 +17,21 @@
     <td>
       <ul>
         <li>
-          <code>
-tf_anprc152
-          </code>
+          <code>tf_anprc152</code>
         </li>
       </ul>
     </td>
     <td>
       <ul>
         <li>
-          <code>
-tf_anprc148jem
-          </code>
+          <code>tf_anprc148jem</code>
         </li>
       </ul>
     </td>
     <td>
       <ul>
         <li>
-          <code>
-tf_fadak
-          </code>
+          <code>tf_fadak</code>
         </li>
       </ul>
     </td>
@@ -49,9 +41,7 @@ tf_fadak
     <td colspan="3"">:radio:
       <sub>
         <ins>
-          <strong>
-Рации бойца
-          </strong>
+          <strong>Рации бойца</strong>
         </ins>
       </sub>
     </td>
@@ -60,27 +50,21 @@ tf_fadak
     <td>
       <ul>
         <li>
-          <code>
-tf_rf7800str
-          </code>
+          <code>tf_rf7800str</code>
         </li>
       </ul>
     </td>
     <td>
       <ul>
         <li>
-          <code>
-tf_anprc154
-          </code>
+          <code>tf_anprc154</code>
         </li>
       </ul>
     </td>
     <td>
       <ul>
         <li>
-          <code>
-tf_pnr1000a
-          </code>
+          <code>tf_pnr1000a</code>
         </li>
       </ul>
     </td>
@@ -89,9 +73,7 @@ tf_pnr1000a
     <td colspan="3"">:radio:
       <sub>
         <ins>
-          <strong>
-Рации дальней звязи
-          </strong>
+          <strong>Рации дальней звязи</strong>
         </ins>
       </sub>
     </td>
@@ -100,72 +82,48 @@ tf_pnr1000a
     <td valign="top">
       <ul>
         <li>
-          <code>
-tf_rt1523g
-          </code>
+          <code>tf_rt1523g</code>
         </li>
         <li>
-          <code>
-tf_rt1523g_big
-          </code>
+          <code>tf_rt1523g_big</code>
         </li>
         <li>
-          <code>
-tf_rt1523g_black
-          </code>
+          <code>tf_rt1523g_black</code>
         </li>
         <li>
-          <code>
-tf_rt1523g_fabric
-          </code>
+          <code>tf_rt1523g_fabric</code>
         </li>
         <li>
-          <code>
-tf_rt1523g_green
-          </code>
+          <code>tf_rt1523g_green</code>
         </li>
         <li>
-          <code>
-tf_rt1523g_rhs
-          </code>
+          <code>tf_rt1523g_rhs</code>
         </li>
         <li>
-          <code>
-tf_rt1523g_sage
-          </code>
+          <code>tf_rt1523g_sage</code>
         </li>
       </ul>
     </td>
     <td valign="top">
       <ul>
         <li>
-          <code>
-tf_anprc155
-          </code>
+          <code>tf_anprc155</code>
         </li>
         <li>
-          <code>
-tf_anprc155_coyote
-          </code>
+          <code>tf_anprc155_coyote</code>
         </li>
       </ul>
     </td>
     <td valign="top">
       <ul>
         <li>
-          <code>
-tf_mr3000
-          </code>
+          <code>tf_mr3000</code>
         </li>
         <li>
-          <code>
-tf_mr3000_multicam
-          </code>
+          <code>tf_mr3000_multicam</code>
         </li>
         <li>
-          <code>
-tf_mr3000_rhs
-          </code>
+          <code>tf_mr3000_rhs</code>
         </li>
       </ul>
     </td>
@@ -174,9 +132,7 @@ tf_mr3000_rhs
     <td colspan="3"">:radio:
       <sub>
         <ins>
-          <strong>
-Авиационные рации
-          </strong>
+          <strong>Авиационные рации</strong>
         </ins>
       </sub>
     </td>
@@ -185,33 +141,26 @@ tf_mr3000_rhs
     <td>
       <ul>
         <li>
-          <code>
-tf_anarc210
-          </code>
+          <code>tf_anarc210</code>
         </li>
       </ul>
     </td>
     <td>
       <ul>
         <li>
-          <code>
-tf_anarc164
-          </code>
+          <code>tf_anarc164</code>
         </li>
       </ul>
     </td>
     <td>
       <ul>
         <li>
-          <code>
-tf_mr6000l
-          </code>
+          <code>tf_mr6000l</code>
         </li>
       </ul>
     </td>
   </tr>
 </table>
-
 
 <table>
 
