@@ -8,7 +8,7 @@ A [TeamSpeak](http://www.teamspeak.com/) radio plugin for Arma 3.
 ###Installation
 * Download and unzip the [0.9.7 radio archive](https://github.com/michail-nikolaev/task-force-arma-3-radio/releases/download/0.9.7/0.9.7.zip).
 * Copy the contents of `TeamSpeak 3 Client` folder into the root folder of TeamSpeak.
-* Copy the contents of `Arma 3` folder into your `...\SteamApps\common\Arma 3 folder`.
+* Copy the contents of `Arma 3` folder into game folder – `...\SteamApps\common\Arma 3`.
 
 > [TFAR](http://radio.task-force.ru/en/) uses the latest version of [СBA](http://www.armaholic.com/page.php?id=18767) (Community Base Addons). Therefore, if you already have this mod installed, Windows will prompt you to overwrite its folder.
 
