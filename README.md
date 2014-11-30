@@ -10,7 +10,7 @@ Task Force Arma 3 Radio
 ###Установка
 * Скачайте [архив с рацией 0.9.7](https://github.com/michail-nikolaev/task-force-arma-3-radio/releases/download/0.9.7/0.9.7.zip) и распакуйте его.
 * Скопируйте содержимое папки `TeamSpeak 3 Client` в корневую папку TeamSpeak.
-* Скопируйте содержимое папки `Arma 3` в папку с игрой `...\SteamApps\common\Arma 3`.
+* Скопируйте содержимое папки `Arma 3` в папку с игрой – `...\SteamApps\common\Arma 3`.
 
 > [TFAR](http://radio.task-force.ru/) использует последнюю версию [СBA](http://www.armaholic.com/page.php?id=18767) (Community Base Addons). Поэтому, если этот мод у вас уже установлен, Windows предложит заменить папку.
 
