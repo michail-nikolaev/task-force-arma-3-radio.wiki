@@ -2,7 +2,7 @@
   <caption>Список переменных и их назначений</caption>
   <tr>
     <th scope="col" align="left" width="70%">Переменная</th>
-    <th scope="col" align="right" width="27%">По&nbsp;умолчанию</th>
+    <th scope="col" align="right" width="30%">По&nbsp;умолчанию</th>
   </tr>
 
   <tr>
