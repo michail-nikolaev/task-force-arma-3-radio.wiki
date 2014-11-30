@@ -90,7 +90,7 @@ Independent's encryption code.
 _independent
       </code>:white_small_square:<br />
       <sup>
-When allied to one of the sides, the friendly side's value is applied.
+If allied to one of the sides, that side's value is used instead.
       </sup>
     </td>
   </tr>
