@@ -67,7 +67,7 @@ A [TeamSpeak](http://www.teamspeak.com/) radio plugin for Arma 3.
 | :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%2520PNR1000A_2012.pdf)<br /><sup>(squadmate)</sup> | <span style="color:red">OPFOR</span> | 30-512Mhz<br />/2 km | 
 | :radio: [MR3000](http://www.railce.com/cw/casc/rohde/m3tr.htm)<br /><sup>(long range)</sup> | <span style="color:red">OPFOR</span> | 30-87Mhz<br />/20 km<br /><sup>(30 km for vehicle-mounted)</sup> | 
 | :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html)<br /><sup>(airborne)</sup> | <span style="color:red">OPFOR</span> | 30-87Mhz<br />/40 km | 
-| :radio: Underwater transceiver | All | 32-41kHz<br />/70-300 m<br /><sup>(depending on waves)</sup> |
+| :radio: Transceiver<br /><sup>(underwater)</sup> | All | 32-41kHz<br />/70-300 m<br /><sup>(depending on waves)</sup> |
 
 > Handheld and long range radios of one faction support a single protocol, therefore they can communicate with each other. If the transmission is carried out from the handheld radio – the sound will be high-frequency. In the case of long range transmission – it will be low-frequency.
 
