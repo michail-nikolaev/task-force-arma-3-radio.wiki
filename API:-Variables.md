@@ -2,8 +2,8 @@
 <table>
 
   <tr>
-    <th align="left" width="65%">Variable</th>
-    <th align="right" width="25%">Defaults&nbsp;to</th>
+    <th scope="col" align="left" width="65%">Variable</th>
+    <th scope="col" align="right" width="25%">Defaults&nbsp;to</th>
   </tr>
 
   <tr>
