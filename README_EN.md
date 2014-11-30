@@ -53,7 +53,7 @@ A [TeamSpeak](http://www.teamspeak.com/) radio plugin for Arma 3.
 | `ESC` | To exit from the radio interface. |
 
 ###Radios
-| Radio | Side | Range/Distance | 
+| Radio | Side | Range /Distance | 
 | :--- | :--- | :--- |
 | :radio: [AN/PRC-152](http://en.wikipedia.org/wiki/AN/PRC-152)<br /><sup>(commander)</sup> | <span style="color:blue">BLUFOR</span> | 30-512Mhz<br />/5 km |
 | :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)<br /><sup>(squadmate)</sup> | <span style="color:blue">BLUFOR</span> | 30-512Mhz<br />/2 km |
