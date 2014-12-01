@@ -1,4 +1,4 @@
-<table>
+<table border="1">
   <caption>Классы раций</caption>
   <tr>
     <th scope="col" width="32%"><abbr title="Синие">NATO</abbr></th>
