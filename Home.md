@@ -1,4 +1,7 @@
 <table border="1">
+  <caption>
+    <a href="/michail-nikolaev/task-force-arma-3-radio"><img src="https://raw.githubusercontent.com/Tourorist/TPS/master/tfar/tfar_manw.jpg" alt="HTML tutorial" style="width:42px;height:42px;border:0"></a>
+  </caption>
   <thead>
     <tr>
       <th scope="col" align="left" width="10%">
