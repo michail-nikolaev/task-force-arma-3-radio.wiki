@@ -22,8 +22,7 @@
     <tr>
       <td><ul><li><code>tf_rf7800str</code></li></ul></td>
       <td><ul><li><code>tf_anprc154</code></li></ul></td>
-      <td><ul><li><code>tf_pnr1000a</code></li></ul>
-      </td>
+      <td><ul><li><code>tf_pnr1000a</code></li></ul></td>
     </tr>
     <tr>
       <th scope="colgroup" colspan="3">Дальней звязи</th>
