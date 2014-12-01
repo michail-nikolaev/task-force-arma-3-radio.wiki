@@ -9,7 +9,7 @@
   </thead>
   <tbody>
     <tr>
-      <th scope="colgroup" colspan="3">Commander</th>
+      <th scope="colgroup" colspan="3"><sub>commander</sub></th>
     </tr>
     <tr>
       <td><ul><li><code>tf_anprc152</code></li></ul></td>
@@ -17,7 +17,7 @@
       <td><ul><li><code>tf_fadak</code></li></ul></td>
     </tr>
     <tr>
-      <th scope="colgroup" colspan="3">Squadmate</th>
+      <th scope="colgroup" colspan="3"><sub>squadmate</sub></th>
     </tr>
     <tr>
       <td><ul><li><code>tf_rf7800str</code></li></ul></td>
@@ -25,7 +25,7 @@
       <td><ul><li><code>tf_pnr1000a</code></li></ul></td>
     </tr>
     <tr>
-      <th scope="colgroup" colspan="3">Long range</th>
+      <th scope="colgroup" colspan="3"><sub>long range</sub></th>
     </tr>
     <tr>
       <td valign="top">
@@ -54,7 +54,7 @@
       </td>
     </tr>
     <tr>
-      <th scope="colgroup" colspan="3">Airborne</th>
+      <th scope="colgroup" colspan="3"><sub>airborne</sub></th>
     </tr>
     <tr>
       <td><ul><li><code>tf_anarc210</code></li></ul></td>
