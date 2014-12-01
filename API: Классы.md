@@ -1,9 +1,9 @@
-<table width="100%" border="1">
+<table>
   <caption>Классы раций</caption>
   <tr>
-    <th scope="col" width="33%"><abbr title="Синие">NATO</abbr></th>
-    <th scope="col" width="34%"><abbr title="Независимые (Греция)">AAF</abbr></th>
-    <th scope="col" width="33%"><abbr title="Красные (Иран)">CSAT</abbr></th>
+    <th scope="col" width="32%"><abbr title="Синие">NATO</abbr></th>
+    <th scope="col" width="36%"><abbr title="Независимые (Греция)">AAF</abbr></th>
+    <th scope="col" width="32%"><abbr title="Красные (Иран)">CSAT</abbr></th>
   </tr>
   <tr>
     <th scope="colgroup" colspan="3">Командира</th>
