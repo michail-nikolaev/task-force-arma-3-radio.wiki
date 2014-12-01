@@ -33,7 +33,7 @@ To set if vehicle have inbuilt radio use:
 
 ```
 class MyVehicleWithRadio: LandVehicle {
-    tf_hasLRradio_api = 1; // 1 = true, 0 = false
+    tf_hasLRradio_api = 1;  // 1 = true, 0 = false
 };
 ```
 
@@ -45,14 +45,14 @@ class MyTankVehicle: LandVehicle {
 };
 ```
 
-Also, it is possible to overwrite some radio properties for the vehicle (for more details check custom radio guide):
+Also, it is possible to overwrite some of the properties for vehicle-mounted radios (custom radio guide is in the works).
 
 ```
 class MyVehicle: LandVehicle {
-    tf_encryptionCode_api = "tf_some_side_radio_code"; // name of variable with default encryption code for radio
-    tf_range_api = 50000; // transmitting range of inbuilt radio
-    tf_dialog_api = "my_custom_radio_dialog"; // name of dialog for vehicle radio
-    tf_dialogUpdate_api = "call TFAR_fnc_updateLRDialogToChannel;"; // update function for dialog
-    tf_subtype_api = "digital_lr"; // subtype of radio - affect DSP effects. Valid values are: digital_lr, digital, airborne
+    tf_encryptionCode_api = "tf_some_side_radio_code"; // Variable name with default encryption code for radio
+    tf_range_api = 50000; // Range of transmission for vehicle-mounted radio
+    tf_dialog_api = "my_custom_radio_dialog"; // Name of the dialog for vehicle-mounted radio
+    tf_dialogUpdate_api = "call TFAR_fnc_updateLRDialogToChannel;"; // The update function for dialog
+    tf_subtype_api = "digital_lr"; // Radio subtype – affects DSP effects. Valid values are – digital_lr, digital, airborne
 };
 ```
