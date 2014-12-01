@@ -1,14 +1,14 @@
 <table border="1">
   <thead>
     <tr>
-      <th scope="col" align="left" width="15%">
+      <th scope="col" align="left" width="20%">
         <abbr title="Task Force Arma 3 Radio">TFAR</abbr>
       </th>
-      <th scope="col" align="left" width="45%">
+      <th scope="col" align="left" width="40%">
         :gb:&nbsp;&nbsp;
         <a href="/michail-nikolaev/task-force-arma-3-radio/wiki/README_EN">In English</a>
       </th>
-      <th scope="col" align="left" width="45%">
+      <th scope="col" align="left" width="40%">
         :ru:&nbsp;&nbsp;
         <a href="/michail-nikolaev/task-force-arma-3-radio/wiki/README">По-русски</a>
       </th>
