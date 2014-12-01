@@ -2,8 +2,8 @@
   <caption>Список переменных и их назначений</caption>
   <thead>
     <tr>
-      <th scope="col" align="left" width="70%">Переменная</th>
-      <th scope="col" align="right" width="30%">По умолчанию</th>
+      <th scope="col" align="left" width="75%">Переменная</th>
+      <th scope="col" align="right" width="25%">По умолчанию</th>
     </tr>
   </thead>
   <tbody>
