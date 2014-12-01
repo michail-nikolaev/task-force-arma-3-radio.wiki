@@ -25,7 +25,7 @@
         <code>TF_give_personal_radio_to_regular_soldier</code>
         <ul>
           <li>
-            Разрешает выдачу раций командира обычным бойцам.
+            Включает выдачу персональных раций командира обычным бойцам (вместо личных раций бойца).
           </li>
         </ul>
       </td>
@@ -309,8 +309,7 @@
     </tr>
     <tr>
       <td valign="top">:black_small_square:
-        <code>player setVariable ["tf_globalVolume", 0.4]
-        </code>
+        <code>player setVariable ["tf_globalVolume", 0.4]</code>
         <ul>
           <li>
             Глобальный уровень громкости для раций и голоса. Работает аналогично <code>fadeSound</code>.
@@ -377,7 +376,8 @@
       <td valign="top">:black_small_square:
         <em>класс фракции</em><code>_rifleman_tf_faction_radio</code>
         <ul>
-          <li>Переопределяет личную рацию бойца под фракцию. Для того, чтобы получить «<em>класс фракции</em>» — пользуйтесь командой <code>faction</code>.
+          <li>
+            Переопределяет личную рацию бойца под фракцию. Для того, чтобы получить «<em>класс фракции</em>» — пользуйтесь командой <code>faction</code>.
           </li>
         </ul>
       </td>
@@ -389,7 +389,8 @@
       <td valign="top">:black_small_square:
         <em>класс фракции</em><code>_airborne_tf_faction_radio</code>
         <ul>
-          <li>Переопределяет авиационную рацию под фракцию. Для того, чтобы получить «<em>класс фракции</em>» — пользуйтесь командой <code>faction</code>.
+          <li>
+            Переопределяет авиационную рацию под фракцию. Для того, чтобы получить «<em>класс фракции</em>» — пользуйтесь командой <code>faction</code>.
           </li>
         </ul>
       </td>
@@ -434,7 +435,7 @@
       </td>
       <td align="right" valign="top">
         <code></code>:white_small_square:<br>
-        <sup>Случайное значение.</sup>
+        <sup>Случайное значение</sup>
       </td>
     </tr>
     <tr>
@@ -448,7 +449,7 @@
       </td>
       <td align="right" valign="top">
         <code></code>:white_small_square:<br>
-        <sup>Случайное значение.</sup>
+        <sup>Случайное значение</sup>
       </td>
     </tr>
     <tr>
@@ -462,33 +463,35 @@
       </td>
       <td align="right" valign="top">
         <code></code>:white_small_square:<br>
-        <sup>Случайное значение.</sup>
+        <sup>Случайное значение</sup>
       </td>
     </tr>
     <tr>
       <td valign="top">:black_small_square:
         <code>tf_freq_west_lr</code>
         <ul>
-          <li>При установленном <code>tf_same_lr_frequencies_for_side</code>, используется как настройки раций дальней связи для Синей стороны — использовать совместно с <code>TFAR_fnc_generateLrSettings</code>.
+          <li>
+            При установленном <code>tf_same_lr_frequencies_for_side</code>, используется как настройки раций дальней связи для Синей стороны — использовать совместно с <code>TFAR_fnc_generateLrSettings</code>.
           </li>
         </ul>
       </td>
       <td align="right" valign="top">
         <code></code>:white_small_square:<br>
-        <sup>Случайное значение.</sup>
+        <sup>Случайное значение</sup>
       </td>
     </tr>
     <tr>
       <td valign="top">:black_small_square:
         <code>tf_freq_east_lr</code>
         <ul>
-          <li>При установленном <code>tf_same_lr_frequencies_for_side</code>, используется как настройки раций дальней связи для Красной стороны — использовать совместно с <code>TFAR_fnc_generateLrSettings</code>.
+          <li>
+            При установленном <code>tf_same_lr_frequencies_for_side</code>, используется как настройки раций дальней связи для Красной стороны — использовать совместно с <code>TFAR_fnc_generateLrSettings</code>.
           </li>
         </ul>
       </td>
       <td align="right" valign="top">
         <code></code>:white_small_square:<br>
-        <sup>Случайное значение.</sup>
+        <sup>Случайное значение</sup>
       </td>
     </tr>
     <tr>
@@ -502,7 +505,7 @@
       </td>
       <td align="right" valign="top">
         <code></code>:white_small_square:<br>
-        <sup>Случайное значение.</sup>
+        <sup>Случайное значение</sup>
       </td>
     </tr>
     <tr>
@@ -516,7 +519,7 @@
       </td>
       <td align="right" valign="top">
         <code></code>:white_small_square:<br>
-        <sup>Случайное значение.</sup>
+        <sup>Случайное значение</sup>
       </td>
     </tr>
     <tr>
@@ -530,13 +533,12 @@
       </td>
       <td align="right" valign="top">
         <code></code>:white_small_square:<br>
-        <sup>Случайное значение.</sup>
+        <sup>Случайное значение</sup>
       </td>
     </tr>
     <tr>
       <td valign="top">:black_small_square:
-        <code>_vehicle setVariable ["tf_side", _value, true]
-        </code>
+        <code>_vehicle setVariable ["tf_side", _value, true]</code>
         <ul>
           <li>
             Явно устанавливает сторону техники и, как следствие, тип встроенной рации.
