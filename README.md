@@ -57,19 +57,19 @@ Task Force Arma 3 Radio
 ###Рации
 | Рация | Сторона | Диапазон /Дальность | 
 | :--- | :--- | :--- |
-| :radio: [AN/PRC-152](http://ru.wikipedia.org/wiki/AN/PRC-152)<br /><sup>(командира)</sup>  | <span style="color:blue">Синие</span> | 30-512Mhz<br />/5 км |
-| :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)<br /><sup>(бойца)</sup> | <span style="color:blue">Синие</span> | 30-512Mhz<br />/2 км |
-| :radio: [RT-1523G (ASIP)](http://en.wikipedia.org/wiki/SINCGARS#Models)<br /><sup>(дальней связи)</sup> | <span style="color:blue">Синие</span> | 30-87Mhz<br />/20 км<br /><sup>(30 км для встроенной)</sup> |
-| :radio: [AN/ARC-210](http://www.rockwellcollins.com/~/media/Files/Unsecure/Products/Product%20Brochures/Communcation%20and%20Networks/Communication%20Radios/ARC-210%20Integrated%20Comm%20Systems%20white%20paper.aspx)<br /><sup>(авиационная)</sup> | <span style="color:blue">Синие</span> | 30-87Mhz<br />/40 км |
-| :radio: [AN/PRC148-JEM](https://www.thalescomminc.com/ground/anprc148-jem.asp)<br /><sup>(командира)</sup> | <span style="color:green">Независимые</span> | 30-512Mhz<br />/5 км | 
-| :radio: [AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html)<br /><sup>(бойца)</sup> | <span style="color:green">Независимые</span> | 30-512Mhz<br />/2 км | 
-| :radio: [AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html)<br /><sup>(дальней связи)</sup> | <span style="color:green">Независимые</span> | 30-87Mhz<br />/20 км<br /><sup>(30 км для встроенной)</sup> | 
-| :radio: [AN/ARC-164](https://ru.wikipedia.org/wiki/AN/ARC-164)<br /><sup>(авиационная)</sup> | <span style="color:green">Независимые</span> | 30-87Mhz<br />/40 км |
-| :radio: [FADAK](http://www.iran.ru/news/politics/87228/Iran_prodemonstriroval_tri_novyh_obrazca_voennogo_naznacheniya)<br /><sup>(командира)</sup> | <span style="color:red">Красные</span> | 30-512Mhz<br />/5 км | 
-| :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%2520PNR1000A_2012.pdf)<br /><sup>(бойца)</sup> | <span style="color:red">Красные</span> | 30-512Mhz<br />/2 км | 
-| :radio: [MR3000](http://www.railce.com/cw/casc/rohde/m3tr.htm)<br /><sup>(дальней связи)</sup> | <span style="color:red">Красные</span> | 30-87Mhz<br />/20 км<br /><sup>(30 км для встроенной)</sup> | 
-| :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html)<br /><sup>(авиационная)</sup> | <span style="color:red">Красные</span> | 30-87Mhz<br />/40 км | 
-| :radio: Приемопередатчик<br /><sup>(подводный)</sup> | Все | 32-41kHz<br />/70-300 м<br /><sup>(в&nbsp;зависимости&nbsp;от&nbsp;уровня&nbsp;волн)</sup> |
+| :radio: [AN/PRC-152](http://ru.wikipedia.org/wiki/AN/PRC-152)<br><sup>(командира)</sup>  | <span style="color:blue">Синие</span> | 30-512 МГц<br>/5 км |
+| :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)<br /><sup>(бойца)</sup> | <span style="color:blue">Синие</span> | 30-512 МГц<br>/2 км |
+| :radio: [RT-1523G (ASIP)](http://en.wikipedia.org/wiki/SINCGARS#Models)<br><sup>(дальней связи)</sup> | <span style="color:blue">Синие</span> | 30-87 МГц<br>/20 км<br><sup>(30 км для встроенной)</sup> |
+| :radio: [AN/ARC-210](http://www.rockwellcollins.com/~/media/Files/Unsecure/Products/Product%20Brochures/Communcation%20and%20Networks/Communication%20Radios/ARC-210%20Integrated%20Comm%20Systems%20white%20paper.aspx)<br><sup>(авиационная)</sup> | <span style="color:blue">Синие</span> | 30-87 МГц<br>/40 км |
+| :radio: [AN/PRC148-JEM](https://www.thalescomminc.com/ground/anprc148-jem.asp)<br><sup>(командира)</sup> | <span style="color:green">Независимые</span> | 30-512 МГц<br>/5 км | 
+| :radio: [AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html)<br><sup>(бойца)</sup> | <span style="color:green">Независимые</span> | 30-512 МГц<br>/2 км | 
+| :radio: [AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html)<br><sup>(дальней связи)</sup> | <span style="color:green">Независимые</span> | 30-87 МГц<br>/20 км<br><sup>(30 км для встроенной)</sup> | 
+| :radio: [AN/ARC-164](https://ru.wikipedia.org/wiki/AN/ARC-164)<br><sup>(авиационная)</sup> | <span style="color:green">Независимые</span> | 30-87 МГц<br>/40 км |
+| :radio: [FADAK](http://www.iran.ru/news/politics/87228/Iran_prodemonstriroval_tri_novyh_obrazca_voennogo_naznacheniya)<br><sup>(командира)</sup> | <span style="color:red">Красные</span> | 30-512 МГц<br>/5 км | 
+| :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%2520PNR1000A_2012.pdf)<br><sup>(бойца)</sup> | <span style="color:red">Красные</span> | 30-512 МГц<br>/2 км | 
+| :radio: [MR3000](http://www.railce.com/cw/casc/rohde/m3tr.htm)<br><sup>(дальней связи)</sup> | <span style="color:red">Красные</span> | 30-87 МГц<br>/20 км<br><sup>(30 км для встроенной)</sup> | 
+| :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html)<br><sup>(авиационная)</sup> | <span style="color:red">Красные</span> | 30-87 МГц<br>/40 км | 
+| :radio: Приемопередатчик<br><sup>(подводный)</sup> | Все | 32-41 кГц<br>/70-300 м<br><sup>(в&nbsp;зависимости&nbsp;от&nbsp;уровня&nbsp;волн)</sup> |
 
 > Ручная и дальняя рации одной фракции поддерживают единый протокол, поэтому могут связываться друг с другом. В случае если передача осуществляется с ручной – звук будет высокочастотным. В случае передачи с дальней – низкочастотным. 
 
