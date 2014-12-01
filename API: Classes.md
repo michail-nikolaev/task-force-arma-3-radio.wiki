@@ -1,9 +1,9 @@
-<table width="100%" border="1">
+<table border="1">
   <caption>Radio classes</caption>
   <tr>
-    <th scope="col" width="33%"><abbr title="BLUFOR">NATO</abbr></th>
-    <th scope="col" width="34%"><abbr title="Independent (Greece)">AAF</abbr></th>
-    <th scope="col" width="33%"><abbr title="OPFOR (Iran)">CSAT</abbr></th>
+    <th scope="col" width="32%"><abbr title="BLUFOR">NATO</abbr></th>
+    <th scope="col" width="36%"><abbr title="Independent (Greece)">AAF</abbr></th>
+    <th scope="col" width="32%"><abbr title="OPFOR (Iran)">CSAT</abbr></th>
   </tr>
   <tr>
     <th scope="colgroup" colspan="3"">Commander</th>
