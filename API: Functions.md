@@ -1,8 +1,8 @@
-<table border="1">
+<table border="1" width="640px">
   <caption>Index of API functions (128 entries)</caption>
   <thead>
     <tr>
-      <th scope="col" width="640px">
+      <th scope="col">
         <a href="#A">A</a>&nbsp;
         <a href="#B">B</a>&nbsp;
         <a href="#C">C</a>&nbsp;
@@ -22,7 +22,7 @@
   </thead>
   <tbody>
     <tr>
-      <td valign="top" width="100%">
+      <td valign="top">
         <ul>
           <li><strong><a name="A">A</a></strong>
             <ul>
@@ -298,10 +298,10 @@
     <li><strong>ɱ</strong> – <a href="/michail-nikolaev">Michail Nikolaev</a>&nbsp;(NKey)</li>
   </ul>
 </blockquote>
-<table border="1">
+<table border="1" width="640px">
   <thead>
     <tr>
-      <th scope="colgroup" colspan="2" width="100%">
+      <th scope="colgroup" colspan="2">
         <a name="TFAR_fnc_activeLrRadio">TFAR_fnc_activeLrRadio</a>&nbsp;&nbsp;<sup>ɱ</sup>
       </th>
     </tr>
@@ -330,7 +330,7 @@
 </table>
 <blockquote><strong>Example</strong><pre><code>_radio = call TFAR_fnc_activeLRRadio;</code></pre>
 </blockquote>
-<table border="1">
+<table border="1" width="640px">
   <thead>
     <tr>
       <th scope="colgroup" colspan="2">
@@ -366,7 +366,6 @@
 _settings set [0, 2]; // sets the active channel to 2
 [(call TFAR_fnc_activeLrRadio) select 0, (call TFAR_fnc_activeLrRadio) select 1, _settings] call TFAR_fnc_setLrSettings;</code></pre>
 </blockquote>
-
 
 #### <a name="TFAR_fnc_CopySettings">TFAR_fnc_CopySettings</a>
 
