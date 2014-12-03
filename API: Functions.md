@@ -2,7 +2,7 @@
   <caption>Index of API functions (128 entries)</caption>
   <thead>
     <tr>
-      <th scope="col" width="100%">
+      <th scope="col">
         <a href="#A">A</a>&nbsp;
         <a href="#B">B</a>&nbsp;
         <a href="#C">C</a>&nbsp;
