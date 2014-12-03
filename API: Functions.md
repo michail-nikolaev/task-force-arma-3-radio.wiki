@@ -1,4 +1,4 @@
-<table border="1">
+<table border="1" width="100%">
   <caption>Index of API functions (128 entries)</caption>
   <thead>
     <tr>
@@ -298,10 +298,10 @@
     <li><strong>ɱ</strong> – <a href="/michail-nikolaev">Michail Nikolaev</a>&nbsp;(NKey)</li>
   </ul>
 </blockquote>
-<table border="1" width="100%">
+<table border="1">
   <thead>
     <tr>
-      <th scope="colgroup" colspan="2">
+      <th scope="colgroup" colspan="2" width="100%">
         <a name="TFAR_fnc_activeLrRadio">TFAR_fnc_activeLrRadio</a>&nbsp;&nbsp;<sup>ɱ</sup>
       </th>
     </tr>
