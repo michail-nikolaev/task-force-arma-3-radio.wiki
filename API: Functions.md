@@ -2,7 +2,7 @@
   <caption>Index of API functions (128 entries)</caption>
   <thead>
     <tr>
-      <th scope="col">
+      <th scope="col" width="100%">
         <a href="#A">A</a>&nbsp;
         <a href="#B">B</a>&nbsp;
         <a href="#C">C</a>&nbsp;
@@ -301,7 +301,7 @@
 <table border="1" width="640px">
   <thead>
     <tr>
-      <th scope="colgroup" colspan="2">
+      <th scope="colgroup" colspan="2" width="100%">
         <a name="TFAR_fnc_activeLrRadio">TFAR_fnc_activeLrRadio</a>&nbsp;&nbsp;<sup>ɱ</sup>
       </th>
     </tr>
@@ -333,7 +333,7 @@
 <table border="1" width="640px">
   <thead>
     <tr>
-      <th scope="colgroup" colspan="2">
+      <th scope="colgroup" colspan="2" width="100%">
         <a name="TFAR_fnc_setLrSettings">TFAR_fnc_setLrSettings</a>&nbsp;&nbsp;<sup>ɠɱ</sup>
       </th>
     </tr>
