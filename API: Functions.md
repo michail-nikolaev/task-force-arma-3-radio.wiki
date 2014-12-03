@@ -1,4 +1,4 @@
-<table border="1" width="100%">
+<table border="1">
   <caption>Index of API functions (128 entries)</caption>
   <thead>
     <tr>
