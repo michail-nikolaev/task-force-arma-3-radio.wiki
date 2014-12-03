@@ -1,8 +1,8 @@
-<table border="1" width="100%">
+<table border="1">
   <caption>Index of API functions (128 entries)</caption>
   <thead>
     <tr>
-      <th scope="col">
+      <th scope="col" width="100%">
         <a href="#A">A</a>&nbsp;
         <a href="#B">B</a>&nbsp;
         <a href="#C">C</a>&nbsp;
