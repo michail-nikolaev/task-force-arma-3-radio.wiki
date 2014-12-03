@@ -1,134 +1,372 @@
-#### API Index
-* [TFAR_fnc_activeLrRadio](#TFAR_fnc_activeLrRadio)
-* [TFAR_fnc_activeSwRadio](#TFAR_fnc_activeSwRadio)
-* [TFAR_fnc_addEventHandler](#TFAR_fnc_addEventHandler)
-* [TFAR_fnc_backpackLr](#TFAR_fnc_backpackLr)
-* [TFAR_fnc_calcTerrainInterception](#TFAR_fnc_calcTerrainInterception)
-* [TFAR_fnc_canSpeak](#TFAR_fnc_canSpeak)
-* [TFAR_fnc_canUseDDRadio](#TFAR_fnc_canUseDDRadio)
-* [TFAR_fnc_canUseLRRadio](#TFAR_fnc_canUseLRRadio)
-* [TFAR_fnc_canUseSWRadio](#TFAR_fnc_canUseSWRadio)
-* [TFAR_fnc_copyRadioSettingMenu](#TFAR_fnc_copyRadioSettingMenu)
-* [TFAR_fnc_CopySettings](#TFAR_fnc_CopySettings)
-* [TFAR_fnc_currentDirection](#TFAR_fnc_currentDirection)
-* [TFAR_fnc_currentUnit](#TFAR_fnc_currentUnit)
-* [TFAR_fnc_defaultPositionCoordinates](#TFAR_fnc_defaultPositionCoordinates)
-* [TFAR_fnc_fireEventHandlers](#TFAR_fnc_fireEventHandlers)
-* [TFAR_fnc_forceSpectator](#TFAR_fnc_forceSpectator)
-* [TFAR_fnc_generateDDFreq](#TFAR_fnc_generateDDFreq)
-* [TFAR_fnc_generateFrequencies](#TFAR_fnc_generateFrequencies)
-* [TFAR_fnc_generateLrSettings](#TFAR_fnc_generateLrSettings)
-* [TFAR_fnc_generateSwSettings](#TFAR_fnc_generateSwSettings)
-* [TFAR_fnc_getAdditionalLrChannel](#TFAR_fnc_getAdditionalLrChannel)
-* [TFAR_fnc_getAdditionalLrStereo](#TFAR_fnc_getAdditionalLrStereo)
-* [TFAR_fnc_getAdditionalSwChannel](#TFAR_fnc_getAdditionalSwChannel)
-* [TFAR_fnc_getAdditionalSwStereo](#TFAR_fnc_getAdditionalSwStereo)
-* [TFAR_fnc_getChannelFrequency](#TFAR_fnc_getChannelFrequency)
-* [TFAR_fnc_getConfigProperty](#TFAR_fnc_getConfigProperty)
-* [TFAR_fnc_getCurrentLrStereo](#TFAR_fnc_getCurrentLrStereo)
-* [TFAR_fnc_getCurrentSwStereo](#TFAR_fnc_getCurrentSwStereo)
-* [TFAR_fnc_getDefaultRadioClasses](#TFAR_fnc_getDefaultRadioClasses)
-* [TFAR_fnc_getLrChannel](#TFAR_fnc_getLrChannel)
-* [TFAR_fnc_getLrFrequency](#TFAR_fnc_getLrFrequency)
-* [TFAR_fnc_getLrRadioCode](#TFAR_fnc_getLrRadioCode)
-* [TFAR_fnc_getLrRadioProperty](#TFAR_fnc_getLrRadioProperty)
-* [TFAR_fnc_getLrSettings](#TFAR_fnc_getLrSettings)
-* [TFAR_fnc_getLrSpeakers](#TFAR_fnc_getLrSpeakers)
-* [TFAR_fnc_getLrStereo](#TFAR_fnc_getLrStereo)
-* [TFAR_fnc_getLrVolume](#TFAR_fnc_getLrVolume)
-* [TFAR_fnc_getRadioOwner](#TFAR_fnc_getRadioOwner)
-* [TFAR_fnc_getSideRadio](#TFAR_fnc_getSideRadio)
-* [TFAR_fnc_getSwChannel](#TFAR_fnc_getSwChannel)
-* [TFAR_fnc_getSwFrequency](#TFAR_fnc_getSwFrequency)
-* [TFAR_fnc_getSwRadioCode](#TFAR_fnc_getSwRadioCode)
-* [TFAR_fnc_getSwSettings](#TFAR_fnc_getSwSettings)
-* [TFAR_fnc_getSwSpeakers](#TFAR_fnc_getSwSpeakers)
-* [TFAR_fnc_getSwStereo](#TFAR_fnc_getSwStereo)
-* [TFAR_fnc_getSwVolume](#TFAR_fnc_getSwVolume)
-* [TFAR_fnc_getTeamSpeakChannelName](#TFAR_fnc_getTeamSpeakChannelName)
-* [TFAR_fnc_getTeamSpeakServerName](#TFAR_fnc_getTeamSpeakServerName)
-* [TFAR_fnc_getTransmittingDistanceMultiplicator](#TFAR_fnc_getTransmittingDistanceMultiplicator)
-* [TFAR_fnc_getVehicleSide](#TFAR_fnc_getVehicleSide)
-* [TFAR_fnc_hasVehicleRadio](#TFAR_fnc_hasVehicleRadio)
-* [TFAR_fnc_haveDDRadio](#TFAR_fnc_haveDDRadio)
-* [TFAR_fnc_haveLRRadio](#TFAR_fnc_haveLRRadio)
-* [TFAR_fnc_haveSWRadio](#TFAR_fnc_haveSWRadio)
-* [TFAR_fnc_HideHint](#TFAR_fnc_HideHint)
-* [TFAR_fnc_initialiseBaseModule](#TFAR_fnc_initialiseBaseModule)
-* [TFAR_fnc_initialiseEnforceUsageModule](#TFAR_fnc_initialiseEnforceUsageModule)
-* [TFAR_fnc_initialiseFreqModule](#TFAR_fnc_initialiseFreqModule)
-* [TFAR_fnc_isForcedCurator](#TFAR_fnc_isForcedCurator)
-* [TFAR_fnc_isPrototypeRadio](#TFAR_fnc_isPrototypeRadio)
-* [TFAR_fnc_isRadio](#TFAR_fnc_isRadio)
-* [TFAR_fnc_isSameRadio](#TFAR_fnc_isSameRadio)
-* [TFAR_fnc_isSpeaking](#TFAR_fnc_isSpeaking)
-* [TFAR_fnc_isTeamSpeakPluginEnabled](#TFAR_fnc_isTeamSpeakPluginEnabled)
-* [TFAR_fnc_isVehicleIsolated](#TFAR_fnc_isVehicleIsolated)
-* [TFAR_fnc_preparePositionCoordinates](#TFAR_fnc_preparePositionCoordinates)
-* [TFAR_fnc_processGroupFrequencySettings](#TFAR_fnc_processGroupFrequencySettings)
-* [TFAR_fnc_processLRChannelKeys](#TFAR_fnc_processLRChannelKeys)
-* [TFAR_fnc_processLRCycleKeys](#TFAR_fnc_processLRCycleKeys)
-* [TFAR_fnc_processLRStereoKeys](#TFAR_fnc_processLRStereoKeys)
-* [TFAR_fnc_processPlayerPositions](#TFAR_fnc_processPlayerPositions)
-* [TFAR_fnc_processRespawn](#TFAR_fnc_processRespawn)
-* [TFAR_fnc_processSWChannelKeys](#TFAR_fnc_processSWChannelKeys)
-* [TFAR_fnc_processSWCycleKeys](#TFAR_fnc_processSWCycleKeys)
-* [TFAR_fnc_processSWStereoKeys](#TFAR_fnc_processSWStereoKeys)
-* [TFAR_fnc_ProcessTangent](#TFAR_fnc_ProcessTangent)
-* [TFAR_fnc_radioReplaceProcess](#TFAR_fnc_radioReplaceProcess)
-* [TFAR_fnc_radiosList](#TFAR_fnc_radiosList)
-* [TFAR_fnc_radiosListSorted](#TFAR_fnc_radiosListSorted)
-* [TFAR_fnc_radioToRequestCount](#TFAR_fnc_radioToRequestCount)
-* [TFAR_fnc_removeEventHandler](#TFAR_fnc_removeEventHandler)
-* [TFAR_fnc_requestRadios](#TFAR_fnc_requestRadios)
-* [TFAR_fnc_sendFrequencyInfo](#TFAR_fnc_sendFrequencyInfo)
-* [TFAR_fnc_sendPlayerInfo](#TFAR_fnc_sendPlayerInfo)
-* [TFAR_fnc_sendPlayerKilled](#TFAR_fnc_sendPlayerKilled)
-* [TFAR_fnc_sendVersionInfo](#TFAR_fnc_sendVersionInfo)
-* [TFAR_fnc_ServerInit](#TFAR_fnc_ServerInit)
-* [TFAR_fnc_sessionTracker](#TFAR_fnc_sessionTracker)
-* [TFAR_fnc_setActiveLrRadio](#TFAR_fnc_setActiveLrRadio)
-* [TFAR_fnc_setActiveSwRadio](#TFAR_fnc_setActiveSwRadio)
-* [TFAR_fnc_setAdditionalLrChannel](#TFAR_fnc_setAdditionalLrChannel)
-* [TFAR_fnc_setAdditionalLrStereo](#TFAR_fnc_setAdditionalLrStereo)
-* [TFAR_fnc_setAdditionalSwChannel](#TFAR_fnc_setAdditionalSwChannel)
-* [TFAR_fnc_setAdditionalSwStereo](#TFAR_fnc_setAdditionalSwStereo)
-* [TFAR_fnc_setChannelFrequency](#TFAR_fnc_setChannelFrequency)
-* [TFAR_fnc_setChannelViaDialog](#TFAR_fnc_setChannelViaDialog)
-* [TFAR_fnc_setLongRangeRadioFrequency](#TFAR_fnc_setLongRangeRadioFrequency)
-* [TFAR_fnc_setLrChannel](#TFAR_fnc_setLrChannel)
-* [TFAR_fnc_setLrFrequency](#TFAR_fnc_setLrFrequency)
-* [TFAR_fnc_setLrRadioCode](#TFAR_fnc_setLrRadioCode)
-* [TFAR_fnc_setLrSettings](#TFAR_fnc_setLrSettings)
-* [TFAR_fnc_setLrSpeakers](#TFAR_fnc_setLrSpeakers)
-* [TFAR_fnc_setLrStereo](#TFAR_fnc_setLrStereo)
-* [TFAR_fnc_setLrVolume](#TFAR_fnc_setLrVolume)
-* [TFAR_fnc_setPersonalRadioFrequency](#TFAR_fnc_setPersonalRadioFrequency)
-* [TFAR_fnc_setRadioOwner](#TFAR_fnc_setRadioOwner)
-* [TFAR_fnc_setSwChannel](#TFAR_fnc_setSwChannel)
-* [TFAR_fnc_setSwFrequency](#TFAR_fnc_setSwFrequency)
-* [TFAR_fnc_setSwRadioCode](#TFAR_fnc_setSwRadioCode)
-* [TFAR_fnc_setSwSettings](#TFAR_fnc_setSwSettings)
-* [TFAR_fnc_setSwSpeakers](#TFAR_fnc_setSwSpeakers)
-* [TFAR_fnc_setSwStereo](#TFAR_fnc_setSwStereo)
-* [TFAR_fnc_setSwVolume](#TFAR_fnc_setSwVolume)
-* [TFAR_fnc_setVoiceVolume](#TFAR_fnc_setVoiceVolume)
-* [TFAR_fnc_setVolumeViaDialog](#TFAR_fnc_setVolumeViaDialog)
-* [TFAR_fnc_ShowHint](#TFAR_fnc_ShowHint)
-* [TFAR_fnc_ShowRadioInfo](#TFAR_fnc_ShowRadioInfo)
-* [TFAR_fnc_showRadioSpeakers](#TFAR_fnc_showRadioSpeakers)
-* [TFAR_fnc_ShowRadioVolume](#TFAR_fnc_ShowRadioVolume)
-* [TFAR_fnc_swRadioMenu](#TFAR_fnc_swRadioMenu)
-* [TFAR_fnc_swRadioSubMenu](#TFAR_fnc_swRadioSubMenu)
-* [TFAR_fnc_TaskForceArrowheadRadioInit](#TFAR_fnc_TaskForceArrowheadRadioInit)
-* [TFAR_fnc_updateDDDialog](#TFAR_fnc_updateDDDialog)
-* [TFAR_fnc_updateLRDialogToChannel](#TFAR_fnc_updateLRDialogToChannel)
-* [TFAR_fnc_updateSWDialogToChannel](#TFAR_fnc_updateSWDialogToChannel)
-* [TFAR_fnc_vehicleId](#TFAR_fnc_vehicleId)
-* [TFAR_fnc_vehicleIsIsolatedAndInside](#TFAR_fnc_vehicleIsIsolatedAndInside)
-* [TFAR_fnc_vehicleLr](#TFAR_fnc_vehicleLr)
+<table border="1">
+  <caption>Index of API functions (128 entries)</caption>
+  <thead>
+    <tr>
+      <th scope="col" width="100%">
+        <a href="#A">A</a>&nbsp;
+        <a href="#B">B</a>&nbsp;
+        <a href="#C">C</a>&nbsp;
+        <a href="#D">D</a>&nbsp;
+        <a href="#F">F</a>&nbsp;
+        <a href="#G">G</a>&nbsp;
+        <a href="#H">H</a>&nbsp;
+        <a href="#I">I</a>&nbsp;
+        <a href="#P">P</a>&nbsp;
+        <a href="#R">R</a>&nbsp;
+        <a href="#S">S</a>&nbsp;
+        <a href="#T">T</a>&nbsp;
+        <a href="#U">U</a>&nbsp;
+        <a href="#V">V</a>&nbsp;
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="A">A</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_activeLrRadio">TFAR_fnc_activeLrRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_activeSwRadio">TFAR_fnc_activeSwRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_addEventHandler">TFAR_fnc_addEventHandler</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="B">B</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_backpackLr">TFAR_fnc_backpackLr</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="C">C</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_calcTerrainInterception">TFAR_fnc_calcTerrainInterception</a></code></li>
+              <li><code><a href="#TFAR_fnc_canSpeak">TFAR_fnc_canSpeak</a></code></li>
+              <li><code><a href="#TFAR_fnc_canUseDDRadio">TFAR_fnc_canUseDDRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_canUseLRRadio">TFAR_fnc_canUseLRRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_canUseSWRadio">TFAR_fnc_canUseSWRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_copyRadioSettingMenu">TFAR_fnc_copyRadioSettingMenu</a></code></li>
+              <li><code><a href="#TFAR_fnc_CopySettings">TFAR_fnc_CopySettings</a></code></li>
+              <li><code><a href="#TFAR_fnc_currentDirection">TFAR_fnc_currentDirection</a></code></li>
+              <li><code><a href="#TFAR_fnc_currentUnit">TFAR_fnc_currentUnit</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="D">D</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_defaultPositionCoordinates">TFAR_fnc_defaultPositionCoordinates</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="F">F</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_fireEventHandlers">TFAR_fnc_fireEventHandlers</a></code></li>
+              <li><code><a href="#TFAR_fnc_forceSpectator">TFAR_fnc_forceSpectator</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="G">G</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_generateDDFreq">TFAR_fnc_generateDDFreq</a></code></li>
+              <li><code><a href="#TFAR_fnc_generateFrequencies">TFAR_fnc_generateFrequencies</a></code></li>
+              <li><code><a href="#TFAR_fnc_generateLrSettings">TFAR_fnc_generateLrSettings</a></code></li>
+              <li><code><a href="#TFAR_fnc_generateSwSettings">TFAR_fnc_generateSwSettings</a></code></li>
+              <li><code><a href="#TFAR_fnc_getAdditionalLrChannel">TFAR_fnc_getAdditionalLrChannel</a></code></li>
+              <li><code><a href="#TFAR_fnc_getAdditionalLrStereo">TFAR_fnc_getAdditionalLrStereo</a></code></li>
+              <li><code><a href="#TFAR_fnc_getAdditionalSwChannel">TFAR_fnc_getAdditionalSwChannel</a></code></li>
+              <li><code><a href="#TFAR_fnc_getAdditionalSwStereo">TFAR_fnc_getAdditionalSwStereo</a></code></li>
+              <li><code><a href="#TFAR_fnc_getChannelFrequency">TFAR_fnc_getChannelFrequency</a></code></li>
+              <li><code><a href="#TFAR_fnc_getConfigProperty">TFAR_fnc_getConfigProperty</a></code></li>
+              <li><code><a href="#TFAR_fnc_getCurrentLrStereo">TFAR_fnc_getCurrentLrStereo</a></code></li>
+              <li><code><a href="#TFAR_fnc_getCurrentSwStereo">TFAR_fnc_getCurrentSwStereo</a></code></li>
+              <li><code><a href="#TFAR_fnc_getDefaultRadioClasses">TFAR_fnc_getDefaultRadioClasses</a></code></li>
+              <li><code><a href="#TFAR_fnc_getLrChannel">TFAR_fnc_getLrChannel</a></code></li>
+              <li><code><a href="#TFAR_fnc_getLrFrequency">TFAR_fnc_getLrFrequency</a></code></li>
+              <li><code><a href="#TFAR_fnc_getLrRadioCode">TFAR_fnc_getLrRadioCode</a></code></li>
+              <li><code><a href="#TFAR_fnc_getLrRadioProperty">TFAR_fnc_getLrRadioProperty</a></code></li>
+              <li><code><a href="#TFAR_fnc_getLrSettings">TFAR_fnc_getLrSettings</a></code></li>
+              <li><code><a href="#TFAR_fnc_getLrSpeakers">TFAR_fnc_getLrSpeakers</a></code></li>
+              <li><code><a href="#TFAR_fnc_getLrStereo">TFAR_fnc_getLrStereo</a></code></li>
+              <li><code><a href="#TFAR_fnc_getLrVolume">TFAR_fnc_getLrVolume</a></code></li>
+              <li><code><a href="#TFAR_fnc_getRadioOwner">TFAR_fnc_getRadioOwner</a></code></li>
+              <li><code><a href="#TFAR_fnc_getSideRadio">TFAR_fnc_getSideRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_getSwChannel">TFAR_fnc_getSwChannel</a></code></li>
+              <li><code><a href="#TFAR_fnc_getSwFrequency">TFAR_fnc_getSwFrequency</a></code></li>
+              <li><code><a href="#TFAR_fnc_getSwRadioCode">TFAR_fnc_getSwRadioCode</a></code></li>
+              <li><code><a href="#TFAR_fnc_getSwSettings">TFAR_fnc_getSwSettings</a></code></li>
+              <li><code><a href="#TFAR_fnc_getSwSpeakers">TFAR_fnc_getSwSpeakers</a></code></li>
+              <li><code><a href="#TFAR_fnc_getSwStereo">TFAR_fnc_getSwStereo</a></code></li>
+              <li><code><a href="#TFAR_fnc_getSwVolume">TFAR_fnc_getSwVolume</a></code></li>
+              <li><code><a href="#TFAR_fnc_getTeamSpeakChannelName">TFAR_fnc_getTeamSpeakChannelName</a></code></li>
+              <li><code><a href="#TFAR_fnc_getTeamSpeakServerName">TFAR_fnc_getTeamSpeakServerName</a></code></li>
+              <li><code><a href="#TFAR_fnc_getTransmittingDistanceMultiplicator">TFAR_fnc_getTransmittingDistanceMultiplicator</a></code></li>
+              <li><code><a href="#TFAR_fnc_getVehicleSide">TFAR_fnc_getVehicleSide</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="H">H</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_hasVehicleRadio">TFAR_fnc_hasVehicleRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_haveDDRadio">TFAR_fnc_haveDDRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_haveLRRadio">TFAR_fnc_haveLRRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_haveSWRadio">TFAR_fnc_haveSWRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_HideHint">TFAR_fnc_HideHint</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="I">I</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_initialiseBaseModule">TFAR_fnc_initialiseBaseModule</a></code></li>
+              <li><code><a href="#TFAR_fnc_initialiseEnforceUsageModule">TFAR_fnc_initialiseEnforceUsageModule</a></code></li>
+              <li><code><a href="#TFAR_fnc_initialiseFreqModule">TFAR_fnc_initialiseFreqModule</a></code></li>
+              <li><code><a href="#TFAR_fnc_isForcedCurator">TFAR_fnc_isForcedCurator</a></code></li>
+              <li><code><a href="#TFAR_fnc_isPrototypeRadio">TFAR_fnc_isPrototypeRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_isRadio">TFAR_fnc_isRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_isSameRadio">TFAR_fnc_isSameRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_isSpeaking">TFAR_fnc_isSpeaking</a></code></li>
+              <li><code><a href="#TFAR_fnc_isTeamSpeakPluginEnabled">TFAR_fnc_isTeamSpeakPluginEnabled</a></code></li>
+              <li><code><a href="#TFAR_fnc_isVehicleIsolated">TFAR_fnc_isVehicleIsolated</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="P">P</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_preparePositionCoordinates">TFAR_fnc_preparePositionCoordinates</a></code></li>
+              <li><code><a href="#TFAR_fnc_processGroupFrequencySettings">TFAR_fnc_processGroupFrequencySettings</a></code></li>
+              <li><code><a href="#TFAR_fnc_processLRChannelKeys">TFAR_fnc_processLRChannelKeys</a></code></li>
+              <li><code><a href="#TFAR_fnc_processLRCycleKeys">TFAR_fnc_processLRCycleKeys</a></code></li>
+              <li><code><a href="#TFAR_fnc_processLRStereoKeys">TFAR_fnc_processLRStereoKeys</a></code></li>
+              <li><code><a href="#TFAR_fnc_processPlayerPositions">TFAR_fnc_processPlayerPositions</a></code></li>
+              <li><code><a href="#TFAR_fnc_processRespawn">TFAR_fnc_processRespawn</a></code></li>
+              <li><code><a href="#TFAR_fnc_processSWChannelKeys">TFAR_fnc_processSWChannelKeys</a></code></li>
+              <li><code><a href="#TFAR_fnc_processSWCycleKeys">TFAR_fnc_processSWCycleKeys</a></code></li>
+              <li><code><a href="#TFAR_fnc_processSWStereoKeys">TFAR_fnc_processSWStereoKeys</a></code></li>
+              <li><code><a href="#TFAR_fnc_ProcessTangent">TFAR_fnc_ProcessTangent</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="R">R</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_radioReplaceProcess">TFAR_fnc_radioReplaceProcess</a></code></li>
+              <li><code><a href="#TFAR_fnc_radiosList">TFAR_fnc_radiosList</a></code></li>
+              <li><code><a href="#TFAR_fnc_radiosListSorted">TFAR_fnc_radiosListSorted</a></code></li>
+              <li><code><a href="#TFAR_fnc_radioToRequestCount">TFAR_fnc_radioToRequestCount</a></code></li>
+              <li><code><a href="#TFAR_fnc_removeEventHandler">TFAR_fnc_removeEventHandler</a></code></li>
+              <li><code><a href="#TFAR_fnc_requestRadios">TFAR_fnc_requestRadios</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="S">S</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_sendFrequencyInfo">TFAR_fnc_sendFrequencyInfo</a></code></li>
+              <li><code><a href="#TFAR_fnc_sendPlayerInfo">TFAR_fnc_sendPlayerInfo</a></code></li>
+              <li><code><a href="#TFAR_fnc_sendPlayerKilled">TFAR_fnc_sendPlayerKilled</a></code></li>
+              <li><code><a href="#TFAR_fnc_sendVersionInfo">TFAR_fnc_sendVersionInfo</a></code></li>
+              <li><code><a href="#TFAR_fnc_ServerInit">TFAR_fnc_ServerInit</a></code></li>
+              <li><code><a href="#TFAR_fnc_sessionTracker">TFAR_fnc_sessionTracker</a></code></li>
+              <li><code><a href="#TFAR_fnc_setActiveLrRadio">TFAR_fnc_setActiveLrRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_setActiveSwRadio">TFAR_fnc_setActiveSwRadio</a></code></li>
+              <li><code><a href="#TFAR_fnc_setAdditionalLrChannel">TFAR_fnc_setAdditionalLrChannel</a></code></li>
+              <li><code><a href="#TFAR_fnc_setAdditionalLrStereo">TFAR_fnc_setAdditionalLrStereo</a></code></li>
+              <li><code><a href="#TFAR_fnc_setAdditionalSwChannel">TFAR_fnc_setAdditionalSwChannel</a></code></li>
+              <li><code><a href="#TFAR_fnc_setAdditionalSwStereo">TFAR_fnc_setAdditionalSwStereo</a></code></li>
+              <li><code><a href="#TFAR_fnc_setChannelFrequency">TFAR_fnc_setChannelFrequency</a></code></li>
+              <li><code><a href="#TFAR_fnc_setChannelViaDialog">TFAR_fnc_setChannelViaDialog</a></code></li>
+              <li><code><a href="#TFAR_fnc_setLongRangeRadioFrequency">TFAR_fnc_setLongRangeRadioFrequency</a></code></li>
+              <li><code><a href="#TFAR_fnc_setLrChannel">TFAR_fnc_setLrChannel</a></code></li>
+              <li><code><a href="#TFAR_fnc_setLrFrequency">TFAR_fnc_setLrFrequency</a></code></li>
+              <li><code><a href="#TFAR_fnc_setLrRadioCode">TFAR_fnc_setLrRadioCode</a></code></li>
+              <li><code><a href="#TFAR_fnc_setLrSettings">TFAR_fnc_setLrSettings</a></code></li>
+              <li><code><a href="#TFAR_fnc_setLrSpeakers">TFAR_fnc_setLrSpeakers</a></code></li>
+              <li><code><a href="#TFAR_fnc_setLrStereo">TFAR_fnc_setLrStereo</a></code></li>
+              <li><code><a href="#TFAR_fnc_setLrVolume">TFAR_fnc_setLrVolume</a></code></li>
+              <li><code><a href="#TFAR_fnc_setPersonalRadioFrequency">TFAR_fnc_setPersonalRadioFrequency</a></code></li>
+              <li><code><a href="#TFAR_fnc_setRadioOwner">TFAR_fnc_setRadioOwner</a></code></li>
+              <li><code><a href="#TFAR_fnc_setSwChannel">TFAR_fnc_setSwChannel</a></code></li>
+              <li><code><a href="#TFAR_fnc_setSwFrequency">TFAR_fnc_setSwFrequency</a></code></li>
+              <li><code><a href="#TFAR_fnc_setSwRadioCode">TFAR_fnc_setSwRadioCode</a></code></li>
+              <li><code><a href="#TFAR_fnc_setSwSettings">TFAR_fnc_setSwSettings</a></code></li>
+              <li><code><a href="#TFAR_fnc_setSwSpeakers">TFAR_fnc_setSwSpeakers</a></code></li>
+              <li><code><a href="#TFAR_fnc_setSwStereo">TFAR_fnc_setSwStereo</a></code></li>
+              <li><code><a href="#TFAR_fnc_setSwVolume">TFAR_fnc_setSwVolume</a></code></li>
+              <li><code><a href="#TFAR_fnc_setVoiceVolume">TFAR_fnc_setVoiceVolume</a></code></li>
+              <li><code><a href="#TFAR_fnc_setVolumeViaDialog">TFAR_fnc_setVolumeViaDialog</a></code></li>
+              <li><code><a href="#TFAR_fnc_ShowHint">TFAR_fnc_ShowHint</a></code></li>
+              <li><code><a href="#TFAR_fnc_ShowRadioInfo">TFAR_fnc_ShowRadioInfo</a></code></li>
+              <li><code><a href="#TFAR_fnc_showRadioSpeakers">TFAR_fnc_showRadioSpeakers</a></code></li>
+              <li><code><a href="#TFAR_fnc_ShowRadioVolume">TFAR_fnc_ShowRadioVolume</a></code></li>
+              <li><code><a href="#TFAR_fnc_swRadioMenu">TFAR_fnc_swRadioMenu</a></code></li>
+              <li><code><a href="#TFAR_fnc_swRadioSubMenu">TFAR_fnc_swRadioSubMenu</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="T">T</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_TaskForceArrowheadRadioInit">TFAR_fnc_TaskForceArrowheadRadioInit</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="U">U</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_updateDDDialog">TFAR_fnc_updateDDDialog</a></code></li>
+              <li><code><a href="#TFAR_fnc_updateLRDialogToChannel">TFAR_fnc_updateLRDialogToChannel</a></code></li>
+              <li><code><a href="#TFAR_fnc_updateSWDialogToChannel">TFAR_fnc_updateSWDialogToChannel</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top">
+        <ul>
+          <li><strong><a name="V">V</a></strong>
+            <ul>
+              <li><code><a href="#TFAR_fnc_vehicleId">TFAR_fnc_vehicleId</a></code></li>
+              <li><code><a href="#TFAR_fnc_vehicleIsIsolatedAndInside">TFAR_fnc_vehicleIsIsolatedAndInside</a></code></li>
+              <li><code><a href="#TFAR_fnc_vehicleLr">TFAR_fnc_vehicleLr</a></code></li>
+            </ul>
+          </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<blockquote>
+  :exclamation:<strong>Please note</strong>, all functions are appended with a symbol that is not actually part of their names, and is meant only to denote authorship of each particular entry, the following way:
+  <ul>
+    <li><strong>ɠ</strong> – <a href="/CorruptedHeart">Garth de Wet</a>&nbsp;(L-H)</li>
+    <li><strong>ɱ</strong> – <a href="/michail-nikolaev">Michail Nikolaev</a>&nbsp;(NKey)</li>
+  </ul>
+</blockquote>
+<table border="1" width="100%">
+  <thead>
+    <tr>
+      <th scope="colgroup" colspan="2">
+        <a name="TFAR_fnc_activeLrRadio">TFAR_fnc_activeLrRadio</a>&nbsp;&nbsp;<sup>ɱ</sup>
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="2" align="center">
+        <sup>
+        Returns the active long range radio.
+        </sup>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" width="60%">
+        <strong><sub>Parameters</sub></strong>
+        <ol start="0">
+          <li><kbd>ARRAY</kbd> – active LR radio</li>
+        </ol>
+      </td>
+      <td valign="top" width="40%">
+        <strong><sub>Returns</sub></strong>
+        <ul><li>Nothing</li></ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<blockquote><strong>Example</strong><pre><code>_radio = call TFAR_fnc_activeLRRadio;</code></pre>
+</blockquote>
+<table border="1">
+  <thead>
+    <tr>
+      <th scope="colgroup" colspan="2">
+        <a name="TFAR_fnc_setLrSettings">TFAR_fnc_setLrSettings</a>&nbsp;&nbsp;<sup>ɠɱ</sup>
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="2" align="center">
+        <sup>
+        Saves the settings for the passed radio and broadcasts it to all clients and the server.
+        </sup>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" width="60%">
+        <strong><sub>Parameters</sub></strong>
+        <ol start="0">
+          <li><kbd>OBJECT</kbd> – radio object</li>
+          <li><kbd>STRING</kbd> – radio ID</li>
+          <li><kbd>ARRAY</kbd> – settings, usually acquired via <code>TFAR_fnc_getLrSettings</code> and then changed.</li>
+        </ol>
+      </td>
+      <td valign="top" width="40%">
+        <strong><sub>Returns</sub></strong>
+        <ul><li>Nothing</li></ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<blockquote><strong>Example</strong><pre><code>_settings = (call TFAR_fnc_activeLrRadio) call TFAR_fnc_getSwSettings;
+_settings set [0, 2]; // sets the active channel to 2
+[(call TFAR_fnc_activeLrRadio) select 0, (call TFAR_fnc_activeLrRadio) select 1, _settings] call TFAR_fnc_setLrSettings;</code></pre>
+</blockquote>
 
-## Functions
 
 #### <a name="TFAR_fnc_CopySettings">TFAR_fnc_CopySettings</a>
 
