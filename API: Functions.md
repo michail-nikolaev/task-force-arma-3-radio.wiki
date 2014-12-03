@@ -298,10 +298,10 @@
     <li><strong>ɱ</strong> – <a href="/michail-nikolaev">Michail Nikolaev</a>&nbsp;(NKey)</li>
   </ul>
 </blockquote>
-<table border="1" width="640px">
+<table border="1">
   <thead>
     <tr>
-      <th scope="colgroup" colspan="2" width="100%">
+      <th scope="colgroup" colspan="2" width="640px">
         <a name="TFAR_fnc_activeLrRadio">TFAR_fnc_activeLrRadio</a>&nbsp;&nbsp;<sup>ɱ</sup>
       </th>
     </tr>
@@ -330,10 +330,10 @@
 </table>
 <blockquote><strong>Example</strong><pre><code>_radio = call TFAR_fnc_activeLRRadio;</code></pre>
 </blockquote>
-<table border="1" width="640px">
+<table border="1">
   <thead>
     <tr>
-      <th scope="colgroup" colspan="2" width="100%">
+      <th scope="colgroup" colspan="2" width="640px">
         <a name="TFAR_fnc_setLrSettings">TFAR_fnc_setLrSettings</a>&nbsp;&nbsp;<sup>ɠɱ</sup>
       </th>
     </tr>
