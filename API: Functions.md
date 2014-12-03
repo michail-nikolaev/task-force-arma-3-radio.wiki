@@ -298,6 +298,8 @@
     <li><strong>ɱ</strong> – <a href="/michail-nikolaev">Michail Nikolaev</a>&nbsp;(NKey)</li>
   </ul>
 </blockquote>
+<!-- TOC ends here and actual CONTENT follows -->
+<h3>Alpha</h3>
 <table border="1">
   <thead>
     <tr>
@@ -318,18 +320,120 @@
       <td valign="top" width="60%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
-          <li><kbd>ARRAY</kbd> – active LR radio</li>
+          <li><kbd>NOTHING</kbd></li>
         </ol>
       </td>
       <td valign="top" width="40%">
         <strong><sub>Returns</sub></strong>
-        <ul><li>Nothing</li></ul>
+        <ul><li><kbd>ARRAY</kbd> – active LR radio.</li></ul>
       </td>
     </tr>
   </tbody>
 </table>
-<blockquote><strong>Example</strong><pre><code>_radio = call TFAR_fnc_activeLRRadio;</code></pre>
+<blockquote><strong>Example</strong><pre><code>_radio = call TFAR_fnc_activeLRRadio;</code></pre></blockquote>
+<table border="1">
+  <thead>
+    <tr>
+      <th scope="colgroup" colspan="2" width="640px">
+        <a name="TFAR_fnc_activeSwRadio">TFAR_fnc_activeSwRadio</a>&nbsp;&nbsp;<sup>ɱ</sup>
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="2" align="center">
+        <sup>
+        Returns the active shortwave radio.
+        </sup>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" width="60%">
+        <strong><sub>Parameters</sub></strong>
+        <ol start="0">
+          <li><kbd>NOTHING</kbd></li>
+        </ol>
+      </td>
+      <td valign="top" width="40%">
+        <strong><sub>Returns</sub></strong>
+        <ul><li><kbd>STRING</kbd> – active SW radio.</li></ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<blockquote><strong>Example</strong><pre><code>_radio = call TFAR_fnc_activeLRRadio;</code></pre></blockquote>
+<table border="1">
+  <thead>
+    <tr>
+      <th scope="colgroup" colspan="2" width="640px">
+        <a name="TFAR_fnc_addEventHandler">TFAR_fnc_addEventHandler</a>&nbsp;&nbsp;<sup>ɠ</sup>
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="2" align="center">
+        <sup>
+        Adds an eventhandler to the parsed unit unless the unit is null then fires globally.
+        </sup>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" width="60%">
+        <strong><sub>Parameters</sub></strong>
+        <ol start="0">
+          <li><kbd>STRING</kbd> – custom handler ID.</li>
+          <li><kbd>STRING</kbd> – event ID.</li>
+          <li><kbd>CODE</kbd> – code to execute when event is fired.</li>
+          <li><kbd>OBJECT</kbd> – unit to add the event to, <code>ObjNull</code> to add globally.</li>
+        </ol>
+      </td>
+      <td valign="top" width="40%">
+        <strong><sub>Returns</sub></strong>
+        <ul><li><kbd>NOTHING</kbd></li></ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<blockquote><strong>Example</strong><pre><code>["MyID", "OnSpeak", {
+_unit = _this select 0;
+_volume = _this select 1;
+hint format ["%1 is speaking %2", name _unit, _volume];
+}, player] call TFAR_fnc_addEventHandler;</code></pre>
 </blockquote>
+<h3>Bravo</h3>
+<table border="1">
+  <thead>
+    <tr>
+      <th scope="colgroup" colspan="2" width="640px">
+        <a name="TFAR_fnc_backpackLr">TFAR_fnc_backpackLr</a>&nbsp;&nbsp;<sup>ɱ</sup>
+      </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td colspan="2" align="center">
+        <sup>
+        Returns the backpack radio (if there is one)
+        </sup>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top" width="60%">
+        <strong><sub>Parameters</sub></strong>
+        <ol start="0">
+          <li><kbd>OBJECT</kbd> – unit.</li>
+        </ol>
+      </td>
+      <td valign="top" width="40%">
+        <strong><sub>Returns</sub></strong>
+        <ul><li><kbd>ARRAY</kbd> – manpack or empty array.</li></ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<blockquote><strong>Example</strong><pre><code>_radio = player call TFAR_fnc_backpackLR;</code></pre></blockquote>
+<h3>Charlie</h3>
 <table border="1">
   <thead>
     <tr>
@@ -350,8 +454,8 @@
       <td valign="top" width="60%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
-          <li><kbd>OBJECT</kbd> – radio object</li>
-          <li><kbd>STRING</kbd> – radio ID</li>
+          <li><kbd>OBJECT</kbd> – radio object.</li>
+          <li><kbd>STRING</kbd> – radio ID.</li>
           <li><kbd>ARRAY</kbd> – settings, usually acquired via <code>TFAR_fnc_getLrSettings</code> and then changed.</li>
         </ol>
       </td>
@@ -613,99 +717,6 @@ Initialises TFAR, server and client.
 ```
 Called by ArmA via functions library.
 ```
-
-
-
-#### <a name="TFAR_fnc_activeLrRadio">TFAR_fnc_activeLrRadio</a>
-
-**Author(s):**
-
-* [NKey](https://github.com/michail-nikolaev)
-
-**Parameters:** 
-
-* Nothing
-
-**Returns:**
-
- * ARRAY: Active LR radio
-
-
-**Description:**
-
-Returns the active LR radio.
-
-
-**Example:**
-
-```
-_radio = call TFAR_fnc_activeLRRadio;
-```
-
-
-
-#### <a name="TFAR_fnc_activeSwRadio">TFAR_fnc_activeSwRadio</a>
-
-**Author(s):**
-
-* [NKey](https://github.com/michail-nikolaev)
-
-**Parameters:** 
-
-* Nothing
-
-**Returns:**
-
- * STRING: Active SW radio
-
-
-**Description:**
-
-Returns the active SW radio.
-
-
-**Example:**
-
-```
-_radio = call TFAR_fnc_activeSwRadio;
-```
-
-
-
-#### <a name="TFAR_fnc_addEventHandler">TFAR_fnc_addEventHandler</a>
-
-**Author(s):**
-
-* [L-H](https://github.com/CorruptedHeart)
-
-**Parameters:** 
-
-* 0: STRING - ID for custom handler
-* 1: STRING - ID for event
-* 2: CODE - Code to execute when event is fired.
-* 3: OBJECT - Unit to add the event to, ObjNull to add globally.
-
-**Returns:**
-
- * NOTHING
-
-
-**Description:**
-
-Adds an eventhandler to the passed unit unless the unit is null then fires globally.
-
-
-**Example:**
-
-```
-["MyID", "OnSpeak", {
-_unit = _this select 0;
-_volume = _this select 1;
-hint format ["%1 is speaking %2", name _unit, _volume];
-}, player] call TFAR_fnc_addEventHandler;
-```
-
-
 
 #### <a name="TFAR_fnc_backpackLr">TFAR_fnc_backpackLr</a>
 
