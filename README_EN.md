@@ -167,6 +167,6 @@ If this plugin ever becomes popular, it would be great if we could avoid having 
 * [EvroMalarkey](http://forums.bistudio.com/member.php?104272-EvroMalarkey) ([GitHub](https://github.com/evromalarkey)) for translation into Czech.
 * [Tourorist](https://github.com/Tourorist) for help with documentation.
 * The development team of [RHS](http://www.rhsmods.org/), for their help with integration.
-* Everyone who made videos or wrote articles reviewing TFAR.
+* Everyone who made videos or wrote review articles.
 * All the players who use TFAR, especially those taking out their time to report bugs.
 * Sorry if I missed anyone out (let me know)!
