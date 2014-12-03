@@ -1,4 +1,4 @@
-<table border="1">
+<table border="1" width="100%">
   <caption>Index of API functions (128 entries)</caption>
   <thead>
     <tr>
@@ -22,7 +22,7 @@
   </thead>
   <tbody>
     <tr>
-      <td valign="top">
+      <td valign="top" width="100%">
         <ul>
           <li><strong><a name="A">A</a></strong>
             <ul>
