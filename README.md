@@ -59,7 +59,7 @@ Task Force Arma 3 Radio
 | :--- | :--- | :--- |
 | :radio: [AN/PRC-152](http://ru.wikipedia.org/wiki/AN/PRC-152)<br><sup>(командира)</sup>  | <span style="color:blue">Синие</span> | 30-512 МГц<br>/5 км |
 | :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)<br /><sup>(бойца)</sup> | <span style="color:blue">Синие</span> | 30-512 МГц<br>/2 км |
-| :radio: [RT-1523G (ASIP)](http://en.wikipedia.org/wiki/SINCGARS#Models)<br><sup>(дальней связи)</sup> | <span style="color:blue">Синие</span> | 30-87 МГц<br>/20 км<br><sup>(30 км для встроенной)</sup> |
+| :radio: [RT-1523G (ASIP)](//en.wikipedia.org/wiki/SINCGARS#Models)<br><sup>(дальней связи)</sup> | <span style="color:blue">Синие</span> | 30-87 МГц<br>/20 км<br><sup>(30 км для встроенной)</sup> |
 | :radio: [AN/ARC-210](http://www.rockwellcollins.com/~/media/Files/Unsecure/Products/Product%20Brochures/Communcation%20and%20Networks/Communication%20Radios/ARC-210%20Integrated%20Comm%20Systems%20white%20paper.aspx)<br><sup>(авиационная)</sup> | <span style="color:blue">Синие</span> | 30-87 МГц<br>/40 км |
 | :radio: [AN/PRC148-JEM](//en.wikipedia.org/wiki/AN/PRC-148#AN.2FPRC-148_JTRS_Enhanced_MBITR_.28JEM.29)<br><sup>(командира)</sup> | <span style="color:green">Независимые</span> | 30-512 МГц<br>/5 км | 
 | :radio: [AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html)<br><sup>(бойца)</sup> | <span style="color:green">Независимые</span> | 30-512 МГц<br>/2 км | 
@@ -159,6 +159,7 @@ Task Force Arma 3 Radio
 * [Gandi](http://forums.bistudio.com/member.php?111588-Gandi) за текстуры.
 * [Pixinger](/Pixinger) за помощь с [Зевсом](http://arma3.com/dlc/zeus).
 * [whoozle](/whoozle) за звуковой движок и помощь.
+* [MastersDisaster](//www.freesound.org/people/MastersDisaster/) за [звук переключателя](//www.freesound.org/people/MastersDisaster/sounds/218115/).
 * [CptDavo](http://forums.bistudio.com/member.php?75211-CptDavo) за помощь с текстурами.
 * [KoffeinFlummi](/KoffeinFlummi) за помощь с кодом.
 * [R.m.K Gandi](http://steamcommunity.com/profiles/76561197984744647/) за текстуры рюкзаков.
