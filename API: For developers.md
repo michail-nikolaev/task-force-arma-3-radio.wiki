@@ -1,5 +1,3 @@
-##API for addon creators
-
 ###Faction
 It is possible to set default radio classes for the soldiers of some faction.
 Example of config entries:
