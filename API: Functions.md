@@ -315,11 +315,11 @@
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>ARRAY</kbd> – active LR radio.</li></ul>
       </td>
@@ -342,11 +342,11 @@
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>STRING</kbd> – active SW radio.</li></ul>
       </td>
@@ -369,7 +369,7 @@
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – custom handler ID.</li>
@@ -378,7 +378,7 @@
           <li><kbd>OBJECT</kbd> – unit to add the event to, <code>ObjNull</code> to add globally.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -407,13 +407,13 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – unit.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>ARRAY</kbd> – manpack or empty array.</li></ul>
       </td>
@@ -437,13 +437,13 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – unit to calculate terrain interception with.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>NUMBER</kbd> – terrain Interception.</li></ul>
       </td>
@@ -466,14 +466,14 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>BOOLEAN</kbd> – whether the unit is isolated and inside a vehicle.</li>
           <li><kbd>NUMBER</kbd> – the eye depth.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – whether it is possible to speak.</li></ul>
       </td>
@@ -496,14 +496,14 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>NUMBER</kbd> – depth.</li>
           <li><kbd>BOOLEAN</kbd> – isolated and inside.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd></li></ul>
       </td>
@@ -526,7 +526,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – unit.</li>
@@ -535,7 +535,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
           <li><kbd>NUMBER</kbd> – depth.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd></li></ul>
       </td>
@@ -558,7 +558,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – unit.</li>
@@ -567,7 +567,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
           <li><kbd>NUMBER</kbd> – depth.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd></li></ul>
       </td>
@@ -590,11 +590,11 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>ARRAY</kbd> – CBA UI menu.</li></ul>
       </td>
@@ -617,14 +617,14 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>ARRAY</kbd> / <kbd>STRING</kbd> – source radio (SW/LR).</li>
           <li><kbd>ARRAY</kbd> / <kbd>STRING</kbd> – destination radio (SW/LR).</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -650,11 +650,11 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>NUMBER</kbd> – head direction azimuth.</li></ul>
       </td>
@@ -677,11 +677,11 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>OBJECT</kbd> – current unit.</li></ul>
       </td>
@@ -705,14 +705,14 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – unit.</li>
           <li><kbd>BOOLEAN</kbd> – is near player.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -735,7 +735,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – ID for event.</li>
@@ -743,7 +743,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
           <li><kbd>ANY</kbd> – parameters.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -766,7 +766,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd> – settings:
@@ -777,7 +777,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
           </li>
         </ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -820,7 +820,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>NUMBER</kbd> – channels.</li>
@@ -829,7 +829,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
           <li><kbd>NUMBER</kbd> – frequency round power.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>ARRAY</kbd> – frequencies for channels.</li></ul>
       </td>
@@ -855,11 +855,11 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>BOOLEAN</kbd> – (optional) <code>false</code> to generate settings without generating frequencies.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd> – settings:
@@ -895,11 +895,11 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>BOOLEAN</kbd> – (optional) <code>false</code> to generate settings without generating frequencies.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd> – settings:
@@ -936,7 +936,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd> – radio:
@@ -947,7 +947,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
           </li>
         </ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>NUMBER</kbd> – channel.</li></ul>
       </td>
@@ -970,7 +970,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd> – radio:
@@ -981,7 +981,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
           </li>
         </ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul>
           <li><kbd>NUMBER</kbd> – stereo settings:
@@ -1012,11 +1012,11 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>STRING</kbd> – radio class name.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>NUMBER</kbd> – channel.</li></ul>
       </td>
@@ -1039,11 +1039,11 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li><kbd>ARRAY</kbd> – radio class name.</ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul>
           <li><kbd>NUMBER</kbd> – stereo settings:
@@ -1074,11 +1074,11 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>OBJECT</kbd> / <kbd>STRING</kbd> – radio.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>STRING</kbd> – frequency.</li></ul>
       </td>
@@ -1104,7 +1104,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – item class name.</li>
@@ -1112,7 +1112,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
           <li><kbd>ANYTHING</kbd> – (optional) default.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>NUMBER</kbd> / <kbd>TEXT</kbd> – result.</li></ul>
       </td>
@@ -1135,7 +1135,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd> – radio:
@@ -1146,7 +1146,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
           </li>
         </ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul>
           <li><kbd>NUMBER</kbd> – stereo settings:
@@ -1177,11 +1177,11 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>STRING</kbd> – radio class name.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul>
           <li><kbd>NUMBER</kbd> – stereo settings:
@@ -1212,11 +1212,11 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd>
@@ -1248,7 +1248,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd> – radio:
@@ -1259,7 +1259,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
           </li>
         </ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>NUMBER</kbd> – channel.</li></ul>
       </td>
@@ -1282,7 +1282,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd> – radio:
@@ -1293,7 +1293,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
           </li>
         </ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>NUMBER</kbd> – frequency.</li></ul>
       </td>
@@ -1316,11 +1316,11 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>OBJECT</kbd> – radio.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>STRING</kbd> – encryption code.</li></ul>
       </td>
@@ -1338,14 +1338,14 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
   </thead>
   <tbody>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – manpack/vehicle.</li>
           <li><kbd>STRING</kbd> – property name.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>NUMBER</kbd> / <kbd>TEXT</kbd> – value of property.</li></ul>
       </td>
@@ -1368,14 +1368,14 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – radio.</li>
           <li><kbd>STRING</kbd> – radio qualifier.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>ARRAY</kbd> – settings.</li></ul>
       </td>
@@ -1398,7 +1398,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd> – radio:
@@ -1409,7 +1409,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
           </li>
         </ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – speakers or headphones.</li></ul>
       </td>
@@ -1432,7 +1432,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd> – radio:
@@ -1443,7 +1443,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
           </li>
         </ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul>
           <li><kbd>NUMBER</kbd> – stereo settings:
@@ -1474,7 +1474,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd> – radio:
@@ -1485,7 +1485,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
           </li>
         </ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>NUMBER</kbd> – volume; range: <kbd>0,10</kbd>.</li></ul>
       </td>
@@ -1508,11 +1508,11 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>STRING</kbd> – radio class name.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>STRING</kbd> – UID of owner of radio.</li></ul>
       </td>
@@ -1535,7 +1535,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>SIDE</kbd> – side.</li>
@@ -1548,7 +1548,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
           </li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>STRING</kbd> / <kbd>OBJECT</kbd> – default radio.</li></ul>
       </td>
@@ -1573,11 +1573,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>STRING</kbd> – radio class name.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>NUMBER</kbd> – channel.</li></ul>
       </td>
@@ -1600,11 +1600,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li><kbd>STRING</kbd> – radio class name.</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>NUMBER</kbd> – frequency.</li></ul>
       </td>
@@ -1627,11 +1627,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>STRING</kbd> – radio class name.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>STRING</kbd> – encryption code.</li></ul>
       </td>
@@ -1654,11 +1654,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>STRING</kbd> – radio class name.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>ARRAY</kbd> – settings.</li></ul>
       </td>
@@ -1681,11 +1681,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>STRING</kbd> – radio class name.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – speakers or headphones.</li></ul>
       </td>
@@ -1708,11 +1708,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>STRING</kbd> – radio class name.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul>
           <li><kbd>NUMBER</kbd> – stereo settings:
@@ -1743,11 +1743,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>STRING</kbd> – radio class name.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>NUMBER</kbd> – volume; range: <kbd>0,10</kbd>.</li></ul>
       </td>
@@ -1770,11 +1770,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>STRING</kbd> – name of channel.</li></ul>
       </td>
@@ -1797,11 +1797,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>STRING</kbd> – name of server.</li></ul>
       </td>
@@ -1841,11 +1841,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>OBJECT</kbd> – vehicle.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>SIDE</kbd> – side of vehicle.</li></ul>
       </td>
@@ -1869,11 +1869,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>OBJECT</kbd> – vehicle to check.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – <code>true</code> / <code>false</code>.</li></ul>
       </td>
@@ -1896,11 +1896,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd></li></ul>
       </td>
@@ -1923,11 +1923,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd></li></ul>
       </td>
@@ -1950,11 +1950,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd></li></ul>
       </td>
@@ -2043,11 +2043,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li><kbd>OBJECT</kbd> – unit to check.</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – is unit a forced curator.</li></ul>
       </td>
@@ -2070,11 +2070,11 @@ _defaultRiflemanRadio = [side player, 2] call TFAR_fnc_getSideRadio;</code></pre
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>STRING</kbd> – radio class name.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – <code>true</code> if prototype, <code>false</code> if actual radio.</li></ul>
       </td>
@@ -2099,11 +2099,11 @@ hint "Prototype";
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>STRING</kbd> – radio class name.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd></li></ul>
       </td>
@@ -2126,14 +2126,14 @@ hint "Prototype";
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – radio class name.</li>
           <li><kbd>STRING</kbd> – radio class name.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – same parent radio.</li></ul>
       </td>
@@ -2158,13 +2158,13 @@ hint "same parent radio";
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – unit.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – if the unit is speaking.</li></ul>
       </td>
@@ -2191,11 +2191,11 @@ hint "You are speaking";
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – enabled or not.</li></ul>
       </td>
@@ -2218,13 +2218,13 @@ hint "You are speaking";
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – the vehicle.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd></li></ul>
       </td>
@@ -2248,7 +2248,7 @@ hint "You are speaking";
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – unit.</li>
@@ -2256,7 +2256,7 @@ hint "You are speaking";
           <li><kbd>STRING</kbd> – unit name.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd></li></ul>
       </td>
@@ -2295,13 +2295,13 @@ hint "You are speaking";
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>NUMBER</kbd> – channel; range: <kbd>0,8</kbd>.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – if the event was handled by this function.</li></ul>
       </td>
@@ -2324,13 +2324,13 @@ hint "You are speaking";
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – direction to cycle; values: <kbd>next</kbd> / <kbd>prev</kbd>.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – if the event was handled or not.</li></ul>
       </td>
@@ -2353,7 +2353,7 @@ hint "You are speaking";
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>NUMBER</kbd> – stereo settings:
@@ -2365,7 +2365,7 @@ hint "You are speaking";
           </li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – if handled or not.</li></ul>
       </td>
@@ -2422,13 +2422,13 @@ hint "You are speaking";
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>NUMBER</kbd> – channel; range: <kbd>0,7</kbd>.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – if the event was handled by this function.</li></ul>
       </td>
@@ -2451,13 +2451,13 @@ hint "You are speaking";
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – direction to cycle; values: <kbd>next</kbd> / <kbd>prev</kbd>.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – if the event was handled or not.</li></ul>
       </td>
@@ -2480,7 +2480,7 @@ hint "You are speaking";
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>NUMBER</kbd> – stereo settings:
@@ -2492,7 +2492,7 @@ hint "You are speaking";
           </li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – if handled or not.</li></ul>
       </td>
@@ -2515,7 +2515,7 @@ hint "You are speaking";
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – hint text.</li>
@@ -2523,7 +2523,7 @@ hint "You are speaking";
           <li><kbd>NUMBER</kbd> – (optional) hint display time.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -2568,11 +2568,11 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>OBJECT</kbd> – unit.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>ARRAY</kbd> – list of the player's SW radios.</li></ul>
       </td>
@@ -2595,11 +2595,11 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>OBJECT</kbd> – unit.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>ARRAY</kbd> – radio list sorted.</li></ul>
       </td>
@@ -2622,11 +2622,11 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>BOOLEAN</kbd> – regardless of whether the radio is prototype or not, return it as a radio to be replaced.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>ARRAY</kbd> – list of all radio classes to be replaced.</li></ul>
       </td>
@@ -2649,7 +2649,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – custom handler ID.</li>
@@ -2657,7 +2657,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
           <li><kbd>OBJECT</kbd> – unit to add the event to; <code>ObjNull</code> to add globally.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing.</li></ul>
       </td>
@@ -2715,7 +2715,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – unit.</li>
@@ -2723,7 +2723,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
           <li><kbd>STRING</kbd> – unit name.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing.</li></ul>
       </td>
@@ -2746,11 +2746,11 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>OBJECT</kbd> – unit that was killed.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing.</li></ul>
       </td>
@@ -2824,7 +2824,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd> – settings:
@@ -2835,7 +2835,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
           </li>
         </ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -2858,11 +2858,11 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0"><li><kbd>STRING</kbd> – radio ID.</li></ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -2885,7 +2885,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – radio object.</li>
@@ -2893,7 +2893,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
           <li><kbd>NUMBER</kbd> – channel; range: <kbd>0,8</kbd>.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -2916,7 +2916,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – radio object.</li>
@@ -2930,7 +2930,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
           </li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -2953,14 +2953,14 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – radio class name.</li>
           <li><kbd>NUMBER</kbd> – channel.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -2983,7 +2983,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – radio.</li>
@@ -2996,7 +2996,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
           </li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3019,7 +3019,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> / <kbd>STRING</kbd> – radio.</li>
@@ -3027,7 +3027,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
           <li><kbd>STRING</kbd> – frequency.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3053,7 +3053,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>NUMBER</kbd> – mouse button pressed; range: <kbd>0,1</kbd>.</li>
@@ -3061,7 +3061,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
           <li><kbd>STRING</kbd> – (optional) update formatting.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3087,13 +3087,13 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – frequency.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3116,7 +3116,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – radio object.</li>
@@ -3124,7 +3124,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
           <li><kbd>NUMBER</kbd> – channel; range: <kbd>0,8</kbd>.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3147,7 +3147,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – radio object.</li>
@@ -3155,7 +3155,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
           <li><kbd>NUMBER</kbd> – frequency.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3195,7 +3195,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – radio object.</li>
@@ -3203,7 +3203,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
           <li><kbd>ARRAY</kbd> – settings, usually acquired via <code>TFAR_fnc_getLrSettings</code> and then changed.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3228,14 +3228,14 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – radio object.</li>
           <li><kbd>STRING</kbd> – radio ID.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3258,7 +3258,7 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – radio object.</li>
@@ -3272,7 +3272,7 @@ _settings set [0, 2]; // sets the active channel to 2
           </li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3295,7 +3295,7 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – radio object.</li>
@@ -3303,7 +3303,7 @@ _settings set [0, 2]; // sets the active channel to 2
           <li><kbd>NUMBER</kbd> – volume; range: <kbd>0,10</kbd>.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3326,13 +3326,13 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – frequency.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3355,7 +3355,7 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – radio class name.</li>
@@ -3363,7 +3363,7 @@ _settings set [0, 2]; // sets the active channel to 2
           <li><kbd>BOOLEAN</kbd> – local only.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3386,14 +3386,14 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – radio class name.</li>
           <li><kbd>NUMBER</kbd> – channel.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3416,14 +3416,14 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – radio class name.</li>
           <li><kbd>STRING</kbd> – frequency.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3446,14 +3446,14 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – radio class name.</li>
           <li><kbd>STRING</kbd> – encryption code.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3476,7 +3476,7 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – radio class name.</li>
@@ -3484,7 +3484,7 @@ _settings set [0, 2]; // sets the active channel to 2
           <li><kbd>BOOLEAN</kbd> – set local only.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3509,13 +3509,13 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – radio.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3538,7 +3538,7 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – radio object.</li>
@@ -3552,7 +3552,7 @@ _settings set [0, 2]; // sets the active channel to 2
           </li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3575,14 +3575,14 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – radio.</li>
           <li><kbd>NUMBER</kbd> – volume; range: <kbd>0,10</kbd>.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3605,13 +3605,13 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>NUMBER</kbd> – volume; range: <kbd>0,TF_max_voice_volume</kbd>.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3634,14 +3634,14 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>NUMBER</kbd> – mouse button pressed; range: <kbd>0,1</kbd>.</li>
           <li><kbd>BOOLEAN</kbd> – LR radio.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3667,14 +3667,14 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – text to display.</li>
           <li><kbd>NUMBER</kbd> – time to display; <kbd>-1</kbd> for infinite.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3698,14 +3698,14 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> / <kbd>STRING</kbd> – radio.</li>
           <li><kbd>BOOLEAN</kbd> – is LR radio.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3726,14 +3726,14 @@ _settings set [0, 2]; // sets the active channel to 2
   </thead>
   <tbody>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> / <kbd>STRING</kbd> – radio.</li>
           <li><kbd>BOOLEAN</kbd> – (optional) DD radio.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3756,14 +3756,14 @@ _settings set [0, 2]; // sets the active channel to 2
   </thead>
   <tbody>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> / <kbd>STRING</kbd> – radio.</li>
           <li><kbd>BOOLEAN</kbd> – (optional) DD radio.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3791,11 +3791,11 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>ARRAY</kbd></li></ul>
       </td>
@@ -3818,11 +3818,11 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>ARRAY</kbd> – CBA UI menu.</li></ul>
       </td>
@@ -3881,13 +3881,13 @@ _settings set [0, 2]; // sets the active channel to 2
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – (optional) format to display channel with; requires <code>%1</code>.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3913,13 +3913,13 @@ call TFAR_fnc_updateLRDialogToChannel;
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>STRING</kbd> – (optional) format to display channel with; requires <code>%1</code>.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li>Nothing</li></ul>
       </td>
@@ -3946,13 +3946,13 @@ call TFAR_fnc_updateSWDialogToChannel;
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – the unit to check.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>STRING</kbd> – NetworkID, turned out.</li></ul>
       </td>
@@ -3975,13 +3975,13 @@ call TFAR_fnc_updateSWDialogToChannel;
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – the unit to check.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul><li><kbd>BOOLEAN</kbd> – <code>true</code> if isolated and not turned out, <code>false</code> if turned out or vehicle is not isolated.</li></ul>
       </td>
@@ -4004,13 +4004,13 @@ call TFAR_fnc_updateSWDialogToChannel;
       </td>
     </tr>
     <tr>
-      <td valign="top" width="60%">
+      <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>OBJECT</kbd> – unit.</li>
         </ol>
       </td>
-      <td valign="top" width="40%">
+      <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
         <ul>
           <li><kbd>ARRAY</kbd>
