@@ -348,10 +348,10 @@
     </tr>
     <tr>
       <td valign="top">:black_small_square:
-        <em>faction class</em><code>_backpack_tf_faction_radio</code>
+        <ins>faction class</ins><code>_backpack_tf_faction_radio</code>
         <ul>
           <li>
-            Overwrites the long range radio class for a faction. To get "<em>faction class</em>" — use the <code><a href="//community.bistudio.com/wiki/faction">faction</a></code> command.
+            Overwrites the long range radio class for a faction. To get "faction class" — use the <code><a href="//community.bistudio.com/wiki/faction">faction</a></code> command.
           </li>
         </ul>
       </td>
@@ -361,10 +361,10 @@
     </tr>
     <tr>
       <td valign="top">:black_small_square:
-        <em>faction class</em><code>_personal_tf_faction_radio</code>
+        <ins>faction class</ins><code>_personal_tf_faction_radio</code>
         <ul>
           <li>
-            Overwrites the commander radio class for a faction. To get "<em>faction class</em>" — use the <code>faction</code> command.
+            Overwrites the commander radio class for a faction. To get "faction class" — use the <code>faction</code> command.
           </li>
         </ul>
       </td>
@@ -374,10 +374,10 @@
     </tr>
     <tr>
       <td valign="top">:black_small_square:
-        <em>faction class</em><code>_rifleman_tf_faction_radio</code>
+        <ins>faction class</ins><code>_rifleman_tf_faction_radio</code>
         <ul>
           <li>
-            Overwrites the squadmate radio class for a faction. To get "<em>faction class</em>" — use the <code>faction</code> command.
+            Overwrites the squadmate radio class for a faction. To get "faction class" — use the <code>faction</code> command.
           </li>
         </ul>
       </td>
@@ -387,10 +387,10 @@
     </tr>
     <tr>
       <td valign="top">:black_small_square:
-        <em>faction class</em><code>_airborne_tf_faction_radio</code>
+        <ins>faction class</ins><code>_airborne_tf_faction_radio</code>
         <ul>
           <li>
-            Overwrites the airborne radio class for a faction. To get "<em>faction class</em>" — use the <code>faction</code> command.
+            Overwrites the airborne radio class for a faction. To get "faction class" — use the <code>faction</code> command.
           </li>
         </ul>
       </td>
