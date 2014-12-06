@@ -348,10 +348,10 @@
     </tr>
     <tr>
       <td valign="top">:black_small_square:
-        <em>класс фракции</em><code>_backpack_tf_faction_radio</code>
+        <ins>класс фракции</ins><code>_backpack_tf_faction_radio</code>
         <ul>
           <li>
-            Переопределяет рацию дальней связи под фракцию. Для того, чтобы получить «<em>класс фракции</em>» — пользуйтесь командой <code><a href="//community.bistudio.com/wiki/faction">faction</a></code>.
+            Переопределяет рацию дальней связи под фракцию. Для того, чтобы получить «класс фракции» — используйте команду <code><a href="//community.bistudio.com/wiki/faction">faction</a></code>.
           </li>
         </ul>
       </td>
@@ -361,10 +361,10 @@
     </tr>
     <tr>
       <td valign="top">:black_small_square:
-        <em>класс фракции</em><code>_personal_tf_faction_radio</code>
+        <ins>класс фракции</ins><code>_personal_tf_faction_radio</code>
         <ul>
           <li>
-            Переопределяет персональную рацию командира под фракцию. Для того, чтобы получить «<em>класс фракции</em>» — пользуйтесь командой <code>faction</code>.
+            Переопределяет персональную рацию командира под фракцию. Для того, чтобы получить «класс фракции» — используйте команду <code>faction</code>.
           </li>
         </ul>
       </td>
@@ -374,10 +374,10 @@
     </tr>
     <tr>
       <td valign="top">:black_small_square:
-        <em>класс фракции</em><code>_rifleman_tf_faction_radio</code>
+        <ins>класс фракции</ins><code>_rifleman_tf_faction_radio</code>
         <ul>
           <li>
-            Переопределяет личную рацию бойца под фракцию. Для того, чтобы получить «<em>класс фракции</em>» — пользуйтесь командой <code>faction</code>.
+            Переопределяет личную рацию бойца под фракцию. Для того, чтобы получить «класс фракции» — используйте команду <code>faction</code>.
           </li>
         </ul>
       </td>
@@ -387,10 +387,10 @@
     </tr>
     <tr>
       <td valign="top">:black_small_square:
-        <em>класс фракции</em><code>_airborne_tf_faction_radio</code>
+        <ins>класс фракции</ins><code>_airborne_tf_faction_radio</code>
         <ul>
           <li>
-            Переопределяет авиационную рацию под фракцию. Для того, чтобы получить «<em>класс фракции</em>» — пользуйтесь командой <code>faction</code>.
+            Переопределяет авиационную рацию под фракцию. Для того, чтобы получить «класс фракции» — используйте команду <code>faction</code>.
           </li>
         </ul>
       </td>
