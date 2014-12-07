@@ -311,7 +311,7 @@
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Returns the active long range radio.</sup>
+        <sup>Returns the active LR radio.</sup>
       </td>
     </tr>
     <tr>
@@ -338,7 +338,7 @@
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Returns the active shortwave radio.</sup>
+        <sup>Returns the active SW radio.</sup>
       </td>
     </tr>
     <tr>
@@ -375,7 +375,7 @@
           <li><kbd>STRING</kbd> – custom handler ID.</li>
           <li><kbd>STRING</kbd> – event ID.</li>
           <li><kbd>CODE</kbd> – code to execute when event is fired.</li>
-          <li><kbd>OBJECT</kbd> – unit to add the event to, <code>ObjNull</code> to add globally.</li>
+          <li><kbd>OBJECT</kbd> – unit to add the event to; <code>ObjNull</code> to add globally.</li>
         </ol>
       </td>
       <td valign="top" width="50%">
@@ -433,19 +433,19 @@ hint format ["%1 is speaking %2", name _unit, _volume];
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Calculates the terrain interception between the player and the passed unit.</sup>
+        <sup>Calculates the terrain interference between the player and the passed unit.</sup>
       </td>
     </tr>
     <tr>
       <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
-          <li><kbd>OBJECT</kbd> – unit to calculate terrain interception with.</li>
+          <li><kbd>OBJECT</kbd> – unit to calculate terrain interference with.</li>
         </ol>
       </td>
       <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
-        <ul><li><kbd>NUMBER</kbd> – terrain Interception.</li></ul>
+        <ul><li><kbd>NUMBER</kbd> – terrain interference.</li></ul>
       </td>
     </tr>
   </tbody>
@@ -462,7 +462,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Tests whether it would be possible to speak at the given eye height and whether the unit is within an isolated vehicle.</sup>
+        <sup>Tests whether it is possible to speak at the given eye height, and if the unit is within an isolated vehicle.</sup>
       </td>
     </tr>
     <tr>
@@ -586,7 +586,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Returns a sub menu for radio settings copying.</sup>
+        <sup>Returns a submenu for radio settings copying.</sup>
       </td>
     </tr>
     <tr>
@@ -620,8 +620,8 @@ hint format ["%1 is speaking %2", name _unit, _volume];
       <td valign="top" width="50%">
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
-          <li><kbd>ARRAY</kbd> / <kbd>STRING</kbd> – source radio (SW/LR).</li>
-          <li><kbd>ARRAY</kbd> / <kbd>STRING</kbd> – destination radio (SW/LR).</li>
+          <li><kbd>ARRAY</kbd> / <kbd>STRING</kbd> – source (SW / LR).</li>
+          <li><kbd>ARRAY</kbd> / <kbd>STRING</kbd> – target (SW / LR).</li>
         </ol>
       </td>
       <td valign="top" width="50%">
@@ -646,7 +646,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Returns current direction of players head.</sup>
+        <sup>Returns current facing diration of player.</sup>
       </td>
     </tr>
     <tr>
@@ -673,7 +673,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Return current player unit (player or remote controlled by Zeus).</sup>
+        <sup>Return current player unit (player- or remote-controlled by Zeus).</sup>
       </td>
     </tr>
     <tr>
@@ -731,7 +731,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Fires all eventhandlers associated with the passed unit.</sup>
+        <sup>Fires all event handlers associated with the passed unit.</sup>
       </td>
     </tr>
     <tr>
@@ -798,7 +798,7 @@ hint format ["%1 is speaking %2", name _unit, _volume];
     <tr>
       <td colspan="2" align="center">
         <sup>
-        Generate diver radio frequency.
+        Generates frequency for diver radio.
         </sup>
       </td>
     </tr>
@@ -824,8 +824,8 @@ hint format ["%1 is speaking %2", name _unit, _volume];
         <strong><sub>Parameters</sub></strong>
         <ol start="0">
           <li><kbd>NUMBER</kbd> – channels.</li>
-          <li><kbd>NUMBER</kbd> – maximum value of frequency.</li>
-          <li><kbd>NUMBER</kbd> – minimum value of frequency.</li>
+          <li><kbd>NUMBER</kbd> – MAX freq value.</li>
+          <li><kbd>NUMBER</kbd> – MIN freq value.</li>
           <li><kbd>NUMBER</kbd> – frequency round power.</li>
         </ol>
       </td>
@@ -851,7 +851,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Generates settings for the long range radio.</sup>
+        <sup>Generates settings for the LR radio.</sup>
       </td>
     </tr>
     <tr>
@@ -864,13 +864,13 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
         <ul>
           <li><kbd>ARRAY</kbd> – settings:
             <ul>
-              <li>0.<kbd>NUMBER</kbd> – active channel.</li>
+              <li>0.<kbd>NUMBER</kbd> – active channel (CH).</li>
               <li>1.<kbd>NUMBER</kbd> – volume.</li>
-              <li>2.<kbd>ARRAY</kbd> – frequencies for channels.</li>
-              <li>3.<kbd>NUMBER</kbd> – stereo setting.</li>
+              <li>2.<kbd>ARRAY</kbd> – CH freqs.</li>
+              <li>3.<kbd>NUMBER</kbd> – stereo (S) setting.</li>
               <li>4.<kbd>STRING</kbd> – encryption code.</li>
-              <li>5.<kbd>NUMBER</kbd> – additional active channel.</li>
-              <li>6.<kbd>NUMBER</kbd> – additional active channel stereo mode.</li>
+              <li>5.<kbd>NUMBER</kbd> – ADDL active CH.</li>
+              <li>6.<kbd>NUMBER</kbd> – ADDL active CH (S).</li>
               <li>7.<kbd>NUMBER</kbd> – speaker mode.</li>
             </ul>
           </li>
@@ -891,7 +891,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Generates settings for the shortwave radio.</sup>
+        <sup>Generates settings for the SW radio.</sup>
       </td>
     </tr>
     <tr>
@@ -904,13 +904,13 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
         <ul>
           <li><kbd>ARRAY</kbd> – settings:
             <ul>
-              <li>0.<kbd>NUMBER</kbd> – active channel.</li>
+              <li>0.<kbd>NUMBER</kbd> – active channel (CH).</li>
               <li>1.<kbd>NUMBER</kbd> – volume.</li>
-              <li>2.<kbd>ARRAY</kbd> – frequencies for channels.</li>
-              <li>3.<kbd>NUMBER</kbd> – stereo setting.</li>
+              <li>2.<kbd>ARRAY</kbd> – CH freqs.</li>
+              <li>3.<kbd>NUMBER</kbd> – stereo (S) setting.</li>
               <li>4.<kbd>STRING</kbd> – encryption code.</li>
-              <li>5.<kbd>NUMBER</kbd> – additional active channel.</li>
-              <li>6.<kbd>NUMBER</kbd> – additional active channel stereo mode.</li>
+              <li>5.<kbd>NUMBER</kbd> – ADDL active CH.</li>
+              <li>6.<kbd>NUMBER</kbd> – ADDL active CH (S).</li>
               <li>7.<kbd>OBJECT</kbd> – owner.</li>
               <li>8.<kbd>NUMBER</kbd> – speaker mode.</li>
             </ul>
@@ -1100,7 +1100,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Gets a config property (<code>getNumber</code> / <code>getText</code>). Only works for <code>CfgVehicles</code>.</sup>
+        <sup>Gets a config property – <code>getNumber</code> / <code>getText</code>. Only works for <code>CfgVehicles</code>.</sup>
       </td>
     </tr>
     <tr>
@@ -1504,7 +1504,7 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Gets the owner of a shortwave radio.</sup>
+        <sup>Gets the owner of a SW radio.</sup>
       </td>
     </tr>
     <tr>
@@ -1541,9 +1541,9 @@ _sw_frequencies = [TF_MAX_CHANNELS,TF_MAX_SW_FREQ,TF_MIN_SW_FREQ,TF_FREQ_ROUND_P
           <li><kbd>SIDE</kbd> – side.</li>
           <li><kbd>NUMBER</kbd> – radio type:
             <ul>
-              <li><kbd>0</kbd> – long range (LR).</li>
-              <li><kbd>1</kbd> – shortwave (SW).</li>
-              <li><kbd>2</kbd> – rifleman (squadmate).</li>
+              <li><kbd>0</kbd> – LR.</li>
+              <li><kbd>1</kbd> – SW.</li>
+              <li><kbd>2</kbd> – Rifleman.</li>
             </ul>
           </li>
         </ol>
@@ -2291,7 +2291,7 @@ hint "You are speaking";
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Switches the active long range radio to the passed channel.</sup>
+        <sup>Switches the active LR radio to the passed channel.</sup>
       </td>
     </tr>
     <tr>
@@ -2303,7 +2303,7 @@ hint "You are speaking";
       </td>
       <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
-        <ul><li><kbd>BOOLEAN</kbd> – if the event was handled by this function.</li></ul>
+        <ul><li><kbd>BOOLEAN</kbd> – the event handled or not.</li></ul>
       </td>
     </tr>
   </tbody>
@@ -2320,7 +2320,7 @@ hint "You are speaking";
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Allows rotating through the list of long range radios with keys.</sup>
+        <sup>Allows rotating through the list of LR radios with keys.</sup>
       </td>
     </tr>
     <tr>
@@ -2332,7 +2332,7 @@ hint "You are speaking";
       </td>
       <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
-        <ul><li><kbd>BOOLEAN</kbd> – if the event was handled or not.</li></ul>
+        <ul><li><kbd>BOOLEAN</kbd> – the event handled or not.</li></ul>
       </td>
     </tr>
   </tbody>
@@ -2349,7 +2349,7 @@ hint "You are speaking";
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Switches the long range stereo setting on the active LR radio.</sup>
+        <sup>Switches the LR stereo setting on the active LR radio.</sup>
       </td>
     </tr>
     <tr>
@@ -2367,7 +2367,7 @@ hint "You are speaking";
       </td>
       <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
-        <ul><li><kbd>BOOLEAN</kbd> – if handled or not.</li></ul>
+        <ul><li><kbd>BOOLEAN</kbd> – the event handled or not.</li></ul>
       </td>
     </tr>
   </tbody>
@@ -2384,7 +2384,7 @@ hint "You are speaking";
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Process select player positions on each call and sends them to the plugin.</sup>
+        <sup>Processes positions of select players on each call and sends them to the plugin.</sup>
       </td>
     </tr>
   </tbody>
@@ -2418,7 +2418,7 @@ hint "You are speaking";
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Switches the active shortwave radio to the passed channel.</sup>
+        <sup>Switches the active SW radio to the passed channel.</sup>
       </td>
     </tr>
     <tr>
@@ -2430,7 +2430,7 @@ hint "You are speaking";
       </td>
       <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
-        <ul><li><kbd>BOOLEAN</kbd> – if the event was handled by this function.</li></ul>
+        <ul><li><kbd>BOOLEAN</kbd> – the event handled or not.</li></ul>
       </td>
     </tr>
   </tbody>
@@ -2459,7 +2459,7 @@ hint "You are speaking";
       </td>
       <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
-        <ul><li><kbd>BOOLEAN</kbd> – if the event was handled or not.</li></ul>
+        <ul><li><kbd>BOOLEAN</kbd> – the event handled or not.</li></ul>
       </td>
     </tr>
   </tbody>
@@ -2476,7 +2476,7 @@ hint "You are speaking";
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Switches the shortwave stereo setting on the active SW radio.</sup>
+        <sup>Switches the SW stereo setting on the active SW radio.</sup>
       </td>
     </tr>
     <tr>
@@ -2494,7 +2494,7 @@ hint "You are speaking";
       </td>
       <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
-        <ul><li><kbd>BOOLEAN</kbd> – if handled or not.</li></ul>
+        <ul><li><kbd>BOOLEAN</kbd> – the event handled or not.</li></ul>
       </td>
     </tr>
   </tbody>
@@ -2564,7 +2564,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>List of all shortwave radios on current player.</sup>
+        <sup>List of all SW radios on current player.</sup>
       </td>
     </tr>
     <tr>
@@ -2574,7 +2574,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
       </td>
       <td valign="top" width="50%">
         <strong><sub>Returns</sub></strong>
-        <ul><li><kbd>ARRAY</kbd> – list of the player's SW radios.</li></ul>
+        <ul><li><kbd>ARRAY</kbd> – list of player's SW radios.</li></ul>
       </td>
     </tr>
   </tbody>
@@ -2591,7 +2591,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Sorts the shortwave radio list alphabetically.</sup>
+        <sup>Sorts the SW radio list alphabetically.</sup>
       </td>
     </tr>
     <tr>
@@ -2820,7 +2820,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Sets the active long range radio to the passed radio.</sup>
+        <sup>Sets the active LR radio to the passed radio.</sup>
       </td>
     </tr>
     <tr>
@@ -2854,7 +2854,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Sets the active shortwave radio.</sup>
+        <sup>Sets the active SW radio.</sup>
       </td>
     </tr>
     <tr>
@@ -2979,7 +2979,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Sets the stereo setting for additional channel of the shortwave radio.</sup>
+        <sup>Sets the stereo setting for additional channel of the SW radio.</sup>
       </td>
     </tr>
     <tr>
@@ -3083,7 +3083,7 @@ call TFAR_fnc_getLrRadioProperty) * (call TFAR_fnc_getTransmittingDistanceMultip
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Sets the frequency for the active channel on the active long range radio.</sup>
+        <sup>Sets the frequency for the active channel on the active LR radio.</sup>
       </td>
     </tr>
     <tr>
@@ -3322,7 +3322,7 @@ _settings set [0, 2]; // sets the active channel to 2
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Sets the frequency for the active shortwave radio to passed frequency.</sup>
+        <sup>Sets the frequency for the active SW radio to passed frequency.</sup>
       </td>
     </tr>
     <tr>
@@ -3351,7 +3351,7 @@ _settings set [0, 2]; // sets the active channel to 2
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Sets the owner of a shortwave radio.</sup>
+        <sup>Sets the owner of a SW radio.</sup>
       </td>
     </tr>
     <tr>
@@ -3505,7 +3505,7 @@ _settings set [0, 2]; // sets the active channel to 2
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Sets the speakers setting for the shortwave radio.</sup>
+        <sup>Sets the speakers setting for the SW radio.</sup>
       </td>
     </tr>
     <tr>
@@ -3534,7 +3534,7 @@ _settings set [0, 2]; // sets the active channel to 2
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Sets the stereo setting for the shortwave radio.</sup>
+        <sup>Sets the stereo setting for the SW radio.</sup>
       </td>
     </tr>
     <tr>
@@ -3571,7 +3571,7 @@ _settings set [0, 2]; // sets the active channel to 2
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Sets the volume for the shortwave radio.</sup>
+        <sup>Sets the volume for the SW radio.</sup>
       </td>
     </tr>
     <tr>
@@ -3787,7 +3787,7 @@ _settings set [0, 2]; // sets the active channel to 2
   <tbody>
     <tr>
       <td colspan="2" align="center">
-        <sup>Returns a list of shortwave radios if more than one is on the player.</sup>
+        <sup>Returns a list of SW radios if more than one is on the player.</sup>
       </td>
     </tr>
     <tr>
