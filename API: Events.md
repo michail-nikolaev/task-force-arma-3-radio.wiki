@@ -1,21 +1,22 @@
-Events that are currently available within TFAR.
-All events use the same `TFAR_fnc_AddEventHandler` call, you can remove an event handler by calling `TFAR_fnc_removeEventHandler`.
-```
-[MyID, EventName, Code, Object] call TFAR_fnc_addEventHandler;
-// Example of binding to the player object.
+Listed here are all of the events currently available within TFAR. Use the <code>TFAR_fnc_AddEventHandler</code> call to add an event handler, and <code>TFAR_fnc_removeEventHandler</code> to remove it.
+
+<blockquote><strong>Examples</strong><pre><code>[MyID, EventName, Code, Object] call TFAR_fnc_addEventHandler;
+
+// binding to the player object:
 ["MyID", "OnSpeak", {
    hint format ["%1 %2 speaking", _this select 0, if(_this select 1)then{"is"}else{"isn't"}];
 }, Player] call TFAR_fnc_addEventHandler;
-// Example of binding to the mission namespace and not the player object in particular.
+
+// binding to the mission namespace and not the player object in particular:
 ["MyID", "OnSpeak", {
    hint format ["%1 %2 speaking", _this select 0, if(_this select 1)then{"is"}else{"isn't"}];
 }, ObjNull] call TFAR_fnc_addEventHandler;
-// Remove event handler that was bound to the player
-["MyID", "OnSpeak", player] call TFAR_fnc_removeEventHandler
-// Remove event handler that was bound to the mission namespace
-["MyID", "OnSpeak", objNull] call TFAR_fnc_removeEventHandler
-```
 
+// removing event handler that was bound to the player:
+["MyID", "OnSpeak", player] call TFAR_fnc_removeEventHandler
+
+// removing event handler that was bound to the mission namespace:
+["MyID", "OnSpeak", objNull] call TFAR_fnc_removeEventHandler</code></pre></blockquote>
 
 | Event Name | Description | Parameters | 
 | --- | --- | --- |
