@@ -57,33 +57,33 @@ A [TeamSpeak](http://www.teamspeak.com/) radio plugin for Arma 3.
 | :--- | :--- | :--- |
 | :radio: [AN/PRC-152](//en.wikipedia.org/wiki/AN/PRC-152)<br><sup>(commander)</sup> | <span style="color:blue">BLUFOR</span> | 30-512 MHz<br>/5 km |
 | :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)<br><sup>(squadmate)</sup> | <span style="color:blue">BLUFOR</span> | 30-512 MHz<br>/2 km |
-| :radio: [RT-1523G (ASIP)](//en.wikipedia.org/wiki/SINCGARS#Models)<br><sup>(long range)</sup> | <span style="color:blue">BLUFOR</span> | 30-87 MHz<br>/20 km<br><sup>(30 km for [vehicle-mounted](//en.wikipedia.org/wiki/Mobile_radio))</sup> |
+| :radio: [RT-1523G (ASIP)](//en.wikipedia.org/wiki/SINCGARS#Models)<br><sup>(manpack)</sup> | <span style="color:blue">BLUFOR</span> | 30-87 MHz<br>/20 km<br><sup>(30 km for [vehicle-mounted](//en.wikipedia.org/wiki/Mobile_radio))</sup> |
 | :radio: [AN/ARC-210](http://www.rockwellcollins.com/~/media/Files/Unsecure/Products/Product%20Brochures/Communcation%20and%20Networks/Communication%20Radios/ARC-210%20Integrated%20Comm%20Systems%20white%20paper.aspx)<br><sup>(airborne)</sup> | <span style="color:blue">BLUFOR</span> | 30-87 MHz<br>/40 km |
 | :radio: [AN/PRC148-JEM](//en.wikipedia.org/wiki/AN/PRC-148#AN.2FPRC-148_JTRS_Enhanced_MBITR_.28JEM.29)<br><sup>(commander)</sup> | <span style="color:green">Independent</span> | 30-512 MHz<br>/5 km |
 | :radio: [AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html)<br><sup>(squadmate)</sup> | <span style="color:green">Independent</span> | 30-512 MHz<br>/2 km |
-| :radio: [AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html)<br><sup>(long range)</sup> | <span style="color:green">Independent</span> | 30-87 MHz<br>/20 km<br><sup>(30 km for vehicle-mounted)</sup> |
+| :radio: [AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html)<br><sup>(manpack)</sup> | <span style="color:green">Independent</span> | 30-87 MHz<br>/20 km<br><sup>(30 km for vehicle-mounted)</sup> |
 | :radio: [AN/ARC-164](//en.wikipedia.org/wiki/AN/ARC-164)<br><sup>(airborne)</sup> | <span style="color:green">Independent</span> | 30-87 MHz<br>/40 km |
 | :radio: [FADAK](http://www.military.com/video/forces/military-foreign-forces/iran-unveils-3-new-military-products/2363087176001/)<br><sup>(commander)</sup> | <span style="color:red">OPFOR</span> | 30-512 MHz<br>/5 km | 
 | :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%20PNR1000A_2012.pdf)<br><sup>(squadmate)</sup> | <span style="color:red">OPFOR</span> | 30-512 MHz<br>/2 km | 
-| :radio: [MR3000](http://www.rohde-schwarz.com/en/product/mr300xh-u-productstartpage_63493-10291.html)<br><sup>(long range)</sup> | <span style="color:red">OPFOR</span> | 30-87 MHz<br>/20 km<br><sup>(30 km for vehicle-mounted)</sup> | 
+| :radio: [MR3000](http://www.rohde-schwarz.com/en/product/mr300xh-u-productstartpage_63493-10291.html)<br><sup>(manpack)</sup> | <span style="color:red">OPFOR</span> | 30-87 MHz<br>/20 km<br><sup>(30 km for vehicle-mounted)</sup> | 
 | :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html)<br><sup>(airborne)</sup> | <span style="color:red">OPFOR</span> | 30-87 MHz<br>/40 km | 
 | :radio: Transceiver<br><sup>(underwater)</sup> | All | 32-41 kHz<br>/70-300 m<br><sup>(depending on waves)</sup> |
 
-> Handheld and long range radios of one faction support a single protocol, therefore they can communicate with each other. If the transmission is carried out from the handheld radio – the sound will be high-frequency. In the case of long range transmission – it will be low-frequency.
+> Short range (handheld, of commander or squadmate class) and long range radios (manpack, airborne, vehicle-mounted) of same faction are configured using a common protocol, allowing them to communicate with each other. If the transmission is carried out using a short range radio – the sound will be of high-frequency. In the case of a long range transmission – it will be of low-frequency.
 
-> Radio propagation is affected by terrain. Worst case scenario – you are at the edge of a steep hill. If you start moving away from the hill's edge, in direction opposite the transmitting player, you will start getting better signal reception. Best case scenario – a direct line of sight to the transmitter.
+> The quality of radio signal is affected by the nature of surrounding terrain. Worst case scenario – you are located at the edge of a steep hill. If you start moving away from the hill's edge, in direction opposite the transmitting player, you will start getting better signal reception. Best case scenario – a direct line of sight to the source of transmission.
 
-> Commander and long range radios support transmitting and receiving on two channels simultaneously. Pressing the "Setup additional channel" switch will mark the currently selected radio channel as additional. After switching to another channel you will hear both – active and additional channels.
+> Commander and long range class of radios support transmitting and receiving on two channels simultaneously. Pressing the "Setup additional channel" switch will mark the currently selected radio channel as additional. After switching to another channel you will hear both – active and additional channels.
 
 ####Distribution
-* By default, a long range radio is given to squad leaders. If a player is wearing a backpack – he will automatically put it on the ground.
+* By default, a long range radio is given out to squad leaders. If a given player is initialy wearing a backpack, it will be automatically discarded on the ground in exchange for a distributed radio.
 
-* A short range radio is given to players who have `ItemRadio` in their inventory. At mission start, distribution of radios may take a few seconds to complete (follow the instructions appearing at the center of your screen).
+* Short range radios are given out to players who have `ItemRadio` in their inventory. At mission start, the process of radio distribution may take up to a few seconds to fully complete — note the game messages appearing at the center of your screen.
 
 ####In vehicles
 * A long range radio is available to driver, commander, gunner, and co-pilot. Not all vehicles support mounted radios.
 
-* Every vehicle slot has its own radio, which has to be configured separately. If you plan to switch seats in a vehicle – configure the radio for each seat beforehand (e.g., at the driver and gunner positions).
+* Every vehicle slot has its own radio, which has to be configured separately. If you plan to switch seats in a vehicle, then configure the radio for each seat beforehand — for example, at the driver and gunner positions.
 
 * Vehicles are classified into open and closed (isolated) types. If you are in an isolated vehicle, you will barely hear any voices from the outside (and vice versa). However, when turned out, you will be able to hear voices from both, inside and outside of your vehicle.
 
@@ -92,13 +92,13 @@ A [TeamSpeak](http://www.teamspeak.com/) radio plugin for Arma 3.
 
 > To bypass the well-known game bug with disappearing world items and pick up a radio safely, we recommend you do so through the inventory screen while standing directly over its position on the ground.
 
-* Radio settings configured for vehicles are saved as well.
-* By default, radios of each faction use unique encryption codes, so you would not be able hear enemy chatter, even by switching to a known enemy frequency. To intercept enemy communication (and be able to talk on their frequency) – first you have to capture an enemy radio tower, by any means available. 
+* Settings configured for vehicle-mounted radios are also persistently stored.
+* By default, all radios use an embedded faction-specific encryption code for transmission. In practice, this means that even if you somehow found out the radio frequency of your opponent you would still not be able to intercept their communication by simply switching to it on your own radio. To be able to listen and talk on their frequency, you have to first capture one of their radios.
 
-> To listen to your enemy’s long range radio (manpack) it is preferable to remain inside your own vehicle. This way, you'll be able to listen to the enemy chatter using manpack, while at the same time being able to broadcast to your allies using the vehicle radio as the active one.
+> While intercepting your opponent's communication using a captured manpack radio, it is preferable to get in and remain inside a friendly vehicle. This way, you'll be able to listen to the enemy chatter using manpack, while at the same time being able to broadcast to your allies using the vehicle-mounted radio as the active one.
 
 ####Divers
-* You can not talk underwater (even while wearing a diving suit). However, at close distance your companion can hear some indistinct speech (exception – if you are underwater in an isolated vehicle).
+* You can not talk underwater (even while wearing a diving suit). However, at close distance your communication partner can hear some indistinct speech (exception – if you are underwater in an isolated vehicle).
 * Being underwater, you can faintly hear muffled voices on land.
 * Use an underwater transceiver for communication among divers.
 * You can not use radio communication underwater (neither to talk nor to hear). If you want to pass some message – surface first. Exception – submersible at the periscope depth (divers can use a long range radio there).
