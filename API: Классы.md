@@ -1,5 +1,5 @@
 <table border="1">
-  <caption>Классы раций</caption>
+  <caption>Классы раций по типу</caption>
   <thead>
     <tr>
       <th scope="col" width="32%"><abbr title="НАТО">Синие</abbr></th>
