@@ -25,7 +25,7 @@
       <td><ul><li><code>tf_pnr1000a</code></li></ul></td>
     </tr>
     <tr>
-      <th scope="colgroup" colspan="3"><sub>long range</sub></th>
+      <th scope="colgroup" colspan="3"><sub>manpack / vehicle-mounted</sub></th>
     </tr>
     <tr>
       <td valign="top">
