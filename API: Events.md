@@ -1,4 +1,8 @@
-Use the <code><a href="/michail-nikolaev/task-force-arma-3-radio/wiki/API:-Functions#TFAR_fnc_addEventHandler">TFAR_fnc_AddEventHandler</a></code> call to add an event handler, and <code><a href="/michail-nikolaev/task-force-arma-3-radio/wiki/API:-Functions#TFAR_fnc_removeEventHandler">TFAR_fnc_removeEventHandler</a></code> to remove it.
+Use the following calls:
+<ul>
+  <li><code><a href="/michail-nikolaev/task-force-arma-3-radio/wiki/API:-Functions#TFAR_fnc_addEventHandler">TFAR_fnc_AddEventHandler</a></code> – to add an event handler</li>
+  <li><code><a href="/michail-nikolaev/task-force-arma-3-radio/wiki/API:-Functions#TFAR_fnc_removeEventHandler">TFAR_fnc_removeEventHandler</a></code> – to remove it.</li>
+</ul>
 
 <blockquote><strong>Examples</strong><pre><code>[MyID, EventName, Code, Object] call TFAR_fnc_addEventHandler;
 
