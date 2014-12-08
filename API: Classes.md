@@ -1,5 +1,5 @@
 <table border="1">
-  <caption>Radio classes</caption>
+  <caption>Radio classes by type</caption>
   <thead>
     <tr>
     <th scope="col" width="32%"><abbr title="NATO">BLUFOR</abbr></th>
