@@ -2,7 +2,7 @@
   <caption>Классы раций</caption>
   <thead>
     <tr>
-      <th scope="col" width="32%"><abbr title="NATO">Синие</abbr></th>
+      <th scope="col" width="32%"><abbr title="НАТО">Синие</abbr></th>
       <th scope="col" width="36%"><abbr title="AAF (Греция)">Независимые</abbr></th>
       <th scope="col" width="32%"><abbr title="CSAT (Иран)">Красные</abbr></th>
     </tr>
@@ -25,7 +25,7 @@
       <td><ul><li><code>tf_pnr1000a</code></li></ul></td>
     </tr>
     <tr>
-      <th scope="colgroup" colspan="3"><sub>дальней звязи</sub></th>
+      <th scope="colgroup" colspan="3"><sub>ранцевая / бортовая</sub></th>
     </tr>
     <tr>
       <td valign="top">
@@ -54,7 +54,7 @@
       </td>
     </tr>
     <tr>
-      <th scope="colgroup" colspan="3"><sub>авиационные</sub></strong></th>
+      <th scope="colgroup" colspan="3"><sub>авиационная</sub></strong></th>
     </tr>
     <tr>
       <td><ul><li><code>tf_anarc210</code></li></ul></td>
