@@ -1,9 +1,25 @@
-Task Force Arma 3 Radio
-=======================
-[TeamSpeak](http://www.teamspeak.com/) radio plugin pre Arma 3
-###[Wiki](https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki)&nbsp;&nbsp;[![](http://img.shields.io/badge/Verzia-0.9.7 od 26.10.2014-blue.svg?style=flat)](https://github.com/michail-nikolaev/task-force-arma-3-radio/releases)&nbsp;[![](http://img.shields.io/badge/Licencie-APL--SA-red.svg?style=flat)](https://github.com/michail-nikolaev/task-force-arma-3-radio/blob/master/LICENSE.md)
-[![Task Force Arma 3 Radio](https://raw.githubusercontent.com/Tourorist/TPS/master/tfar/tfar_manw.jpg)](https://github.com/michail-nikolaev/task-force-arma-3-radio)
-##Podporte nás na [Make Arma Not War](http://makearmanotwar.com/entry/pMP8c7vSS4#.VA1em_nV9UD)
+<h1 align="center">Task Force Arma 3 Radio</h1>
+<p align="center">
+<img src="https://raw.githubusercontent.com/Tourorist/TPS/master/tfar/tfar_manw.jpg" width=488 /><br />
+  <a href="https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki">
+    <img src="https://img.shields.io/badge/TFAR-Wiki-orange.svg?style=flat" alt="Wiki">
+  </a>
+  <a href="https://github.com/michail-nikolaev/task-force-arma-3-radio/releases">
+    <img src="http://img.shields.io/badge/Verzia-0.9.7-blue.svg?style=flat" alt="Verzia">
+  </a>
+  <a href="https://github.com/michail-nikolaev/task-force-arma-3-radio/releases/download/0.9.7/0.9.7.zip">
+    <img src="http://img.shields.io/badge/Stiahnuť-120_MB-green.svg?style=flat" alt="Stiahnuť">
+  </a>
+  <a href="https://github.com/michail-nikolaev/task-force-arma-3-radio/blob/master/LICENSE.md">
+    <img src="http://img.shields.io/badge/Licencie-APL--SA-red.svg?style=flat" alt="Licencie">
+  </a>
+  <a href="https://github.com/michail-nikolaev/task-force-arma-3-radio/issues">
+    <img src="http://img.shields.io/github/issues-raw/michail-nikolaev/task-force-arma-3-radio.svg?label=Problémy&style=flat" alt="Problémy">
+  </a>
+  </p>
+<p align="center">
+<sup><strong>A <a href="http://www.teamspeak.com/">TeamSpeak</a> radio plugin pre Arma 3. Podporte nás na <a href="http://makearmanotwar.com/entry/pMP8c7vSS4#.VA1em_nV9UD">Nake Arma Not War</a> súťaže.</strong></sup>
+</p>
 
 ###Inštalácia
 * Stiahnite si a rozbaľte [0.9.7 radio archív](https://github.com/michail-nikolaev/task-force-arma-3-radio/releases/download/0.9.7/0.9.7.zip).
@@ -49,21 +65,21 @@ Task Force Arma 3 Radio
 > Môžete si nakonfigurovať klávesy v konfiguračnom súbore, ktorý možno nájsť v priečinku hry `...\Arma 3\userconfig\task_force_radio\radio_keys.hpp`. Tento súbor je editovateľný v Notepad-e.
 
 ###Vysielačky
-| Vysielačka&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Strana | Rozsah /Dosah | Návod na používanie |
+| Vysielačka&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Strana | Rozsah /Dosah | Návod na používanie |
 | :--- | :--- | :--- | :--- |
-| :radio: [AN/PRC-152](https://en.wikipedia.org/wiki/AN/PRC-152)<br><sup>(osobná)</sup> | <span style="color:blue">BLUFOR</span> | 30-512 MHz<br>/5&nbsp;km | Ak chcete zmeniť frekvenciu, stlačte `CLR`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel so šipkami (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou `PRE+` a `PRE-` tlačítok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
-| :radio: [RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)<br><sup>(osobná)</sup> | <span style="color:blue">BLUFOR</span> | 30-512 MHz<br>/2&nbsp;km | [inštrukcie] |
-| :radio: [RT-1523G (ASIP)](https://en.wikipedia.org/wiki/SINCGARS#Models)<br><sup>(s dlhým dosahom)</sup> | <span style="color:blue">BLUFOR</span> | 30-87 MHz<br>/20&nbsp;km<br><sup>(30&nbsp;pre&nbsp;[autorádiá](https://en.wikipedia.org/wiki/Mobile_radio))</sup> | 20 km Ak chcete zmeniť frekvenciu, stlačte `MENU CLR`, zadajte hodnotu (na klávesnici) a potvrďte `FREQ`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel jednotlivých kanálov na vysielačke (celkovo 9 kanálov). Hlasitosť vysielačky môžete meniť pomocou `TIME` a `BATT CALL` tlačítok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `STO`.|
-| :radio: [AN/ARC-210](http://www.rockwellcollins.com/~/media/Files/Unsecure/Products/Product%20Brochures/Communcation%20and%20Networks/Communication%20Radios/ARC-210%20Integrated%20Comm%20Systems%20white%20paper.aspx)<br><sup>(palubné rádio)</sup> | <span style="color:blue">BLUFOR</span> | 30-87 MHz<br>/40&nbsp;km | [inštrukcie] |
-| :radio: [AN/PRC148-JEM](https://en.wikipedia.org/wiki/AN/PRC-148#AN.2FPRC-148_JTRS_Enhanced_MBITR_.28JEM.29)<br><sup>(osobná)</sup> | <span style="color:green">Nezávislé</span> | 30-512 MHz<br>/5&nbsp;km | Ak chcete zmeniť frekvenciu, stlačte `ESC`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel so šipkami (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou `MOD` a `GR` tlačítok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `ALT`.|
-| :radio: [AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html)<br><sup>(osobná)</sup> | <span style="color:green">Nezávislé</span> | 30-512 MHz<br>/2&nbsp;km | [inštrukcie] |
-| :radio: [AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html)<br><sup>(s dlhým dosahom)</sup> | <span style="color:green">Nezávislé</span>  | 30-87 MHz<br>/20&nbsp;km<br><sup>(30&nbsp;pre&nbsp;autorádiá)</sup> | Ak chcete zmeniť frekvenciu, stlačte `ESC`, zadajte hodnotu (na klávesnici) a potvrďte `MENU`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel so šípkami (hore & dole). Hlasitosť vysielačky môžete meniť pomocou tlačidla reproduktora. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `PRE`.|
-| :radio: [AN/ARC-164](https://en.wikipedia.org/wiki/AN/ARC-164)<br><sup>(palubné rádio)</sup> |  <span style="color:green">Nezávislé</span> | 30-87 MHz<br>/40&nbsp;km | [inštrukcie] |
-| :radio: [FADAK](http://www.military.com/video/forces/military-foreign-forces/iran-unveils-3-new-military-products/2363087176001/)<br><sup>(osobná)</sup> | <span style="color:red">OPFOR</span> | 30-512 MHz<br>/5&nbsp;km | Ak chcete zmeniť frekvenciu, stlačte `CLR`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel `SET` a `PWR` (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou `DATA` a `SEND` tlačidiel. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
-| :radio: [PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%20PNR1000A_2012.pdf)<br><sup>(osobná)</sup> | <span style="color:red">OPFOR</span> | 30-512 MHz<br>/2&nbsp;km | [inštrukcie] |
-| :radio: [MR3000](http://www.rohde-schwarz.com/en/product/mr300xh-u-productstartpage_63493-10291.html)<br><sup>(s dlhým dosahom)</sup> | <span style="color:red">OPFOR</span> | 30-87 MHz<br>/20&nbsp;km<br><sup>(30&nbsp;pre&nbsp;autorádiá)</sup> | Ak chcete zmeniť frekvenciu, stlačte `CLR ESC`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel jednotlivých kanálov alebo horizontálnych šípok (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou vertikálne umiestnených šipok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
-| :radio: [MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html)<br><sup>(palubné rádio)</sup> | <span style="color:red">OPFOR</span> | 30-87 MHz<br>/40&nbsp;km | [inštrukcie] |
-| :radio: Transceiver<br><sup>(podvodné)</sup> | Všetky | 32-41 kHz<br>/70-300&nbsp;m<br><sup>(závislá&nbsp;od&nbsp;vĺn)</sup> | Ak chcete zmeniť frekvenciu, stlačte `MODE`, zadajte hodnotu (na klávesnici) a potvrďte `ADV`. Hlasitosť vysielačky môžete meniť pomocou tlačidiel umiestných na pravej strane vysielačky. |
+| <kbd>[AN/PRC-152](https://en.wikipedia.org/wiki/AN/PRC-152)</kbd><br><sup>(osobná)</sup> | <span style="color:blue">BLUFOR</span> | 30-512 MHz<br>/5&nbsp;km | Ak chcete zmeniť frekvenciu, stlačte `CLR`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel so šipkami (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou `PRE+` a `PRE-` tlačítok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
+| <kbd>[RF-7800S-TR](http://rf.harris.com/capabilities/tactical-radios-networking/rf-7800s-tr.asp)</kbd><br><sup>(osobná)</sup> | <span style="color:blue">BLUFOR</span> | 30-512 MHz<br>/2&nbsp;km | [inštrukcie] |
+| <kbd>[RT-1523G (ASIP)](https://en.wikipedia.org/wiki/SINCGARS#Models)</kbd><br><sup>(s dlhým dosahom)</sup> | <span style="color:blue">BLUFOR</span> | 30-87 MHz<br>/20&nbsp;km<br><sup>(30&nbsp;pre&nbsp;[autorádiá](https://en.wikipedia.org/wiki/Mobile_radio))</sup> | 20 km Ak chcete zmeniť frekvenciu, stlačte `MENU CLR`, zadajte hodnotu (na klávesnici) a potvrďte `FREQ`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel jednotlivých kanálov na vysielačke (celkovo 9 kanálov). Hlasitosť vysielačky môžete meniť pomocou `TIME` a `BATT CALL` tlačítok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `STO`.|
+| <kbd>[AN/ARC-210](http://www.rockwellcollins.com/~/media/Files/Unsecure/Products/Product%20Brochures/Communcation%20and%20Networks/Communication%20Radios/ARC-210%20Integrated%20Comm%20Systems%20white%20paper.aspx)</kbd><br><sup>(palubné rádio)</sup> | <span style="color:blue">BLUFOR</span> | 30-87 MHz<br>/40&nbsp;km | [inštrukcie] |
+| <kbd>[AN/PRC148-JEM](https://en.wikipedia.org/wiki/AN/PRC-148#AN.2FPRC-148_JTRS_Enhanced_MBITR_.28JEM.29)</kbd><br><sup>(osobná)</sup> | <span style="color:green">Nezávislé</span> | 30-512 MHz<br>/5&nbsp;km | Ak chcete zmeniť frekvenciu, stlačte `ESC`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel so šipkami (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou `MOD` a `GR` tlačítok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `ALT`.|
+| <kbd>[AN/PRC-154](http://www.gdc4s.com/anprc-154a-rifleman-radio.html)</kbd><br><sup>(osobná)</sup> | <span style="color:green">Nezávislé</span> | 30-512 MHz<br>/2&nbsp;km | [inštrukcie] |
+| <kbd>[AN/PRC-155](http://www.gdc4s.com/anprc-155-2-channel-manpack.html)</kbd><br><sup>(s dlhým dosahom)</sup> | <span style="color:green">Nezávislé</span>  | 30-87 MHz<br>/20&nbsp;km<br><sup>(30&nbsp;pre&nbsp;autorádiá)</sup> | Ak chcete zmeniť frekvenciu, stlačte `ESC`, zadajte hodnotu (na klávesnici) a potvrďte `MENU`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel so šípkami (hore & dole). Hlasitosť vysielačky môžete meniť pomocou tlačidla reproduktora. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `PRE`.|
+| <kbd>[AN/ARC-164](https://en.wikipedia.org/wiki/AN/ARC-164)</kbd><br><sup>(palubné rádio)</sup> |  <span style="color:green">Nezávislé</span> | 30-87 MHz<br>/40&nbsp;km | [inštrukcie] |
+| <kbd>[FADAK](http://www.military.com/video/forces/military-foreign-forces/iran-unveils-3-new-military-products/2363087176001/)</kbd><br><sup>(osobná)</sup> | <span style="color:red">OPFOR</span> | 30-512 MHz<br>/5&nbsp;km | Ak chcete zmeniť frekvenciu, stlačte `CLR`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel `SET` a `PWR` (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou `DATA` a `SEND` tlačidiel. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
+| <kbd>[PNR-1000A](http://elbitsystems.com/Elbitmain/files/Tadiran%20PNR1000A_2012.pdf)</kbd><br><sup>(osobná)</sup> | <span style="color:red">OPFOR</span> | 30-512 MHz<br>/2&nbsp;km | [inštrukcie] |
+| <kbd>[MR3000](http://www.rohde-schwarz.com/en/product/mr300xh-u-productstartpage_63493-10291.html)</kbd><br><sup>(s dlhým dosahom)</sup> | <span style="color:red">OPFOR</span> | 30-87 MHz<br>/20&nbsp;km<br><sup>(30&nbsp;pre&nbsp;autorádiá)</sup> | Ak chcete zmeniť frekvenciu, stlačte `CLR ESC`, zadajte hodnotu (na klávesnici) a potvrďte `ENT`. Takisto si môžete prepínať kanály na vysielačke pomocou tlačidiel jednotlivých kanálov alebo horizontálnych šípok (celkovo 8 kanálov). Hlasitosť vysielačky môžete meniť pomocou vertikálne umiestnených šipok. Môžete tiež zmeniť stereo nastavenie stlačením tlačidla `0`.|
+| <kbd>[MR6000L](http://www.rohde-schwarz.com/en/product/mr6000l-productstartpage_63493-9143.html)</kbd><br><sup>(palubné rádio)</sup> | <span style="color:red">OPFOR</span> | 30-87 MHz<br>/40&nbsp;km | [inštrukcie] |
+| <kbd>Transceiver</kbd><br><sup>(podvodné)</sup> | Všetky | 32-41 kHz<br>/70-300&nbsp;m<br><sup>(závislá&nbsp;od&nbsp;vĺn)</sup> | Ak chcete zmeniť frekvenciu, stlačte `MODE`, zadajte hodnotu (na klávesnici) a potvrďte `ADV`. Hlasitosť vysielačky môžete meniť pomocou tlačidiel umiestných na pravej strane vysielačky. |
 
 > Vysielačky krátkeho a dlhého dosahu jednotlivej frakcie podporujú rovnaký protokol, takže dokážu spolu komunikovať. Ak je prenos vysielaný z vysielačky s krátkym dosahom, zvuk je prenášaný na vysokej frekvencii. V prípade prenosu z vysielačky s dlhým prenosom, bude zvuk nízkofrekvenčný.
 
@@ -130,7 +146,7 @@ Plugin podporuje dva prevádzkové režimy — **reálny** a **jednoduchý reži
 Ak chcete bezpečne používať plugin na TS3 serveri nastavte flood protection — `klik pravým tlačítkom myši na server> Edit Virtual Server> More> Anti Flood`, nastavte hodnoty `30`, `300`, `3000` (od hora dole).
 
 ###Pre vývojárov
-Ak sa tato implementácia niekdy stane populárnou bolo by dobré, keby sa dokázalo zamedziť nekompatibilite. Z tohto dôvodu ak by niekto chcel prispieť do tohto projektu, kľudne ma kontaktujte — je veľmi pravdepodobné, že vaša implementácia bude začlenená spolu s ostatnými vylepšeniami. Tešíme na [prípadnú spoluprácu](https://github.com/michail-nikolaev/task-force-arma-3-radio/pulls?q=is%3Apr+is%3Aclosed). :smile:
+Ak sa tato implementácia niekdy stane populárnou bolo by dobré, keby sa dokázalo zamedziť nekompatibilite. Z tohto dôvodu ak by niekto chcel prispieť do tohto projektu, kľudne ma kontaktujte — je veľmi pravdepodobné, že vaša implementácia bude začlenená spolu s ostatnými vylepšeniami. Tešíme na [prípadnú spoluprácu](https://github.com/michail-nikolaev/task-force-arma-3-radio/pulls?q=is%3Apr+is%3Aclosed).
 
 ###Veľká vďaka patrí
 * [Task Force Arrowhead](http://forum.task-force.ru/) squad za testovanie, podporu, trpezlivosť a všetku pomoc.
