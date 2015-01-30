@@ -36,7 +36,7 @@
  2. Copy the contents of `TeamSpeak 3 Client` folder into the root folder of TeamSpeak.
  4. Copy the contents of `Arma 3` folder into game folder – `...\SteamApps\common\Arma 3`.
 
-> [TFAR](http://radio.task-force.ru/en/) includes the latest version of [СBA](http://www.armaholic.com/page.php?id=18767) (Community Base Addons). If you already have this mod installed, then Windows will prompt you to replace its folder.
+> Every release of [TFAR](http://radio.task-force.ru/en/) contains the latest version of [СBA](http://www.armaholic.com/page.php?id=18767) (Community Base Addons) as part of the archive. If you already have CBA installed, but uncertain about its version, then it's better to let Windows replace the existing folder.
 
 ###Configuration
  1. Make sure that <kbd>Caps Lock</kbd> is not used as the push-to-talk key in TeamSpeak.
