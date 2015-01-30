@@ -1,45 +1,55 @@
 <h1 align="center">Task Force Arma 3 Radio</h1>
 <p align="center">
-<img src="https://raw.githubusercontent.com/Tourorist/TPS/master/tfar/tfar_manw.jpg" width=512 /><br />
+<img src="https://raw.githubusercontent.com/Tourorist/TPS/master/tfar/tfar_manw.jpg"
+     width="564px" /><br />
   <a href="https://github.com/michail-nikolaev/task-force-arma-3-radio/wiki">
-    <img src="https://img.shields.io/badge/TFAR-Wiki-orange.svg?style=flat" alt="Wiki">
+    <img src="https://img.shields.io/badge/TFAR-Wiki-orange.svg?style=flat"
+         alt="Wiki" />
   </a>
   <a href="https://github.com/michail-nikolaev/task-force-arma-3-radio/releases">
-    <img src="http://img.shields.io/badge/Version-0.9.7-blue.svg?style=flat" alt="Version">
+    <img src="http://img.shields.io/badge/Version-0.9.7-blue.svg?style=flat"
+         alt="Version" />
   </a>
   <a href="https://github.com/michail-nikolaev/task-force-arma-3-radio/releases/download/0.9.7/0.9.7.zip">
-    <img src="http://img.shields.io/badge/Download-120_MB-green.svg?style=flat" alt="Download">
-  </a>
-  <a href="https://github.com/michail-nikolaev/task-force-arma-3-radio/blob/master/LICENSE.md">
-    <img src="http://img.shields.io/badge/License-APL--SA-red.svg?style=flat" alt="LLicense">
+    <img src="http://img.shields.io/badge/Download-120_MB-green.svg?style=flat"
+         alt="Download" />
   </a>
   <a href="https://github.com/michail-nikolaev/task-force-arma-3-radio/issues">
-    <img src="http://img.shields.io/github/issues-raw/michail-nikolaev/task-force-arma-3-radio.svg?label=Issues&style=flat" alt="Issues">
+    <img src="http://img.shields.io/github/issues-raw/michail-nikolaev/task-force-arma-3-radio.svg?label=Issues&style=flat"
+         alt="Issues" />
+  </a>
+  <a href="http://forums.bistudio.com/showthread.php?169029-Task-Force-Arrowhead-Radio">
+    <img src="https://img.shields.io/badge/BIF-Thread-lightgrey.svg?style=flat"
+         alt="BIF Thread" />
+  </a>
+  <a href="https://github.com/michail-nikolaev/task-force-arma-3-radio/blob/master/LICENSE.md">
+    <img src="http://img.shields.io/badge/License-APL--SA-red.svg?style=flat"
+         alt="LLicense">
   </a>
   </p>
 <p align="center">
-<sup><strong>A <a href="http://www.teamspeak.com/">TeamSpeak</a> radio plugin for Arma 3. Please support us on <a href="http://makearmanotwar.com/entry/pMP8c7vSS4#.VA1em_nV9UD">Nake Arma Not War</a> contest.</strong></sup>
+<sup><strong><a href="http://www.teamspeak.com/">TeamSpeak</a> radio plugin for Arma 3. TFAR is now one of the finalists on <a href="http://makearmanotwar.com/entry/pMP8c7vSS4#.VA1em_nV9UD">Nake Arma Not War</a> contest.</strong></sup>
 </p>
 
 ###Installation
-* Download and unzip the [0.9.7 radio archive](https://github.com/michail-nikolaev/task-force-arma-3-radio/releases/download/0.9.7/0.9.7.zip).
-* Copy the contents of `TeamSpeak 3 Client` folder into the root folder of TeamSpeak.
-* Copy the contents of `Arma 3` folder into game folder – `...\SteamApps\common\Arma 3`.
+ 1. Download and unzip the [0.9.7 radio archive](https://github.com/michail-nikolaev/task-force-arma-3-radio/releases/download/0.9.7/0.9.7.zip).
+ 2. Copy the contents of `TeamSpeak 3 Client` folder into the root folder of TeamSpeak.
+ 4. Copy the contents of `Arma 3` folder into game folder – `...\SteamApps\common\Arma 3`.
 
-> [TFAR](http://radio.task-force.ru/en/) uses the latest version of [СBA](http://www.armaholic.com/page.php?id=18767) (Community Base Addons). Therefore, if you already have this mod installed, Windows will prompt you to overwrite its folder.
+> [TFAR](http://radio.task-force.ru/en/) includes the latest version of [СBA](http://www.armaholic.com/page.php?id=18767) (Community Base Addons). If you already have this mod installed, then Windows will prompt you to replace its folder.
 
 ###Configuration
-* Make sure <kbd>Caps Lock</kbd> key is not used for talking in TeamSpeak.
-* Turn off voice over network (VON) in game, or change its assgined key to something other than <kbd>Caps Lock</kbd> (to avoid voice doubling).
-* Open the plugin list in TeamSpeak – `Settings> Plugins`.
+ 1. Make sure that <kbd>Caps Lock</kbd> is not used as the push-to-talk key in TeamSpeak.
+ 2. In the game settings, to avoid voice doubling, turn off Voice Over Network (VON), or change its assgined key to something other than <kbd>Caps Lock</kbd>.
+ 3. Open the plugin list in TeamSpeak – `Settings> Plugins`.
   1. Enable `Task Force Arma 3 Radio`.
-  2. Disable `ACRE` and `radio ts ARMA3.ru` plugins, if they are installed, to avoid conflicts.
-  3. Just in case – there is a `Reload All` button at the bottom left to restart all the plugins.
-* Make sure the volume of alerts is not turned off in TeamSpeak – `Options> Payback> Sound Pack Volume` – set a positive value.
-* Start the game with `@CBA_A3` & `@task_force_radio` add-ons (Community Base Addons: A3 Beta & Task Force Arrowhead Radio). It can be done by adding the associated mod names to your game shortcut, right after the EXE file `…\arma3.exe -mod=@CBA_A3;@task_force_radio`, though, it's always more preferable to configure mods from within game (`Settings> Expansions`).
-* Join the same channel with other players using the radio, or you will be navigated to the `TaskForceRadio` channel, if there is one at the start of a mission.
+  2. Disable `ACRE` and other similar radio plugins, if you have them, to avoid possible conflicts.
+  3. Press the `Reload All` (bottom left) to restart all of the current plugins.
+ 4. Make sure the volume of alerts is not turned off in TeamSpeak – `Options> Payback> Sound Pack Volume` – set a positive value.
+ 5. Start the game with both `@CBA_A3` &amp; `@task_force_radio` addons enabled. You can do this by adding their names to the game shortcut, following the EXE file – `…\arma3.exe -mod=@CBA_A3;@task_force_radio`. However, the game's own menu is a more preferable place to do this (`Settings> Expansions`).
+ 6. Join the same TeamSpeak channel as other players using the radio. While playing in serious mode, the server will have a channel named `TaskForceRadio`, where all participating players will be navigated automatically at the start of a shared mission.
 
-> You will get the same nick both in the game profile and TeamSpeak – plugin will change your nickname in TS during the game. Make sure your game nickname contains at least 3 characters.
+> During the game, TFAR will change your TeamSpeak nickname to match the one from your current game profile. Make sure your in-game nick is at least 3 characters long.
 >
 > We do not recommend using the plugin with simultaneous connections to multiple TeamSpeak servers.
 >
@@ -52,11 +62,11 @@
 | <kbd>Caps Lock</kbd> | To talk on a radio. |
 | <kbd>Ctrl</kbd>+<kbd>Caps Lock</kbd> | To talk on a long range radio. |
 | <kbd>Ctrl</kbd>+<kbd>P</kbd> | To open the handheld radio interface (the radio must be in the inventory slot). In that case, if you have a number of radios – you can select the one needed. It is also possible to set the radio as active (the one that will be used for transmission). Also it is possible to load radio settings from another radio with same encryption code. |
-| <kbd>Num [1-8]</kbd> | Rapid switching of shortwave radio channels. | 
+| <kbd>Num [1-8]</kbd> | Rapid switching of shortwave radio channels. |
 | <kbd>Alt</kbd>+<kbd>P</kbd> | Opens the long range radio interface – for this action to work, you either have to have long range radio on you, or you have to be in a vehicle as a driver, gunner, or co-pilot. If a number of radios are available – you’ll be asked to choose one. Also, one of them can be set as active. Furthermore, it is possible to load radio settings from another radio with same encryption code. |
 | <kbd>Ctrl</kbd>+<kbd>Num [1-9]</kbd> | Rapid switching of long range radio channels. |
 | <kbd>Ctrl</kbd>+<kbd>Tab</kbd | To change the direct speech volume. You can talk: Whispering, Normal or Yelling. Does not affect the signal volume in the radio transmission. |
-| <kbd>Shift</kbd>+<kbd>P</kbd> | To open an underwater transceiver interface (you should be wearing a rebreather). | 
+| <kbd>Shift</kbd>+<kbd>P</kbd> | To open an underwater transceiver interface (you should be wearing a rebreather). |
 | <kbd>Ctrl</kbd>+<kbd>~</kbd> | To talk on underwater transceiver. |
 | <kbd>Ctrl</kbd>+<kbd>]</kbd> | Select next handheld radio. |
 | <kbd>Ctrl</kbd>+<kbd>[</kbd> | Select previous handheld radio. |
@@ -122,7 +132,7 @@
 ###Operation modes
 The plugin supports two operation modes – **serious** and a **lightweight mode**.
 
-* **Lightweight mode** is the default mode. It is designed mainly for cooperative games. Its special feature is that using the plugin players can hear the dead, users not playing, users playing on a different server and users playing without the plugin avoiding the radio (just like with TeamSpeak). This makes games against people less convenient, but allows your friends to easily find out where you play, what's your frequency, etc. Naturally, those who play on the same server with activated add-ons and plugins will hear each other according to "radio laws": taking into account the radio frequency and distance.
+* **Lightweight mode** is the default mode. It is designed mainly for cooperative games. Its special feature is that using the plugin players can hear the dead, users not playing, users playing on a different server and users playing without the plugin avoiding the radio (just like with TeamSpeak). This makes games against people less convenient, but allows your friends to easily find out where you play, what's your frequency, etc. Naturally, those who play on the same server with activated addons and plugins will hear each other according to "radio laws": taking into account the radio frequency and distance.
 
 * **Serious mode** is designed for games played in player versus player (PvP) modes. To enable it, you need to create a TeamSpeak channel called `TaskForceRadio` (password – `123`). Players enable the radio plugin, join a server and plan their game tactics on the channel of their side. At the start of a mission, in a few seconds time, players will be forwarded to `TaskForceRadio` channel. In this way, players can hear only other live players that have plugin enabled and are on the same server. Dead players, in turn, can communicate only with each other. After a dead player respawns – he will hear only live players again. After the game ends, the players are transferred to the channel they used for game tactics before mission start.
 
