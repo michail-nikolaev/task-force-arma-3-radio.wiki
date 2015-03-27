@@ -2,7 +2,7 @@
 Существует возможность указать, какие классы раций должны использовать бойцы определённой фракции.
 Пример конфига:
 
-```
+```sqf
 class CfgFactionClasses
 {
     class faction_class_name
@@ -21,7 +21,7 @@ class CfgFactionClasses
 
 Для того, что указать класс рации в технике используйте следующие атрибуты (по умолчанию использует рация дальней связи стороны для наземной техники и авиационная рация стороны для воздушной):
 
-```
+```sqf
 class MyVehicleWithRadio: LandVehicle {
     tf_RadioType_api = "some_backpack_radio_class";
 };
@@ -29,7 +29,7 @@ class MyVehicleWithRadio: LandVehicle {
 
 Таким образом можно указать, имеется ли в технике встроенная радиостанция:
 
-```
+```sqf
 class MyVehicleWithRadio: LandVehicle {
     tf_hasLRradio_api = true;
 };
@@ -37,7 +37,7 @@ class MyVehicleWithRadio: LandVehicle {
 
 Рекомендуется указать уровень изоляции для техники. Если значение больше '0.5', то вы не сможете слышать разговоры вне техники, находясь внутри (если не высунетесь) (в будущем это значение будет использоваться как модификатор громкости):
 
-```
+```sqf
 class MyTankVehicle: LandVehicle {
     tf_isolatedAmount_api = 0.8;
 };
@@ -45,7 +45,7 @@ class MyTankVehicle: LandVehicle {
 
 Также возможно переопределить некоторые параметры рации (для деталей смотрите руководство по созданию раций):
 
-```
+```sqf
 class MyVehicle: LandVehicle {
     tf_encryptionCode_api = "tf_some_side_radio_code"; // название переменной, в которой указан код шифрования
     tf_range_api = 50000; // дальность передачи радиостанции
