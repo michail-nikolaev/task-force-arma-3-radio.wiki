@@ -2,7 +2,7 @@
 It is possible to set default radio classes for the soldiers of some faction.
 Example of config entries:
 
-```
+```sqf
 class CfgFactionClasses
 {
     class faction_class_name
@@ -21,7 +21,7 @@ class CfgFactionClasses
 
 To set radio type in vehicle use following config entry (by default backpack side radio used for land vehicles and airborne side air vehicles):
 
-```
+```sqf
 class MyVehicleWithRadio: LandVehicle {
     tf_RadioType_api = "some_backpack_radio_class";
 };
@@ -29,7 +29,7 @@ class MyVehicleWithRadio: LandVehicle {
 
 To set if vehicle have inbuilt radio use:
 
-```
+```sqf
 class MyVehicleWithRadio: LandVehicle {
     tf_hasLRradio_api = 1;  // 1 = true, 0 = false
 };
@@ -37,7 +37,7 @@ class MyVehicleWithRadio: LandVehicle {
 
 You may set isolation level of vehicle. If values more than '0.5' then it is impossible hear outside speech inside the vehicle (in future this value will be used as sound modifier): 
 
-```
+```sqf
 class MyTankVehicle: LandVehicle {
     tf_isolatedAmount_api = 0.8;
 };
@@ -45,7 +45,7 @@ class MyTankVehicle: LandVehicle {
 
 Also, it is possible to overwrite some of the properties for vehicle-mounted radios (custom radio guide is in the works).
 
-```
+```sqf
 class MyVehicle: LandVehicle {
     tf_encryptionCode_api = "tf_some_side_radio_code"; // Variable name with default encryption code for radio
     tf_range_api = 50000; // Range of transmission for vehicle-mounted radio
