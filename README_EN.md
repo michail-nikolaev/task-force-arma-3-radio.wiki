@@ -46,7 +46,7 @@
   2. Disable `ACRE` and other similar radio plugins, if you have them, to avoid possible conflicts.
   3. Press the `Reload All` (bottom left) to restart all of the current plugins.
  4. Make sure the volume of alerts is not turned off in TeamSpeak – `Options> Payback> Sound Pack Volume` – set a positive value.
- 5. Start the game with both `@CBA_A3` &amp; `@task_force_radio` addons enabled. You can do this by adding their names to the game shortcut, following the EXE file – `…\arma3.exe -mod=@CBA_A3;@task_force_radio`. However, the game's own menu is a more preferable place to do this (`Settings> Expansions`).
+ 5. Start the game with both `@CBA_A3` &amp; `@task_force_radio` addons enabled. You can do this by adding their names to the game shortcut, or right after the `exe` file – `…\arma3.exe -mod=@CBA_A3;@task_force_radio`. However, the game's own menu (`Settings> Expansions`) is a more preferable method of setup.
  6. Join the same TeamSpeak channel as other players using the radio. While playing in serious mode, the server will have a channel named `TaskForceRadio`, where all participating players will be navigated automatically at the start of a shared mission.
 
 > During the game, TFAR will change your TeamSpeak nickname to match the one from your current game profile. Make sure your in-game nick is at least 3 characters long.
