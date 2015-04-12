@@ -66,6 +66,25 @@ Use the following calls:
         </ol>
       </td>
     </tr>
+<tr>
+      <td valign="top">
+        <ul>
+          <li>
+            <code><a name="OnBeforeTangent">OnBeforeTangent</a></code>
+            <br>Before the local player uses a radio.
+          </li>
+        </ul>
+      </td>
+      <td valign="top">
+        <ol start="0">
+          <li><kbd>OBJECT</kbd> – unit.</li>
+          <li><kbd>STRING</kbd> / <kbd>ARRAY</kbd> – former if SW radio class, latter if LR.</li>
+          <li><kbd>NUMBER</kbd> – <kbd>0</kbd> for SW, <kbd>1</kbd> for LR, <kbd>2</kbd> for underwater transceiver.</li>
+          <li><kbd>BOOLEAN</kbd> – additional channel key.</li>
+          <li><kbd>BOOLEAN</kbd> – button down.</li>
+        </ol>
+      </td>
+    </tr>
     <tr>
       <td valign="top">
         <ul>
