@@ -4,7 +4,7 @@ Use the following calls:
   <li><code><a href="/michail-nikolaev/task-force-arma-3-radio/wiki/API:-Functions#TFAR_fnc_removeEventHandler">TFAR_fnc_removeEventHandler</a></code> – to remove it.</li>
 </ul>
 
-<blockquote><strong>Examples</strong><pre><code>[MyID, EventName, Code, Object] call TFAR_fnc_addEventHandler;
+<blockquote><strong>Examples</strong><sub><pre><code>[MyID, EventName, Code, Object] call TFAR_fnc_addEventHandler;
 
 // binding to the player object:
 ["MyID", "OnSpeak", {
@@ -20,7 +20,7 @@ Use the following calls:
 ["MyID", "OnSpeak", player] call TFAR_fnc_removeEventHandler
 
 // removing event handler that was bound to the mission namespace:
-["MyID", "OnSpeak", objNull] call TFAR_fnc_removeEventHandler</code></pre></blockquote>
+["MyID", "OnSpeak", objNull] call TFAR_fnc_removeEventHandler</code></pre></sub></blockquote>
 
 <table border="1">
   <caption>Current list of all available events within TFAR</caption>
