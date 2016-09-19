@@ -3618,7 +3618,7 @@ _settings set [0, 2]; // sets the active channel to 2
     </tr>
   </tbody>
 </table>
-<blockquote><strong>Example</strong><pre><code>[30] call TFAR_fnc_setVoiceVolume;</code></pre></blockquote>
+<blockquote><strong>Example</strong><pre><code>30 call TFAR_fnc_setVoiceVolume;</code></pre></blockquote>
 <table border="1">
   <thead>
     <tr>
