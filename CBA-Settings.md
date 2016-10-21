@@ -1,0 +1,1 @@
+To set CBA settings in your scripts you have to do stuff.
