@@ -1,5 +1,5 @@
+<h2>List of variables and their descriptions</h2>
 <table border="1">
-  <caption>List of variables and their descriptions</caption>
   <thead>
     <tr>
       <th scope="col" align="left" width="62%">Variable</th>
@@ -92,7 +92,6 @@
       </td>
 	  <td align="left" valign="top"><a href="CBA-Settings">CBA</a></td>
       <td align="right" valign="top">
-        <code></code><br>
         <sup>Random value.</sup>
       </td>
     </tr>
@@ -107,17 +106,9 @@
       </td>
 	  <td align="left" valign="top"><a href="CBA-Settings">CBA</a></td>
       <td align="right" valign="top">
-        <code></code><br>
         <sup>Random value.</sup>
       </td>
     </tr>
-	
-	
-	
-	
-	
-	
-	
     <tr>
       <td valign="top">
         <code>tf_west_radio_code</code>
@@ -460,13 +451,12 @@
         <ins>faction class</ins><code>_backpack_tf_faction_radio</code>
         <ul>
           <li>
-            Overwrites the long range radio class for a faction. To get "faction class" — use the <code><a href="//community.bistudio.com/wiki/faction">faction</a></code> command.
+            Overwrites the long range radio class for a faction. To get "faction class" — use the <a href="//community.bistudio.com/wiki/faction">faction</a> command.
           </li>
         </ul>
       </td>
 	  <td align="left" valign="top"><code>Client</code></td>
       <td align="right" valign="top">
-        <code></code>
       </td>
     </tr>
     <tr>
@@ -480,7 +470,6 @@
       </td>
 	  <td align="left" valign="top"><code>Client</code></td>
       <td align="right" valign="top">
-        <code></code>
       </td>
     </tr>
     <tr>
@@ -494,7 +483,6 @@
       </td>
 	  <td align="left" valign="top"><code>Client</code></td>
       <td align="right" valign="top">
-        <code></code>
       </td>
     </tr>
     <tr>
@@ -508,7 +496,6 @@
       </td>
 	  <td align="left" valign="top"><code>Client</code></td>
       <td align="right" valign="top">
-        <code></code>
       </td>
     </tr>
     <tr>
@@ -522,7 +509,6 @@
       </td>
 	  <td align="left" valign="top"><code>Server</code></td>
       <td align="right" valign="top">
-        <code></code><br>
         <sup>Random value.</sup>
       </td>
     </tr>
@@ -537,7 +523,6 @@
       </td>
 	  <td align="left" valign="top"><code>Server</code></td>
       <td align="right" valign="top">
-        <code></code><br>
         <sup>Random value.</sup>
       </td>
     </tr>
@@ -552,7 +537,6 @@
       </td>
 	  <td align="left" valign="top"><code>Server</code></td>
       <td align="right" valign="top">
-        <code></code><br>
         <sup>Random value.</sup>
       </td>
     </tr>
@@ -567,7 +551,6 @@
       </td>
 	  <td align="left" valign="top"><code>Server</code></td>
       <td align="right" valign="top">
-        <code></code><br>
         <sup>Random value.</sup>
       </td>
     </tr>
@@ -582,7 +565,6 @@
       </td>
 	  <td align="left" valign="top"><code>Client</code></td>
       <td align="right" valign="top">
-        <code></code><br>
         <sup>Random value.</sup>
       </td>
     </tr>
@@ -597,7 +579,6 @@
       </td>
 	  <td align="left" valign="top"><code>Client</code></td>
       <td align="right" valign="top">
-        <code></code><br>
         <sup>Random value.</sup>
       </td>
     </tr>
@@ -626,7 +607,6 @@
       </td>
 	  <td align="left" valign="top"><code>Global</code></td>
       <td align="right" valign="top">
-        <code></code>
       </td>
     </tr>
     <tr>
@@ -668,7 +648,6 @@
       </td>
 	  <td align="left" valign="top"><code>Global</code></td>
       <td align="right" valign="top">
-        <code></code><br>
         <sup>Long range radio of a faction.</sup>
       </td>
     </tr>
