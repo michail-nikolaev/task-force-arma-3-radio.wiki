@@ -593,7 +593,7 @@
       </td>
 	  <td align="left" valign="top"><code>Client</code></td>
       <td align="right" valign="top">
-        <code>west/east/guer</code>
+        <code>"west"/"east"/"guer"</code>
       </td>
     </tr>
     <tr>
